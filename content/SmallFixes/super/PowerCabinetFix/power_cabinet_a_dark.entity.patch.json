@@ -1,0 +1,75 @@
+{
+	"factory": "[assembly:/_pro/environment/templates/levels/marrakesh/consulate_carpark_elements.template?/power_cabinet_a_dark.entitytemplate].pc_entitytype",
+	"blueprint": "[assembly:/_pro/environment/templates/levels/marrakesh/consulate_carpark_elements.template?/power_cabinet_a_dark.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"7981317de11729eb",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": -0.24343,
+										"y": -0.281664,
+										"z": -0.006757
+									},
+									"rotation": {
+										"x": 90.13029,
+										"y": 1.6793503,
+										"z": 0.4616065
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"3903782a35cba36a",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": 0.257108,
+										"y": -0.544504,
+										"z": 0.626526
+									},
+									"rotation": {
+										"x": -0,
+										"y": 0,
+										"z": -0
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"10b4602904f6ba34",
+				{
+					"PatchPropertyValue": [
+						"Override",
+						{ "Set": { "type": "bool", "value": false } },
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

@@ -1,0 +1,91 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/snug/mission_vanilla.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/snug/mission_vanilla.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"c3bbfa998fabf14b",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": -0.1499834,
+										"y": 0.1578064,
+										"z": 0.73957825
+									},
+									"rotation": {
+										"x": -0,
+										"y": 0,
+										"z": -19.453026
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"a578bbbdb3453367",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": -2.556,
+										"y": -1.3164063,
+										"z": 0.65649605
+									},
+									"rotation": {
+										"x": -0,
+										"y": 0,
+										"z": -0
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"a5c2b3f6dfbf9d18",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": -0.373,
+										"y": 2.915,
+										"z": 0.015
+									},
+									"rotation": {
+										"x": -0,
+										"y": 0,
+										"z": 108.66752
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

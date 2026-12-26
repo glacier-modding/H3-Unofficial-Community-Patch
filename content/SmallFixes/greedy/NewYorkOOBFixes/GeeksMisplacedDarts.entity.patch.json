@@ -1,0 +1,91 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"41311b6227d668d9",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": -0.43520927,
+										"y": 0.22860336,
+										"z": -2.0051954
+									},
+									"rotation": {
+										"x": 179.99928,
+										"y": -49.79854,
+										"z": -6.914957
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"21d2e895df7dcb7a",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": -0.72190094,
+										"y": 1.8874378,
+										"z": -1.2487938
+									},
+									"rotation": {
+										"x": 9.205378,
+										"y": -44.62734,
+										"z": -174.17938
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"98dcb82fbef56392",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": 0.03227997,
+										"y": 0.19131279,
+										"z": -2.0092263
+									},
+									"rotation": {
+										"x": -0,
+										"y": 0,
+										"z": -57.62733
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

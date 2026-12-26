@@ -1,0 +1,316 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"29fff7a70e92e17b",
+				{
+					"AddEventConnection": [
+						"OnFalse",
+						"MakeInvisible",
+						"1a1c5e30379ceb38"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"29fff7a70e92e17b",
+				{
+					"AddEventConnection": [
+						"OnFalse",
+						"MakeInvisible",
+						"9232a7fff482c0f2"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"29fff7a70e92e17b",
+				{
+					"AddEventConnection": [
+						"OnFalse",
+						"MakeInvisible",
+						"1bf49224e5d3e919"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"29fff7a70e92e17b",
+				{
+					"AddEventConnection": [
+						"OnTrue",
+						"MakeVisible",
+						"1a1c5e30379ceb38"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"29fff7a70e92e17b",
+				{
+					"AddEventConnection": [
+						"OnTrue",
+						"MakeVisible",
+						"9232a7fff482c0f2"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"29fff7a70e92e17b",
+				{
+					"AddEventConnection": [
+						"OnTrue",
+						"MakeVisible",
+						"1bf49224e5d3e919"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"643785c73f43bdf6",
+				{
+					"AddEventConnection": [
+						"OnTrue",
+						"MakeVisible",
+						"4ab76f9bc7a65df2"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"643785c73f43bdf6",
+				{
+					"AddEventConnection": [
+						"OnTrue",
+						"MakeVisible",
+						"2a56af074bd99e55"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"643785c73f43bdf6",
+				{
+					"AddEventConnection": [
+						"OnTrue",
+						"MakeVisible",
+						"cafe59fcf3621df0"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"643785c73f43bdf6",
+				{
+					"AddEventConnection": [
+						"OnFalse",
+						"MakeInvisible",
+						"4ab76f9bc7a65df2"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"643785c73f43bdf6",
+				{
+					"AddEventConnection": [
+						"OnFalse",
+						"MakeInvisible",
+						"2a56af074bd99e55"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"643785c73f43bdf6",
+				{
+					"AddEventConnection": [
+						"OnFalse",
+						"MakeInvisible",
+						"cafe59fcf3621df0"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"66b3d0a6315c5c2b",
+				{
+					"PatchPropertyValue": [
+						"On",
+						{ "Set": { "type": "bool", "value": true } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"66b3d0a6315c5c2b",
+				{
+					"PatchPropertyValue": [
+						"DiffuseColor",
+						{
+							"Set": {
+								"type": "SColorRGB",
+								"value": "#6ea6f5"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"66b3d0a6315c5c2b",
+				{
+					"PatchPropertyValue": [
+						"GlowIntensity",
+						{ "Set": { "type": "float32", "value": 700 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"66b3d0a6315c5c2b",
+				{
+					"PatchPropertyValue": [
+						"m_bCastShadows",
+						{ "Set": { "type": "bool", "value": true } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"66b3d0a6315c5c2b",
+				{
+					"PatchPropertyValue": [
+						"m_fWrappedDiffuse",
+						{
+							"Set": {
+								"type": "float32",
+								"value": 0.20000000298023224
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"66b3d0a6315c5c2b",
+				{
+					"PatchPropertyValue": [
+						"m_fLightFadeDistance",
+						{ "Set": { "type": "float32", "value": 40 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"66b3d0a6315c5c2b",
+				{
+					"AddEventConnection": [
+						"OnBroken",
+						"MakeInvisible",
+						"cafe59fcf3621df0"
+					]
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe59fcf3621df0",
+				{
+					"parent": "57662c6340cc79f7",
+					"name": "VolumeLight_Glow_Spot_B_01",
+					"factory": "[assembly:/_pro/effects/templates/light/fx_fakevolumelights.template?/volumelight_glow_spot_b.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/effects/templates/light/fx_fakevolumelights.template?/volumelight_glow_spot_b.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"position": {
+									"x": 1.7260838,
+									"y": -1.7583451,
+									"z": -0.0034132004
+								},
+								"rotation": {
+									"x": 99.749016,
+									"y": 11.662681,
+									"z": 170.84471
+								}
+							}
+						},
+						"Insensity": { "type": "float32", "value": 1 },
+						"ConstantVector1D_04_Value": {
+							"type": "float32",
+							"value": 0.5
+						},
+						"GlowColor": {
+							"type": "SColorRGB",
+							"value": "#6ea6f5"
+						},
+						"Spotlight_Scale": {
+							"type": "SVector3",
+							"value": {
+								"x": 1.2000000476837158,
+								"y": 1.2000000476837158,
+								"z": 2
+							}
+						},
+						"ConstantVector2D_01_Value": {
+							"type": "SVector2",
+							"value": { "x": 1, "y": 0.699999988079071 }
+						},
+						"ConstantVector2D_02_Value": {
+							"type": "SVector2",
+							"value": { "x": 0, "y": 0.23000000417232513 }
+						},
+						"ConstantVector1D_03_Value": {
+							"type": "float32",
+							"value": -0.009999999776482582
+						},
+						"m_eRoomBehaviour": {
+							"type": "ZSpatialEntity.ERoomBehaviour",
+							"value": "ROOM_DYNAMIC"
+						},
+						"m_bForceVisible": {
+							"type": "bool",
+							"value": false
+						},
+						"m_bVisible": { "type": "bool", "value": true },
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "5e22f59bbf55704e",
+							"postInit": true
+						}
+					}
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

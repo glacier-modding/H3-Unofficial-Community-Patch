@@ -1,0 +1,69 @@
+{
+	"factory": "[assembly:/_pro/design/items/prop_melee_runtimes.template?/prop_melee_durian_runtime.entitytemplate].pc_entitytemplate",
+	"blueprint": "[assembly:/_pro/design/items/prop_melee_runtimes.template?/prop_melee_durian_runtime.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{ "RemoveEntity": "ee658d1238172ed8" },
+		{ "RemoveEntity": "494be33432bf6115" },
+		{ "RemoveEntity": "d3f811c595a945c3" },
+		{ "RemoveEntity": "a7408ed6075584c5" },
+		{
+			"PatchEntity": [
+				"4e769b6a58364a42",
+				{
+					"RemoveEventConnection": [
+						"Out",
+						"Enable",
+						"a7408ed6075584c5"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"38733e12710c6340",
+				{
+					"PatchPropertyValue": [
+						"m_ParticleColorRangeStart",
+						{
+							"Set": {
+								"type": "SColorRGB",
+								"value": "#74d478"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"38733e12710c6340",
+				{
+					"PatchPropertyValue": [
+						"m_ParticleColorRangeEnd",
+						{
+							"Set": {
+								"type": "SColorRGB",
+								"value": "#74d478"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"37d7f3d6797dba81",
+				{
+					"RemoveEventConnection": [
+						"Out",
+						"Disable",
+						"a7408ed6075584c5"
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

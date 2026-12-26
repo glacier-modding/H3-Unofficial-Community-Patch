@@ -1,0 +1,279 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/edgy/mission_fox/outfits_fox.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/edgy/mission_fox/outfits_fox.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"c343970e9e79cd78",
+				{
+					"PatchPropertyValue": [
+						"m_eOutfitAICategory",
+						{
+							"Set": {
+								"type": "EOutfitAICategory",
+								"value": "OAC_Biker"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"080676230e834e4d",
+				{
+					"PatchPropertyValue": [
+						"m_eOutfitAICategory",
+						{
+							"Set": {
+								"type": "EOutfitAICategory",
+								"value": "OAC_ClubTech"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"5ec9e7a445584b4b",
+				{
+					"PatchPropertyValue": [
+						"m_eOutfitAICategory",
+						{
+							"Set": {
+								"type": "EOutfitAICategory",
+								"value": "OAC_Bartender"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"4a58d0e1c206cb16",
+				{
+					"PatchPropertyValue": [
+						"m_eOutfitAICategory",
+						{
+							"Set": {
+								"type": "EOutfitAICategory",
+								"value": "OAC_ClubStaff"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"13f3e41df6460ef0",
+				{
+					"PatchPropertyValue": [
+						"m_eOutfitAICategory",
+						{
+							"Set": {
+								"type": "EOutfitAICategory",
+								"value": "OAC_ClubTech"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"d04649ca431a9f06",
+				{
+					"PatchPropertyValue": [
+						"m_eOutfitAICategory",
+						{
+							"Set": {
+								"type": "EOutfitAICategory",
+								"value": "OAC_Biker"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"43ea8449e0e76626",
+				{
+					"PatchPropertyValue": [
+						"m_eOutfitAICategory",
+						{
+							"Set": {
+								"type": "EOutfitAICategory",
+								"value": "OAC_Dealer"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"6da9a604debdc1ad",
+				{
+					"PatchPropertyValue": [
+						"m_eOutfitAICategory",
+						{
+							"Set": {
+								"type": "EOutfitAICategory",
+								"value": "OAC_DeliveryFox"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"8a40b56b465c2c30",
+				{
+					"PatchPropertyValue": [
+						"m_eOutfitAICategory",
+						{
+							"Set": {
+								"type": "EOutfitAICategory",
+								"value": "OAC_Bartender"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"4194705e63a2c914",
+				{
+					"PatchPropertyValue": [
+						"m_eOutfitAICategory",
+						{
+							"Set": {
+								"type": "EOutfitAICategory",
+								"value": "OAC_Bartender"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"655254dc341df695",
+				{
+					"PatchPropertyValue": [
+						"m_eOutfitAICategory",
+						{
+							"Set": {
+								"type": "EOutfitAICategory",
+								"value": "OAC_Biker"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"832c1c4e29604b58",
+				{
+					"PatchPropertyValue": [
+						"m_eOutfitAICategory",
+						{
+							"Set": {
+								"type": "EOutfitAICategory",
+								"value": "OAC_ClubTech"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"ee35fc9a368db1d8",
+				{
+					"PatchPropertyValue": [
+						"m_eOutfitAICategory",
+						{
+							"Set": {
+								"type": "EOutfitAICategory",
+								"value": "OAC_Flrdaman"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"236ff6a8779c94cf",
+				{
+					"PatchPropertyValue": [
+						"m_eOutfitAICategory",
+						{
+							"Set": {
+								"type": "EOutfitAICategory",
+								"value": "OAC_ClubStaff"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"c43acf8570e63977",
+				{
+					"PatchPropertyValue": [
+						"m_eOutfitAICategory",
+						{
+							"Set": {
+								"type": "EOutfitAICategory",
+								"value": "OAC_Biker"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"1f36cde7dcaa07f1",
+				{
+					"PatchPropertyValue": [
+						"m_eOutfitAICategory",
+						{
+							"Set": {
+								"type": "EOutfitAICategory",
+								"value": "OAC_ClubStaff"
+							}
+						},
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

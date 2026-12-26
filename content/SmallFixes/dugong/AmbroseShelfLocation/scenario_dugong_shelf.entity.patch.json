@@ -1,0 +1,35 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"fc8562c9fc526041",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": -2.839,
+										"y": 0.6080891,
+										"z": 2.670043
+									},
+									"rotation": {
+										"x": -0,
+										"y": 0,
+										"z": -92.254654
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

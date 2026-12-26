@@ -1,0 +1,24 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/greedy/mission_raccoon/outfits_raccoon.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/greedy/mission_raccoon/outfits_raccoon.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"12227ef831670e2a",
+				{
+					"PatchPropertyValue": [
+						"m_eOutfitAICategory",
+						{
+							"Set": {
+								"type": "EOutfitAICategory",
+								"value": "OAC_Security"
+							}
+						},
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

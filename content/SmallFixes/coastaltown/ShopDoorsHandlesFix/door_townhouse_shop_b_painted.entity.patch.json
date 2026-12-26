@@ -1,0 +1,35 @@
+{
+	"factory": "[assembly:/_pro/environment/templates/architecture/doors/doors_italy_a.template?/door_townhouse_shop_b_painted.entitytemplate](sounddoorinteraction+[assembly:/templates/sound/customsoundtemplates.template?/sound_doorinteraction.entitytemplate].entitytype).pc_entitytype",
+	"blueprint": "[assembly:/_pro/environment/templates/architecture/doors/doors_italy_a.template?/door_townhouse_shop_b_painted.entitytemplate](sounddoorinteraction+[assembly:/templates/sound/customsoundtemplates.template?/sound_doorinteraction.entitytemplate].entitytype).pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"cd2d86e18719bb6b",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": -0.9215775,
+										"y": 0.005000114,
+										"z": 0.25
+									},
+									"rotation": {
+										"x": -0,
+										"y": 0,
+										"z": -0
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

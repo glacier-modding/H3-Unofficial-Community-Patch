@@ -1,0 +1,13 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/theark/outfits_theisland.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/theark/outfits_theisland.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"15ad4877e2b8c4bc",
+				{ "RemoveProperty": "m_eActorRank" }
+			]
+		}
+	],
+	"patchVersion": 7
+}

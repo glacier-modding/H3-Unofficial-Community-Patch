@@ -1,0 +1,31 @@
+{
+	"factory": "[assembly:/_pro/environment/templates/architecture/doors/doors_italy_a.template?/door_singledoorbig_withhole_a_normal.entitytemplate](sounddoorinteraction+[assembly:/templates/sound/sound_doortemplates.template?/sound_doorinteraction_template_wood_thick.entitytemplate].entitytype).pc_entitytype",
+	"blueprint": "[assembly:/_pro/environment/templates/architecture/doors/doors_italy_a.template?/door_singledoorbig_withhole_a_normal.entitytemplate](sounddoorinteraction+[assembly:/templates/sound/sound_doortemplates.template?/sound_doorinteraction_template_wood_thick.entitytemplate].entitytype).pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"26869f63aae69a9e",
+				{
+					"PatchPropertyValue": [
+						"m_aUIHighlightGeom",
+						{
+							"ArrayPatch": [
+								{
+									"type": "add",
+									"before": [],
+									"after": [],
+									"item": {
+										"type": "SEntityTemplateReference",
+										"value": "62a55b4576adee7b"
+									}
+								}
+							]
+						},
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

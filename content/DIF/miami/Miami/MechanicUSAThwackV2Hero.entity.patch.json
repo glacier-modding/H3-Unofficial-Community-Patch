@@ -1,0 +1,69 @@
+{
+	"factory": "[assembly:/_pro/characters/templates/flamingo/char_flamingo_workers.template?/outfit_flamingo_worker_mechanic_usa_m_heroa_v2.entitytemplate].pc_entitytemplate",
+	"blueprint": "[assembly:/_pro/characters/templates/flamingo/char_flamingo_workers.template?/outfit_flamingo_worker_mechanic_usa_m_heroa_v2.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"c46ad32bfc818005",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": 0.079421,
+										"y": 0.025203,
+										"z": -0.000125
+									},
+									"rotation": {
+										"x": 121.62825,
+										"y": -85.8815,
+										"z": 153.89838
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"97a58f94228a7c13",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": 0,
+										"y": 0.0025,
+										"z": 0
+									},
+									"rotation": {
+										"x": -0,
+										"y": 0,
+										"z": -0
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"97a58f94228a7c13",
+				{ "SetPropertyPostInit": ["m_mTransform", false] }
+			]
+		}
+	],
+	"patchVersion": 7
+}

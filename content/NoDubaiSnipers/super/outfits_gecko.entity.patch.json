@@ -1,0 +1,99 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/golden/mission_gecko/outfits_gecko.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/golden/mission_gecko/outfits_gecko.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"f7e9721411c9eb3c",
+				{
+					"PatchPropertyValue": [
+						"m_aWeaponsAllowedExceptionKeywords",
+						{
+							"ArrayPatch": [
+								{
+									"type": "add",
+									"before": [],
+									"after": [],
+									"item": {
+										"type": "SEntityTemplateReference",
+										"value": "cafe753d21e45dd5"
+									}
+								}
+							]
+						},
+						true
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"f7e9721411c9eb3c",
+				{
+					"SetPropertyPostInit": [
+						"m_aWeaponsAllowedExceptionKeywords",
+						true
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"999920fa5f30f877",
+				{
+					"PatchPropertyValue": [
+						"m_aWeaponsAllowedExceptionKeywords",
+						{
+							"ArrayPatch": [
+								{
+									"type": "add",
+									"before": [],
+									"after": [],
+									"item": {
+										"type": "SEntityTemplateReference",
+										"value": "cafe729caf107e25"
+									}
+								}
+							]
+						},
+						true
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"999920fa5f30f877",
+				{
+					"SetPropertyPostInit": [
+						"m_aWeaponsAllowedExceptionKeywords",
+						true
+					]
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe729caf107e25",
+				{
+					"parent": "999920fa5f30f877",
+					"name": "Keyword_ITEM_SNIPER_RIFLE",
+					"factory": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_item_sniper_rifle.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_item_sniper_rifle.entitytemplate].pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe753d21e45dd5",
+				{
+					"parent": "f7e9721411c9eb3c",
+					"name": "Keyword_ITEM_SNIPER_RIFLE",
+					"factory": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_item_sniper_rifle.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_item_sniper_rifle.entitytemplate].pc_entityblueprint"
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

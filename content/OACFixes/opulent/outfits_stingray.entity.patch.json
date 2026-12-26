@@ -1,0 +1,168 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/outfits_stingray.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/outfits_stingray.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"6a0928c8c476848b",
+				{
+					"PatchPropertyValue": [
+						"m_eOutfitAICategory",
+						{
+							"Set": {
+								"type": "EOutfitAICategory",
+								"value": "OAC_Waiter"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"6a0928c8c476848b",
+				{ "SetPropertyPostInit": ["m_eOutfitAICategory", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"3261566d6348e2b1",
+				{
+					"PatchPropertyValue": [
+						"m_eOutfitAICategory",
+						{
+							"Set": {
+								"type": "EOutfitAICategory",
+								"value": "OAC_Chef"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"3261566d6348e2b1",
+				{ "SetPropertyPostInit": ["m_eOutfitAICategory", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"65ab44795be28e58",
+				{
+					"PatchPropertyValue": [
+						"m_eOutfitAICategory",
+						{
+							"Set": {
+								"type": "EOutfitAICategory",
+								"value": "OAC_Doctor"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"65ab44795be28e58",
+				{ "SetPropertyPostInit": ["m_eOutfitAICategory", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"4319f89935697c26",
+				{
+					"PatchPropertyValue": [
+						"m_eOutfitAICategory",
+						{
+							"Set": {
+								"type": "EOutfitAICategory",
+								"value": "OAC_HouseStaff"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"4319f89935697c26",
+				{ "SetPropertyPostInit": ["m_eOutfitAICategory", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"12192e53b4956e70",
+				{
+					"PatchPropertyValue": [
+						"m_eOutfitAICategory",
+						{
+							"Set": {
+								"type": "EOutfitAICategory",
+								"value": "OAC_Security"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"12192e53b4956e70",
+				{ "SetPropertyPostInit": ["m_eOutfitAICategory", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"d084e0f532783836",
+				{
+					"PatchPropertyValue": [
+						"m_eOutfitAICategory",
+						{
+							"Set": {
+								"type": "EOutfitAICategory",
+								"value": "OAC_Cleaner"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"d084e0f532783836",
+				{ "SetPropertyPostInit": ["m_eOutfitAICategory", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"e08fa823de16ddd7",
+				{
+					"PatchPropertyValue": [
+						"m_eOutfitAICategory",
+						{
+							"Set": {
+								"type": "EOutfitAICategory",
+								"value": "OAC_SpecOps"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"e08fa823de16ddd7",
+				{ "SetPropertyPostInit": ["m_eOutfitAICategory", false] }
+			]
+		}
+	],
+	"patchVersion": 7
+}

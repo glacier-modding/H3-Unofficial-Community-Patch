@@ -1,0 +1,105 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"bf8a2a337516c45c",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": -25.25931,
+										"y": 54.09,
+										"z": 33.991
+									},
+									"rotation": {
+										"x": -0,
+										"y": 0,
+										"z": -180
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"bf8a2a337516c45c",
+				{
+					"PatchPropertyValue": [
+						"m_vPortalSize",
+						{
+							"Set": {
+								"type": "SVector3",
+								"value": {
+									"x": 2.7557899951934814,
+									"y": 5,
+									"z": 3.802999973297119
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"c505f65dfb665c62",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": -29.67887,
+										"y": 54.09,
+										"z": 33.991
+									},
+									"rotation": {
+										"x": -0,
+										"y": 0,
+										"z": -180
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"c505f65dfb665c62",
+				{
+					"PatchPropertyValue": [
+						"m_vPortalSize",
+						{
+							"Set": {
+								"type": "SVector3",
+								"value": {
+									"x": 2.971100091934204,
+									"y": 5,
+									"z": 3.802999973297119
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

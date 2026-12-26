@@ -1,0 +1,138 @@
+{
+	"factory": "[assembly:/_pro/characters/templates/bangkok/char_bangkok_workers.template?/outfit_bandcrew_m_heroa_v2.entitytemplate].pc_entitytemplate",
+	"blueprint": "[assembly:/_pro/characters/templates/bangkok/char_bangkok_workers.template?/outfit_bandcrew_m_heroa_v2.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"58d9333377f79a7e",
+				{
+					"PatchPropertyValue": [
+						"m_aBodyParts",
+						{
+							"ArrayPatch": [
+								{
+									"type": "add",
+									"before": [
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "0d47007d47897cf9"
+											},
+											0
+										]
+									],
+									"after": [
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "d09a8855b60a7f5a"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "60eee14179d7d29d"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "90b878ae082db730"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "e64ad59dea6d8c2e"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "dce59b58147d5631"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "61c29b29608f202b"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "f77738ed98767e93"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "38ffc7f4ae210439"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "37c0cc3c2aad650f"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "3fc21e6f5b5f194f"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "dcc5875a4ec146d6"
+											},
+											0
+										]
+									],
+									"item": {
+										"type": "SEntityTemplateReference",
+										"value": "cafef9be2d9ea767"
+									}
+								}
+							]
+						},
+						true
+					]
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafef9be2d9ea767",
+				{
+					"parent": "58d9333377f79a7e",
+					"name": "Mesh_Glasses",
+					"factory": "[modules:/zbodypartentity.class].pc_entitytype",
+					"blueprint": "[modules:/zbodypartentity.class].pc_entityblueprint",
+					"properties": {
+						"m_pMeshResource": {
+							"type": "ZRuntimeResourceID",
+							"value": {
+								"id": "[assembly:/_pro/characters/assets/individuals/bangkok/elusivetarget_bloodymary/geometry/male_reg_bloodymary.wl2?/glasses.weightedprim](bodypart).pc_weightedprim",
+								"type": "normal"
+							}
+						},
+						"m_IsHiddenInVR": { "type": "bool", "value": true }
+					}
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

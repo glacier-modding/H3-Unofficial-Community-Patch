@@ -1,0 +1,28 @@
+{
+	"factory": "[assembly:/_pro/characters/assets/individuals/bangkok/wes_liston/material/male_regular_wesliston_01_necklace_01.mi].pc_entitytype",
+	"blueprint": "[assembly:/_pro/characters/assets/individuals/bangkok/wes_liston/material/male_regular_wesliston_01_necklace_01.mi].pc_entityblueprint",
+	"material": "[assembly:/_pro/characters/assets/individuals/bangkok/wes_liston/material/male_regular_wesliston_01_necklace_01.mi].pc_mi",
+	"overrides": {
+		"Texture2DNormal_01": {
+			"type": "texture",
+			"value": "[assembly:/_pro/characters/assets/individuals/bangkok/wes_liston/textures/male_regular_wesliston_01_necklace_01.texture?/normal_a.tex](asnormalmap).pc_tex"
+		},
+		"Texture2D_03": {
+			"type": "texture",
+			"value": "[assembly:/_pro/characters/assets/individuals/bangkok/wes_liston/textures/male_regular_wesliston_01_necklace_01.texture?/specular_a.tex](ascolormap).pc_tex"
+		},
+		"Texture2D_01": {
+			"type": "texture",
+			"value": "[assembly:/_pro/characters/assets/individuals/bangkok/wes_liston/textures/male_regular_wesliston_01_necklace_01.texture?/diffuse_a.tex](ascolormap).pc_tex"
+		},
+		"Diffuse_Color_01_Value": { "type": "color", "value": "#ffffff" },
+		"ConstantVector1D_06_Value": { "type": "float", "value": 1.0 },
+		"ConstantVector1D_04_Value": { "type": "float", "value": 0.0 },
+		"ConstantVector1D_05_Value": { "type": "float", "value": 1.0 },
+		"ConstantVector1D_03_Value": { "type": "float", "value": 0.5 },
+		"ConstantVector1D_01_Value": { "type": "float", "value": 0.5 },
+		"Diffuse_Saturation_01_Value": { "type": "float", "value": 1.0 },
+		"Diffuse_Hue_Shift_01_Value": { "type": "float", "value": 0.0 },
+		"ConstantVector1D_02_Value": { "type": "float", "value": 0.5 }
+	}
+}

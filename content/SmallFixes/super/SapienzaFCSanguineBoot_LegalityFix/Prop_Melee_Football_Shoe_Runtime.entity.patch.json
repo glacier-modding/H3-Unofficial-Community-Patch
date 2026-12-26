@@ -1,0 +1,24 @@
+{
+	"factory": "[assembly:/_pro/design/items/prop_melee_runtimes.template?/prop_melee_football_shoe_runtime.entitytemplate].pc_entitytemplate",
+	"blueprint": "[assembly:/_pro/design/items/prop_melee_runtimes.template?/prop_melee_football_shoe_runtime.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"AddEntity": [
+				"cafecdf0fb53aaf5",
+				{
+					"parent": "f8d2dde629637871",
+					"name": "Keyword_ITEMRULE_LEGAL",
+					"factory": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_itemrule_legal.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_itemrule_legal.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_aHolders": {
+							"type": "TArray<SEntityTemplateReference>",
+							"value": ["ed4fbbb8235fcaae"]
+						}
+					}
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

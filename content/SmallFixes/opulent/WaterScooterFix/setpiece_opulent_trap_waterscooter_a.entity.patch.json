@@ -1,0 +1,35 @@
+{
+	"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_stingray_unique.template?/setpiece_opulent_trap_waterscooter_a.entitytemplate].pc_entitytype",
+	"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_stingray_unique.template?/setpiece_opulent_trap_waterscooter_a.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"4d004cecd1e38131",
+				{
+					"PatchPropertyValue": [
+						"OilSpillTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": 0,
+										"y": -0.2,
+										"z": 0.16
+									},
+									"rotation": {
+										"x": -0,
+										"y": 0,
+										"z": -0
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

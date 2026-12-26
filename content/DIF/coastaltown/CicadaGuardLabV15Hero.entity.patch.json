@@ -1,0 +1,32 @@
+{
+	"factory": "[assembly:/_pro/characters/templates/guards/cicada_guards.template?/outfit_cicadaguard_heroa_v15.entitytemplate].pc_entitytemplate",
+	"blueprint": "[assembly:/_pro/characters/templates/guards/cicada_guards.template?/outfit_cicadaguard_heroa_v15.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"5a8571f136093529",
+				{
+					"PatchPropertyValue": [
+						"m_aBodyParts",
+						{
+							"ArrayPatch": [
+								{
+									"type": "remove",
+									"item": [
+										{
+											"type": "SEntityTemplateReference",
+											"value": "e389f3c30cbd6c10"
+										},
+										0
+									]
+								}
+							]
+						},
+						true
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

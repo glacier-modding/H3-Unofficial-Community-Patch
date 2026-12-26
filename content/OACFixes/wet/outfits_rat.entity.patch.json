@@ -1,0 +1,41 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/wet/outfits_rat.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/wet/outfits_rat.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"d25ca46f5605da0b",
+				{
+					"PatchPropertyValue": [
+						"m_eOutfitAICategory",
+						{
+							"Set": {
+								"type": "EOutfitAICategory",
+								"value": "OAC_SpecOps"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"a8e3d243ec4f2365",
+				{
+					"PatchPropertyValue": [
+						"m_eOutfitAICategory",
+						{
+							"Set": {
+								"type": "EOutfitAICategory",
+								"value": "OAC_47STARTCLASSY"
+							}
+						},
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

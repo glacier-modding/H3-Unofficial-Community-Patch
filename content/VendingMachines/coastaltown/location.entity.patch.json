@@ -1,0 +1,55 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/coastaltown/location.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/coastaltown/location.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"fdcea658e1ca0795",
+				{
+					"SetFactory": "[assembly:/_pro/environment/templates/props/street_props/street_electrical_props_a.template?/vending_machine_soda_a.entitytemplate](doormaterial+[assembly:/_pro/environment/materials/props/electronic/vending_machine_soda_d.mi].entitytype).pc_entitytype"
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"fdcea658e1ca0795",
+				{
+					"SetBlueprint": "[assembly:/_pro/environment/templates/props/street_props/street_electrical_props_a.template?/vending_machine_soda_a.entitytemplate](doormaterial+[assembly:/_pro/environment/materials/props/electronic/vending_machine_soda_d.mi].entitytype).pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"f1bffdc1563c6bf8",
+				{
+					"SetFactory": "[assembly:/_pro/environment/templates/props/street_props/street_electrical_props_a.template?/vending_machine_soda_a.entitytemplate](doormaterial+[assembly:/_pro/environment/materials/props/electronic/vending_machine_soda_d.mi].entitytype).pc_entitytype"
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"f1bffdc1563c6bf8",
+				{
+					"SetBlueprint": "[assembly:/_pro/environment/templates/props/street_props/street_electrical_props_a.template?/vending_machine_soda_a.entitytemplate](doormaterial+[assembly:/_pro/environment/materials/props/electronic/vending_machine_soda_d.mi].entitytype).pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"e55bc037a8406138",
+				{
+					"SetFactory": "[assembly:/_pro/environment/templates/props/street_props/street_electrical_props_a.template?/vending_machine_soda_a.entitytemplate](doormaterial+[assembly:/_pro/environment/materials/props/electronic/vending_machine_soda_d.mi].entitytype).pc_entitytype"
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"e55bc037a8406138",
+				{
+					"SetBlueprint": "[assembly:/_pro/environment/templates/props/street_props/street_electrical_props_a.template?/vending_machine_soda_a.entitytemplate](doormaterial+[assembly:/_pro/environment/materials/props/electronic/vending_machine_soda_d.mi].entitytype).pc_entityblueprint"
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

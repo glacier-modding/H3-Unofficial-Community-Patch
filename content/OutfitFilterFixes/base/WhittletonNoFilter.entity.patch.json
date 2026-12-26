@@ -1,0 +1,6 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/skunk/outfits_skunk.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/skunk/outfits_skunk.brick].pc_entityblueprint",
+	"patch": [{ "RemoveEntity": "8b45a2f29f502755" }],
+	"patchVersion": 7
+}

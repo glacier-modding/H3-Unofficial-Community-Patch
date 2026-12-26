@@ -1,0 +1,54 @@
+{
+	"factory": "[assembly:/_pro/characters/templates/sheep/char_sheep_guard.template?/outfit_sheep_guard_bodyguard_m_heroa_v0.entitytemplate].pc_entitytemplate",
+	"blueprint": "[assembly:/_pro/characters/templates/sheep/char_sheep_guard.template?/outfit_sheep_guard_bodyguard_m_heroa_v0.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{ "RemoveEntity": "6d9b5f06dc789252" },
+		{
+			"PatchEntity": [
+				"058ea4959f57deda",
+				{ "SetParent": "571e8c4b5f1d386d" }
+			]
+		},
+		{
+			"PatchEntity": [
+				"058ea4959f57deda",
+				{
+					"PatchPropertyValue": [
+						"m_eidParent",
+						{
+							"Set": {
+								"type": "SEntityTemplateReference",
+								"value": "571e8c4b5f1d386d"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"058ea4959f57deda",
+				{
+					"PatchPropertyValue": [
+						"m_rLinkedProxyEntity",
+						{
+							"Set": {
+								"type": "SEntityTemplateReference",
+								"value": "36e389253d56ff53"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"058ea4959f57deda",
+				{ "SetPropertyPostInit": ["m_rLinkedProxyEntity", false] }
+			]
+		}
+	],
+	"patchVersion": 7
+}

@@ -1,0 +1,11 @@
+{
+	"id": "[assembly:/_pro/characters/assets/guards/globalsecurity_01/geometry/malereg_globalsecurity.wl2?/cap_01.weightedprim](bodypart).pc_weightedprim",
+	"type": "PRIM",
+	"references": [
+		"[assembly:/_pro/characters/assets/guards/globalsecurity_01/geometry/malereg_globalsecurity.wl2?/cap_01.weightedprim](bodypart).pc_bonerig",
+		{
+			"id": "[assembly:/_pro/characters/assets/guards/globalsecurity_01/materials/male_globalsecurity_01_cap_01.mi].pc_mi",
+			"type": "normal"
+		}
+	]
+}

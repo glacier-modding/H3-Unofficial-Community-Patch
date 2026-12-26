@@ -1,0 +1,204 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"54213266f9e74e74",
+				{
+					"PatchPropertyValue": [
+						"m_aSecurityDevices",
+						{
+							"ArrayPatch": [
+								{
+									"type": "add",
+									"before": [],
+									"after": [
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "021bee8432391e3e"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "34222b077ea82dd9"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "a515cc19be8b62b2"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "67629e3c7702e349"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "9b74dcc6d361b12c"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "1a23307b4735a3c2"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "1b25bbfbbf076720"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "bd76d086b6cf109b"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "170b20f2000f0002"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "045398bf315743e8"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "91775fc5b6a1d577"
+											},
+											0
+										]
+									],
+									"item": {
+										"type": "SEntityTemplateReference",
+										"value": "fbe1a3e3a4a37ed9"
+									}
+								},
+								{
+									"type": "add",
+									"before": [
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "fbe1a3e3a4a37ed9"
+											},
+											0
+										]
+									],
+									"after": [
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "021bee8432391e3e"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "34222b077ea82dd9"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "a515cc19be8b62b2"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "67629e3c7702e349"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "9b74dcc6d361b12c"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "1a23307b4735a3c2"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "1b25bbfbbf076720"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "bd76d086b6cf109b"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "170b20f2000f0002"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "045398bf315743e8"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "91775fc5b6a1d577"
+											},
+											0
+										]
+									],
+									"item": {
+										"type": "SEntityTemplateReference",
+										"value": "ad24f3a8f1b4aaff"
+									}
+								}
+							]
+						},
+						true
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

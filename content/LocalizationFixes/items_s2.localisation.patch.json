@@ -1,0 +1,10 @@
+{
+	"id": "[assembly:/localization/hitman6/conversations/ui/pro/items_s2.sweetmenutext].pc_localized-textlist",
+	"lines": {
+		"UI_PROP_MELEE_KNIFE_TREASURE_DESC": {
+			"english": "This dagger was once owned by the Dread Pirate known as \"The Black Almond.\" The hilt contains a small secret, one dose of lethal poison, to be used when eliminating a target requires subtlety instead of violence."
+		},
+		"UI_PROP_BEAKAXE_NAME": { "english": "Beak Staff" },
+		"UI_PROP_MELEE_XMAS_STAR_NAME": { "english": "Xmas Star" }
+	}
+}

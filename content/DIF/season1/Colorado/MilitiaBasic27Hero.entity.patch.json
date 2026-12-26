@@ -1,0 +1,24 @@
+{
+	"factory": "[assembly:/_pro/characters/templates/colorado/char_colorado_guards.template?/outfit_militiabasic_m_heroa_v27.entitytemplate].pc_entitytemplate",
+	"blueprint": "[assembly:/_pro/characters/templates/colorado/char_colorado_guards.template?/outfit_militiabasic_m_heroa_v27.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"7561155f779d7f69",
+				{
+					"PatchPropertyValue": [
+						"Diffuse_Color_01_Value",
+						{
+							"Set": {
+								"type": "SColorRGB",
+								"value": "#e0ebc0"
+							}
+						},
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

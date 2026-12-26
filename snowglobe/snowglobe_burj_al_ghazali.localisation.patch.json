@@ -1,0 +1,11 @@
+{
+	"id": "[assembly:/localization/hitman6/conversations/ui/pro/items_s3.sweetmenutext].pc_localized-textlist",
+	"lines": {
+		"UI_PROP_MELEE_SKYSCRAPER_SNOWGLOBE_DESC": {
+			"english": "A novelty snow globe featuring the Dubai Burj Al-Ghazali. Available in the \"Sceptre\" gift shop and at selected outlets."
+		},
+		"UI_PROP_MELEE_SKYSCRAPER_SNOWGLOBE_NAME": {
+			"english": "Burj Al-Ghazali Snow Globe"
+		}
+	}
+}

@@ -1,0 +1,26 @@
+{
+	"id": "[assembly:/localization/hitman6/conversations/ui/pro/items_s3.sweetmenutext].pc_localized-textlist",
+	"lines": {
+		"UI_PROP_MELEE_VHS_NAME": {
+			"chineseSimplified": "《好呱呱第3集》家庭录像带",
+			"chineseTraditional": "「好嘎嘎第3集」錄影帶",
+			"english": "\"Good Quack Vol. 3\" VHS Tape",
+			"french": "Cassette VHS \"Bon coin-coin vol. 3\"",
+			"german": "„Guter Quaken Vol. 3“ VHS-Kassette",
+			"italian": "Videocassetta \"Buon qua-qua vol. 3\"",
+			"japanese": "「Good Quack Vol. 3」VHSテープ",
+			"russian": "Видеокассета «Хороший Кря-кря, часть 3»",
+			"spanish": "Cinta de vídeo «Buen cuac cuac, vol. 3»"
+		},
+		"UI_PROP_MELEE_SHEARS_DESC": { "english": "Old garden shears." },
+		"UI_PROP_MELEE_FIBERWIRE_T_DESC": {
+			"english": "For the hitman who dares to be bold. This beautiful purple fiber wire set will give your execution that certain \"je ne sais quoi\". The only downside? Your victims will never know they went down in style."
+		},
+		"UI_PROP_TOOL_COIN_T_DESC": {
+			"english": "Everyone knows that silver is so last year… so why not impress and make your fellow coin collectors twitch with envy with this elegant, yet simple purple coin."
+		},
+		"UI_PROP_MELEE_VHS_DESC": {
+			"english": "Enjoy this wonderful compilation chock full of footage of everyone’s favorite bird. Don’t have a VHS player? Then you can always use it to unleash your frustrations on your enemy!"
+		}
+	}
+}

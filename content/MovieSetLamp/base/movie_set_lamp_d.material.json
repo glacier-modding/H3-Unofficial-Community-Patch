@@ -1,0 +1,85 @@
+{
+	"id": "[assembly:/_pro/environment/materials/props/lamps/movie_set_lamp_d.mi].pc_mi",
+	"name": "movie_set_lamp_d.mi",
+	"type": "Standard",
+	"class": "[[assembly:/_pro/environment/materialclasses/basicmaterial.materialclass].fx](dx11).pc_mate",
+	"descriptor": "[assembly:/_pro/effects/templates/materialdescriptors/fx_md_env_cloth.template?/fx_md_env_cloth.entitytemplate].pc_entityresource",
+	"classFlags": {
+		"lighting": true,
+		"emissive": true,
+		"primStandard": true,
+		"usesDefaultVS": true,
+		"alpha": true,
+		"usesSimpleShader": true
+	},
+	"instanceFlags": {
+		"opaqueEmissive": true,
+		"opaqueLit": true,
+		"disableShaderLod": true
+	},
+	"renderState": {
+		"enabled": true,
+		"blendEnabled": false,
+		"blendMode": "Opaque",
+		"decalBlendDiffuse": 0,
+		"decalBlendNormal": 0,
+		"decalBlendSpecular": 0,
+		"decalBlendRoughness": 0,
+		"decalBlendEmission": 0,
+		"alphaTestEnabled": false,
+		"alphaReference": 255,
+		"fogEnabled": true,
+		"opacity": 1.0,
+		"cullingMode": "DontCare",
+		"zBias": 0,
+		"zOffset": 0.0,
+		"subsurfaceRed": 0.0,
+		"subsurfaceGreen": 0.0,
+		"subsurfaceBlue": 0.0,
+		"subsurfaceValue": 0.0
+	},
+	"properties": {
+		"gm_mTransform2D_01": {
+			"enabled": true,
+			"value": [1.0, -0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0]
+		},
+		"ConstantVector1D_01_Value": { "enabled": true, "value": 0.3 },
+		"ShaderLOD_Distance": { "enabled": true, "value": 40.0 },
+		"ShaderLOD_FadeLength": { "enabled": true, "value": 5.0 },
+		"ConstantVector1D_06_Value": { "enabled": true, "value": 1.0 },
+		"Specular_Multiplier_Value": { "enabled": true, "value": 1.0 },
+		"ConstantVector1D_04_Value": { "enabled": true, "value": 0.0 },
+		"ConstantVector1D_05_Value": { "enabled": true, "value": 1.0 },
+		"ShaderLOD_Gloss": { "enabled": true, "value": 0.34 },
+		"ConstantVector1D_07_Value": { "enabled": true, "value": 0.0 },
+		"mapTexture2D_01": {
+			"enabled": true,
+			"value": "[assembly:/_pro/environment/textures/props/lamps/movie_set_lamp_a.texture?/diffuse_a.tex](ascolormap).pc_tex",
+			"type": "AsColorMap"
+		},
+		"mapTexture2DNormal_01": {
+			"enabled": true,
+			"value": "[assembly:/_pro/environment/textures/props/lamps/movie_set_lamp_a.texture?/normal_a.tex](asnormalmap).pc_tex",
+			"type": "AsNormalMap"
+		},
+		"mapTexture2D_03": {
+			"enabled": true,
+			"value": "[assembly:/_pro/environment/textures/props/lamps/movie_set_lamp_a.texture?/specular_a.tex](ascolormap).pc_tex",
+			"type": "AsColorMap"
+		},
+		"mapTexture2D_04": {
+			"enabled": true,
+			"value": "[assembly:/_pro/environment/textures/props/lamps/movie_set_lamp_a.texture?/emissive_a.tex](ascolormap).pc_tex",
+			"type": "AsColorMap"
+		},
+		"ConstantColorRGB_02_Value": {
+			"enabled": true,
+			"value": "#ffffff"
+		},
+		"ShaderLOD_Speccolor": { "enabled": true, "value": "#383838" },
+		"ConstantColorRGB_01_Value": {
+			"enabled": true,
+			"value": "#ffffff"
+		}
+	}
+}

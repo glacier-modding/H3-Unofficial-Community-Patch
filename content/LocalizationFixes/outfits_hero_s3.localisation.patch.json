@@ -1,0 +1,19 @@
+{
+	"id": "[assembly:/localization/hitman6/conversations/ui/pro/online/repository/outfits_hero_s3.sweetmenutext].pc_localized-textlist",
+	"lines": {
+		"CHAR_REWARD_FRENCHMARTINI_HERO_POKER_M_DESC": {
+			"chineseSimplified": "袖子里有王牌吗？穿上这套华丽的深色套装，配上所有四种花色的美丽图案，没人会知道你会押什么牌。",
+			"chineseTraditional": "您有王牌嗎？穿上這套華麗的深色套裝，配上四種花色的美麗圖案，沒有人會知道您會押哪張牌。",
+			"english": "Have an ace up your sleeve? In this gorgeous dark ensemble, with a beautiful pattern of all four suits, no one will know what card you will bet on.",
+			"french": "Vous avez un atout dans votre manche ? Dans ce superbe ensemble sombre, avec un magnifique motif des quatre couleurs, personne ne saura sur quelle carte vous allez parier.",
+			"german": "Haben Sie ein Ass im Ärmel? In diesem herrlichen dunklen Ensemble mit einem schönen Muster aus allen vier Farben wird niemand wissen, auf welche Karte Sie setzen werden.",
+			"italian": "Avete un asso nella manica? In questo splendido ensemble scuro, con un bellissimo disegno di tutti e quattro i semi, nessuno saprà su quale carta punterete.",
+			"japanese": "あなたの袖にエースが？このゴージャスでダークなアンサンブルに、4つのスートすべての美しい模様が描かれている。",
+			"russian": "У вас есть туз в рукаве? В этом великолепном темном ансамбле с красивым узором из всех четырех мастей никто не узнает, на какую карту вы поставите.",
+			"spanish": "¿Tienes un as en la manga? Con este precioso conjunto oscuro, con un precioso estampado de los cuatro palos, nadie sabrá por qué carta apostarás."
+		},
+		"CHAR_REWARD_LEGACY47_STARTINGOUTFIT_M_ PRO225384_NAME": {
+			"spanish": "Traje de Código 47"
+		}
+	}
+}

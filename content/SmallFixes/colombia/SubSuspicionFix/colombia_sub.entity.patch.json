@@ -1,0 +1,19 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/colombia/scenario_hippo.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/colombia/scenario_hippo.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"1101ae83e206dba0",
+				{
+					"AddEventConnection": [
+						"OnDead",
+						"Disable",
+						"e7edad6c260b8b38"
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

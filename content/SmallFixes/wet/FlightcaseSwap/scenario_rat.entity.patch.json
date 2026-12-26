@@ -1,0 +1,23 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/wet/scenario_rat.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/wet/scenario_rat.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"a0120822aaef058b",
+				{
+					"SetFactory": "[assembly:/_pro/environment/templates/props/containers/flightcases_a.template?/flightcase_class_clean_e_00.entitytemplate].pc_entitytype"
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"a0120822aaef058b",
+				{
+					"SetBlueprint": "[assembly:/_pro/environment/templates/props/containers/flightcases_a.template?/flightcase_class_clean_e_00.entitytemplate].pc_entityblueprint"
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

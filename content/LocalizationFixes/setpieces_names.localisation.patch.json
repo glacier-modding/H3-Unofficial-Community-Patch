@@ -1,0 +1,79 @@
+{
+	"id": "[assembly:/localization/hitman6/conversations/ui/pro/setpieces_names.sweetmenutext].pc_localized-textlist",
+	"lines": {
+		"SETPIECES_LOCALIZATION_DESCRIPTION_SATELITEDISH": {
+			"english": "Satellite Dish"
+		},
+		"SETPIECES_LOCALIZATION_DESCRIPTION_AS_A_MASSEUSE": {
+			"english": "as a Masseur",
+			"german": "als Masseur",
+			"italian": "come massaggiatore",
+			"spanish": "como masajista"
+		},
+		"SETPIECES_LOCALIZATION_DESCRIPTION_AS_A_GUARD": {
+			"english": "as a Guard",
+			"german": "als Wachmann",
+			"italian": "come guardia",
+			"spanish": "como guardia"
+		},
+		"SETPIECES_LOCALIZATION_DESCRIPTION_AS_A_MECHANIC": {
+			"english": "as a Mechanic",
+			"german": "als Mechaniker",
+			"italian": "come meccanico",
+			"spanish": "como mecánico"
+		},
+		"SETPIECES_LOCALIZATION_DESCRIPTION_AS_A_DOCTOR": {
+			"english": "as a Doctor",
+			"german": "als Arzt",
+			"italian": "come dottore",
+			"spanish": "como médico"
+		},
+		"SETPIECES_LOCALIZATION_DESCRIPTION_AS_HELMUTKRUGER": {
+			"english": "as Helmut Kruger",
+			"italian": "come Helmut Kruger",
+			"spanish": "como Helmut Kruger"
+		},
+		"SETPIECES_LOCALIZATION_DESCRIPTION_AS_A_FORTUNETELLER": {
+			"english": "as a Fortune Teller",
+			"german": "als Wahrsager",
+			"italian": "come chiromante",
+			"spanish": "como adivino"
+		},
+		"SETPIECES_LOCALIZATION_DESCRIPTION_AS_A_PAINTER": {
+			"english": "as a Painter",
+			"german": "als Maler",
+			"italian": "come pittore",
+			"spanish": "como pintor"
+		},
+		"SETPIECES_LOCALIZATION_DESCRIPTION_AS_A_CHEF": {
+			"english": "as a Chef",
+			"german": "als Koch",
+			"italian": "come cuoco",
+			"spanish": "como chef"
+		},
+		"SETPIECES_LOCALIZATION_DESCRIPTION_AS_A_BODYGUARD": {
+			"english": "as a Bodyguard",
+			"german": "als Leibwächter",
+			"italian": "come guardia del corpo",
+			"spanish": "como guardaespaldas"
+		},
+		"SETPIECES_LOCALIZATION_DESCRIPTION_AS_A_GOLFCOACH": {
+			"english": "as a Golf Coach",
+			"german": "als Golftrainer",
+			"italian": "come maestro di golf",
+			"spanish": "como entrenador de golf"
+		},
+		"SETPIECES_LOCALIZATION_DESCRIPTION_AS_A_WAITER": {
+			"english": "as a Waiter",
+			"german": "als Kellner",
+			"italian": "come cameriere",
+			"spanish": "como camarero"
+		},
+		"SETPIECES_LOCALIZATION_DESCRIPTION_AS_A_PRISONER": {
+			"english": "as a Prisoner",
+			"german": "als Gefangener",
+			"italian": "come prigioniero",
+			"spanish": "como prisionero"
+		}
+	}
+}

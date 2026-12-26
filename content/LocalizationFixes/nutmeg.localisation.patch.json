@@ -1,0 +1,23 @@
+{
+	"id": "[assembly:/localization/hitman6/conversations/ui/pro/live_s2/escalation/mumbai_escalations/nutmeg.sweetmenutext].pc_localized-textlist",
+	"lines": {
+		"UI_CONTRACT_NUTMEG_LEVEL_1_OBJ": {
+			"english": "Dump Soham Husein down the Rangan Tower elevator shaft",
+			"french": "Jetez Soham Husein dans la cage d'ascenseur de la tour de Rangan.",
+			"german": "Beseitigen Sie Soham Husein im Aufzugschacht von Rangans Turm.",
+			"italian": "Getta Soham Husein nella tromba dell'ascensore della Rangan Tower",
+			"japanese": "ランガンタワーのエレベーターシャフトにソーハム・フセインを遺棄する",
+			"russian": "Сбросьте Сохама Хусейна в шахту лифта башни Ранжана",
+			"spanish": "Deshazte del cuerpo de Soham Husein tirándolo por el hueco del ascensor de la Torre Rangan."
+		},
+		"UI_CONTRACT_NUTMEG_LEVEL_1_NAME": {
+			"english": "Soham Husein",
+			"french": "Soham Husein",
+			"german": "Soham Husein",
+			"italian": "Soham Husein",
+			"japanese": "Soham Husein",
+			"russian": "Сохам Хусейн",
+			"spanish": "Soham Husein"
+		}
+	}
+}

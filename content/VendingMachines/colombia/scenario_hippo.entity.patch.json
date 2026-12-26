@@ -1,0 +1,77 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/colombia/scenario_hippo.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/colombia/scenario_hippo.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"f16ead8a903c78a9",
+				{
+					"SetFactory": "[assembly:/_pro/environment/templates/props/street_props/street_electrical_props_a.template?/vending_machine_soda_a.entitytemplate](doormaterial+[assembly:/_pro/environment/materials/props/electronic/vending_machine_soda_d.mi].entitytype).pc_entitytype"
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"f16ead8a903c78a9",
+				{
+					"SetBlueprint": "[assembly:/_pro/environment/templates/props/street_props/street_electrical_props_a.template?/vending_machine_soda_a.entitytemplate](doormaterial+[assembly:/_pro/environment/materials/props/electronic/vending_machine_soda_d.mi].entitytype).pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"f16ead8a903c78a9",
+				{
+					"PatchPropertyValue": [
+						"GlowPower",
+						{ "Set": { "type": "float32", "value": 20 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"f16ead8a903c78a9",
+				{ "SetPropertyPostInit": ["GlowPower", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"81986ebb2d776edd",
+				{
+					"PatchPropertyValue": [
+						"GlowPower",
+						{ "Set": { "type": "float32", "value": 50 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"81986ebb2d776edd",
+				{ "SetPropertyPostInit": ["GlowPower", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"e3aabfd77b60bfca",
+				{
+					"PatchPropertyValue": [
+						"GlowPower",
+						{ "Set": { "type": "float32", "value": 20 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"e3aabfd77b60bfca",
+				{ "SetPropertyPostInit": ["GlowPower", false] }
+			]
+		}
+	],
+	"patchVersion": 7
+}

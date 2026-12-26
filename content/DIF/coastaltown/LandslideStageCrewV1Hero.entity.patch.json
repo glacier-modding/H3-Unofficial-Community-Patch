@@ -1,0 +1,27 @@
+{
+	"factory": "[assembly:/_pro/characters/templates/sapiensa/char_mamba_stagecrew.template?/outfit_stagecrew_m_heroa_v1.entitytemplate].pc_entitytemplate",
+	"blueprint": "[assembly:/_pro/characters/templates/sapiensa/char_mamba_stagecrew.template?/outfit_stagecrew_m_heroa_v1.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"d028c990b95cedda",
+				{
+					"PatchPropertyValue": [
+						"m_pMeshResource",
+						{
+							"Set": {
+								"type": "ZRuntimeResourceID",
+								"value": {
+									"id": "[assembly:/_pro/characters/assets/individuals/marrakesh/tvcrew_cameraman_01/geometry/male_reg_tvcrew_cameraman.wl2?/glasses.weightedprim](bodypart).pc_weightedprim",
+									"type": "normal"
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

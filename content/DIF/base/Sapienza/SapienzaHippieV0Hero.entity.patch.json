@@ -1,0 +1,172 @@
+{
+	"factory": "[assembly:/_pro/characters/templates/sapiensa/char_sapienza_unique.template?/outfit_hippie_heroa_v0.entitytemplate].pc_entitytemplate",
+	"blueprint": "[assembly:/_pro/characters/templates/sapiensa/char_sapienza_unique.template?/outfit_hippie_heroa_v0.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{ "RemoveEntity": "d464fe842385f208" },
+		{
+			"PatchEntity": [
+				"960723c2b7a0141a",
+				{
+					"PatchPropertyValue": [
+						"m_aBodyParts",
+						{
+							"ArrayPatch": [
+								{
+									"type": "add",
+									"before": [],
+									"after": [
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "4c74fa9e6633aeba"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "2aaaf40cd345dae4"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "8457dbe5477573f0"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "ab9bffb6c1f9b85b"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "75e7bc30d8afbee7"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "48b49b7247d9818a"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "4172980e9632dd3f"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "91f913fe20820b17"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "5885fccebda2c3e4"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "2365186b081ce5ec"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "6d7de03377ba430f"
+											},
+											0
+										]
+									],
+									"item": {
+										"type": "SEntityTemplateReference",
+										"value": "feed4326c629ac3d"
+									}
+								}
+							]
+						},
+						true
+					]
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"feed4326c629ac3d",
+				{
+					"parent": "960723c2b7a0141a",
+					"name": "Mesh_Hat",
+					"factory": "[modules:/zbodypartentity.class].pc_entitytype",
+					"blueprint": "[modules:/zbodypartentity.class].pc_entityblueprint",
+					"properties": {
+						"m_pMeshResource": {
+							"type": "ZRuntimeResourceID",
+							"value": {
+								"id": "[assembly:/_pro/characters/assets/individuals/italy/hippie/geometry/male_reg_hippie.wl2?/bandana_02.weightedprim](bodypart).pc_weightedprim",
+								"type": "normal"
+							}
+						},
+						"m_IsHiddenInVR": { "type": "bool", "value": true }
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"feede4e3fa48d0bb",
+				{
+					"parent": "960723c2b7a0141a",
+					"name": "bandana",
+					"factory": "[assembly:/_pro/characters/assets/individuals/italy/hippie/materials/bandana.mi].pc_entitytype",
+					"blueprint": "[assembly:/_pro/characters/assets/individuals/italy/hippie/materials/bandana.mi].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"position": { "x": 0, "y": 0, "z": 0 },
+								"rotation": { "x": -0, "y": 0, "z": -0 }
+							}
+						},
+						"Texture2D_01_enab": {
+							"type": "bool",
+							"value": true
+						},
+						"Texture2D_01": {
+							"type": "ZRuntimeResourceID",
+							"value": {
+								"id": "[assembly:/_pro/characters/assets/individuals/italy/hippie/textures/male_reg_hippie_bandana_01.texture?/diffuse_b.tex](ascolormap).pc_tex",
+								"type": "normal"
+							}
+						},
+						"Clients": {
+							"type": "TArray<SEntityTemplateReference>",
+							"value": ["960723c2b7a0141a"],
+							"postInit": true
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "960723c2b7a0141a",
+							"postInit": true
+						}
+					}
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

@@ -1,0 +1,13 @@
+{
+	"id": "[assembly:/localization/hitman6/conversations/ui/pro/map_locations/map_areadiscovered_tiger.sweetmenutext].pc_localized-textlist",
+	"lines": {
+		"MAP_AREADISCOVERED_TIGER_MEDOWBROWNLOUNGE": {
+			"english": "Meadow<br>Brown<br>Lounge",
+			"german": "Meadow-<br>Brown-<br>Lounge",
+			"spanish": "Sala<br>Meadow<br>Brown"
+		},
+		"MAP_AREADISCOVERED_TIGER_DIRECTORSOFFICE": {
+			"english": "Manager's<br>Office"
+		}
+	}
+}

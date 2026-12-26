@@ -1,0 +1,25 @@
+{
+	"id": "[assembly:/localization/hitman6/conversations/ui/pro/live_s3/elusive_s3/et_lambic.sweetmenutext].pc_localized-textlist",
+	"lines": {
+		"SETPIECE_LAMBIC_CLONETANKS_TITLE": {
+			"chineseSimplified": "到达沸点",
+			"chineseTraditional": "到達沸點",
+			"english": "Boiling Point Reached",
+			"french": "Point d'ébullition atteint",
+			"german": "Siedepunkt erreicht",
+			"italian": "Punto di ebollizione raggiunto",
+			"japanese": "沸点に到達",
+			"russian": "Достигнута точка кипения",
+			"spanish": "Punto de ebullición alcanzado"
+		},
+		"UI_CONTRACT_LAMBIC_STARTINGLOCATION_DESC": {
+			"english": "47 has been embedded undercover as a bodyguard in the ICA delegation."
+		},
+		"UI_CONTRACT_LAMBIC_ACTOR_LAMBIC_DESC": {
+			"english": "Coming from a proud lineage of Belgian war heroes—men who boldly defected to France in protest of King Leopold's surrender in World War II—Valliant was born with rebellion in his blood. For him, honor was everything, and he upheld his family's legacy with unwavering commitment. After graduating at the top of his class from Paris Sciences et Lettres, he took the next, inevitable step: enlisting in the French Foreign Legion. But Valliant’s ambitions ran darker than mere duty. He craved something beyond glory… he wanted power. <br><br>After his service, he transformed into a mercenary—a soldier of fortune—and soon caught the attention of the ICA, who wasted no time in recruiting him. Valliant rose quickly through their ranks, earning a deadly reputation as ICA’s most ruthless operative. Swift, precise, and merciless, he was everything they needed—and for Valliant, the money and the thrill of absolute control were… intoxicating. Killing came naturally to him. <br><br>But power, he realized, could be wielded in more ways than one. Playing multiple sides, manipulating his targets, Valliant’s games soon became a dangerous liability for ICA. When they uncovered his double-dealings, ICA took swift action, eliminating their top agent… or so they thought. <br><br>Now, he’s back, and this time, ICA’s very foundation is under threat…"
+		},
+		"UI_CONTRACT_LAMBIC_STARTINGLOCATION_NAME": {
+			"english": "ICA Delegation"
+		}
+	}
+}

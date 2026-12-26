@@ -1,0 +1,96 @@
+{
+	"factory": "[assembly:/_pro/characters/templates/fox/char_fox_civilians.template?/outfit_fox_civilian_raver_m_actor_v4.entitytemplate].pc_entitytemplate",
+	"blueprint": "[assembly:/_pro/characters/templates/fox/char_fox_civilians.template?/outfit_fox_civilian_raver_m_actor_v4.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"ea1934ec28d14366",
+				{
+					"PatchPropertyValue": [
+						"m_aBodyParts",
+						{
+							"ArrayPatch": [
+								{
+									"type": "add",
+									"before": [
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "b5e5ea0b2c67cee6"
+											},
+											0
+										]
+									],
+									"after": [
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "0681be14fa9d39c8"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "7b01c6b27bac80bd"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "5f052f9b0784be63"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "bbd75e33ef04d101"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "a373f22cc9dbc6cd"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "2f5fe7878f6ff640"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "5d24f3c2a44761f8"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "17d2ae7571c9e286"
+											},
+											0
+										]
+									],
+									"item": {
+										"type": "SEntityTemplateReference",
+										"value": "b5e5ea0b2c67cee6"
+									}
+								}
+							]
+						},
+						true
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

@@ -1,0 +1,6 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/greedy/mission_raccoon/outfits_raccoon.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/greedy/mission_raccoon/outfits_raccoon.brick].pc_entityblueprint",
+	"patch": [{ "RemoveEntity": "947672219ac67e33" }],
+	"patchVersion": 7
+}

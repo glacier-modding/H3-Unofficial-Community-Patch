@@ -1,0 +1,31 @@
+{
+	"factory": "[assembly:/_pro/design/gamecore/crowd.template?/crowd.entitytemplate].pc_entitytype",
+	"blueprint": "[assembly:/_pro/design/gamecore/crowd.template?/crowd.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"1653f6782d947e0f",
+				{
+					"PatchPropertyValue": [
+						"m_bCastShadows",
+						{ "Set": { "type": "bool", "value": true } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"1653f6782d947e0f",
+				{
+					"PatchPropertyValue": [
+						"m_bCastShadowsPC",
+						{ "Set": { "type": "bool", "value": true } },
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

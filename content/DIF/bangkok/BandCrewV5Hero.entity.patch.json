@@ -1,0 +1,27 @@
+{
+	"factory": "[assembly:/_pro/characters/templates/bangkok/char_bangkok_workers.template?/outfit_bandcrew_m_heroa_v5.entitytemplate].pc_entitytemplate",
+	"blueprint": "[assembly:/_pro/characters/templates/bangkok/char_bangkok_workers.template?/outfit_bandcrew_m_heroa_v5.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"46055e60cf2b296a",
+				{
+					"PatchPropertyValue": [
+						"m_pMeshResource",
+						{
+							"Set": {
+								"type": "ZRuntimeResourceID",
+								"value": {
+									"id": "[assembly:/_pro/characters/assets/civilians/formal_01/geometry/male_reg_civ_photographer_01.wl2?/cap_01.weightedprim](bodypart).pc_weightedprim",
+									"type": "normal"
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

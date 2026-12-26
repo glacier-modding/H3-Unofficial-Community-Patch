@@ -1,0 +1,89 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/coastaltown/location.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/coastaltown/location.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"37c0d26d4e8945f1",
+				{
+					"PatchPropertyValue": [
+						"m_bIsLocked",
+						{ "Set": { "type": "bool", "value": false } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"37c0d26d4e8945f1",
+				{
+					"PatchPropertyValue": [
+						"m_bPathfindingObstacleEnabled",
+						{ "Set": { "type": "bool", "value": false } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"37c0d26d4e8945f1",
+				{
+					"PatchPropertyValue": [
+						"m_bManualClose",
+						{ "Set": { "type": "bool", "value": true } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"37c0d26d4e8945f1",
+				{
+					"PatchPropertyValue": [
+						"m_bValueOpenFromInside",
+						{ "Set": { "type": "bool", "value": true } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"37c0d26d4e8945f1",
+				{
+					"SetPropertyPostInit": [
+						"m_bValueOpenFromInside",
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"37c0d26d4e8945f1",
+				{
+					"PatchPropertyValue": [
+						"m_bValueOpenFromOutside",
+						{ "Set": { "type": "bool", "value": true } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"37c0d26d4e8945f1",
+				{
+					"SetPropertyPostInit": [
+						"m_bValueOpenFromOutside",
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

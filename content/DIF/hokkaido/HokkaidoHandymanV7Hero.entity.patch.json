@@ -1,0 +1,32 @@
+{
+	"factory": "[assembly:/_pro/characters/templates/hokkaido/char_hokkaido_workers.template?/outfit_handyman_m_heroa_v7.entitytemplate].pc_entitytemplate",
+	"blueprint": "[assembly:/_pro/characters/templates/hokkaido/char_hokkaido_workers.template?/outfit_handyman_m_heroa_v7.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"a60961dddcc81d83",
+				{
+					"PatchPropertyValue": [
+						"m_aBodyParts",
+						{
+							"ArrayPatch": [
+								{
+									"type": "remove",
+									"item": [
+										{
+											"type": "SEntityTemplateReference",
+											"value": "2139ed70f11088e6"
+										},
+										0
+									]
+								}
+							]
+						},
+						true
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

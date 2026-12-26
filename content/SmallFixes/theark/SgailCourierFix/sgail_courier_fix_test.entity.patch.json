@@ -1,0 +1,13 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/theark/override_whist.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/theark/override_whist.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"914fdc380efb25e1",
+				{ "RemoveProperty": "m_bStartEnabled" }
+			]
+		}
+	],
+	"patchVersion": 7
+}

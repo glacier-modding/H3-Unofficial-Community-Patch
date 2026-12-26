@@ -1,0 +1,32 @@
+{
+	"factory": "[assembly:/_pro/characters/templates/guards/bodyguard.template?/outfit_bodyguardb_heroa_v1.entitytemplate].pc_entitytemplate",
+	"blueprint": "[assembly:/_pro/characters/templates/guards/bodyguard.template?/outfit_bodyguardb_heroa_v1.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"e3e4b03dbfc2e215",
+				{
+					"PatchPropertyValue": [
+						"m_aBodyParts",
+						{
+							"ArrayPatch": [
+								{
+									"type": "remove",
+									"item": [
+										{
+											"type": "SEntityTemplateReference",
+											"value": "3ffd6efd42849b89"
+										},
+										0
+									]
+								}
+							]
+						},
+						true
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

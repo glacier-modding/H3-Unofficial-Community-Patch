@@ -1,0 +1,61 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/salty/mission_seagull/scenario_seagull.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/salty/mission_seagull/scenario_seagull.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"f65e32cacb301313",
+				{
+					"PatchPropertyValue": [
+						"m_bVisible",
+						{ "Set": { "type": "bool", "value": false } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"f65e32cacb301313",
+				{ "SetPropertyPostInit": ["m_bVisible", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"2c7175d92443a556",
+				{
+					"PatchPropertyValue": [
+						"m_bVisible",
+						{ "Set": { "type": "bool", "value": false } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"2c7175d92443a556",
+				{ "SetPropertyPostInit": ["m_bVisible", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"3878186a799af8df",
+				{
+					"PatchPropertyValue": [
+						"m_bVisible",
+						{ "Set": { "type": "bool", "value": false } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"3878186a799af8df",
+				{ "SetPropertyPostInit": ["m_bVisible", false] }
+			]
+		}
+	],
+	"patchVersion": 7
+}

@@ -1,0 +1,63 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/ancestral/elusive_vesper.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/ancestral/elusive_vesper.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"d94d7093a5962d81",
+				{
+					"PatchPropertyValue": [
+						"m_eRequiredVoiceVariation",
+						{
+							"Set": {
+								"type": "EActorVoiceVariation",
+								"value": "eAVV_CIVMALE07"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"d94d7093a5962d81",
+				{
+					"SetPropertyPostInit": [
+						"m_eRequiredVoiceVariation",
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"7e2e6b1689a87a6b",
+				{
+					"PatchPropertyValue": [
+						"m_eRequiredVoiceVariation",
+						{
+							"Set": {
+								"type": "EActorVoiceVariation",
+								"value": "eAVV_CIVMALE11"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"7e2e6b1689a87a6b",
+				{
+					"SetPropertyPostInit": [
+						"m_eRequiredVoiceVariation",
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

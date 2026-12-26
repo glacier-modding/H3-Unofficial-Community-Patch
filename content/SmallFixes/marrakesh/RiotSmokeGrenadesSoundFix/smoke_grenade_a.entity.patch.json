@@ -1,0 +1,39 @@
+{
+	"factory": "[assembly:/_pro/environment/templates/props/accessories/demonstration_assets_a.template?/smoke_grenade_a.entitytemplate].pc_entitytype",
+	"blueprint": "[assembly:/_pro/environment/templates/props/accessories/demonstration_assets_a.template?/smoke_grenade_a.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"d4ad3e24de1db324",
+				{
+					"PatchPropertyValue": [
+						"m_bValue",
+						{ "Set": { "type": "bool", "value": true } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"d4ad3e24de1db324",
+				{ "SetPropertyPostInit": ["m_bValue", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"67774755d2addd7c",
+				{
+					"AddPropertyAlias": [
+						"On",
+						{
+							"originalProperty": "m_bValue",
+							"originalEntity": "d4ad3e24de1db324"
+						}
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

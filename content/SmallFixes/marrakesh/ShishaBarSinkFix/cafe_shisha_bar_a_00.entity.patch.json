@@ -1,0 +1,121 @@
+{
+	"factory": "[assembly:/_pro/environment/templates/props/furniture/cafe_furniture_marrakesh_a.template?/cafe_shisha_bar_a_00.entitytemplate].pc_entitytype",
+	"blueprint": "[assembly:/_pro/environment/templates/props/furniture/cafe_furniture_marrakesh_a.template?/cafe_shisha_bar_a_00.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"c990b21a4f1e9256",
+				{
+					"PatchPropertyValue": [
+						"Subtract_03_V2_op",
+						{
+							"Set": {
+								"type": "IRenderMaterialEntity.EModifierOperation",
+								"value": "eReplace"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"c990b21a4f1e9256",
+				{ "SetPropertyPostInit": ["Subtract_03_V2_op", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"c990b21a4f1e9256",
+				{
+					"PatchPropertyValue": [
+						"Subtract_03_V2",
+						{ "Set": { "type": "float32", "value": 0 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"c990b21a4f1e9256",
+				{ "SetPropertyPostInit": ["Subtract_03_V2", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"8c1e3673aca5cf69",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": -3.177,
+										"y": 1.151,
+										"z": 1
+									},
+									"rotation": {
+										"x": -0,
+										"y": 0,
+										"z": -0
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"647a60db86917f98",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": -3.177,
+										"y": 1.151,
+										"z": 0.914
+									},
+									"rotation": {
+										"x": -0,
+										"y": 0,
+										"z": -0
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"89da79e0721d56a2",
+				{
+					"PatchPropertyValue": [
+						"m_eidParent",
+						{
+							"Set": {
+								"type": "SEntityTemplateReference",
+								"value": "1cd26085e5a03c04"
+							}
+						},
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

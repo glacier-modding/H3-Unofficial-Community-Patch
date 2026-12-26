@@ -1,0 +1,91 @@
+{
+	"factory": "[assembly:/_pro/items/templates/quest/badges_a.template?/itemart_interpol_badge_a.entitytemplate].pc_entitytype",
+	"blueprint": "[assembly:/_pro/items/templates/quest/badges_a.template?/itemart_interpol_badge_a.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"67928e8781c109b6",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": 11.92363,
+										"y": -0.385942,
+										"z": 0.684854
+									},
+									"rotation": {
+										"x": -179.53355,
+										"y": -0.14346877,
+										"z": -90
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"ca24b88ee4b339c4",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": -1,
+										"y": 0,
+										"z": 0
+									},
+									"rotation": {
+										"x": -179.53355,
+										"y": -0.14346877,
+										"z": -90
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"1e560efd127f1916",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": 0.026875,
+										"y": -0.000492,
+										"z": -0.004038
+									},
+									"rotation": {
+										"x": -179.53355,
+										"y": -0.14346877,
+										"z": -90
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

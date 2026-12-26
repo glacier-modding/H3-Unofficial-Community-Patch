@@ -1,0 +1,55 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/bangkok/dressing_hotel_floor2_tiger.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/bangkok/dressing_hotel_floor2_tiger.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"b69c0730104aa95b",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": -0.10269931,
+										"y": -4.537007,
+										"z": -1.188549
+									},
+									"rotation": {
+										"x": -0,
+										"y": 0,
+										"z": 107.00043
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"b69c0730104aa95b",
+				{
+					"PatchPropertyValue": [
+						"m_eidParent",
+						{
+							"Set": {
+								"type": "SEntityTemplateReference",
+								"value": {
+									"ref": "ef758f8ec48ff8f5",
+									"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

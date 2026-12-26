@@ -1,0 +1,35 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"21509437ce903968",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": 31.89566,
+										"y": 58.28816,
+										"z": 11
+									},
+									"rotation": {
+										"x": -0,
+										"y": 0,
+										"z": -180
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

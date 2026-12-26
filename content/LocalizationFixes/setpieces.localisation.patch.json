@@ -1,0 +1,8 @@
+{
+	"id": "[assembly:/localization/hitman6/conversations/ui/pro/setpieces.sweetmenutext].pc_localized-textlist",
+	"lines": {
+		"SETPIECES_LOCALIZATION_PROMPT_STARTDRINKINGGAME": {
+			"english": "Join Sierra's drinking game"
+		}
+	}
+}

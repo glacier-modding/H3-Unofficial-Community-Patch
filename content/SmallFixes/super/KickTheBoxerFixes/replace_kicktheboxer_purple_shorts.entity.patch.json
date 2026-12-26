@@ -1,0 +1,205 @@
+{
+	"factory": "[assembly:/_pro/characters/templates/hero/agent47/agent47_outfits.template?/outfit_agent47_kicktheboxer_purple_heroa_v0.entitytemplate].pc_entitytemplate",
+	"blueprint": "[assembly:/_pro/characters/templates/hero/agent47/agent47_outfits.template?/outfit_agent47_kicktheboxer_purple_heroa_v0.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"7699f3603c049828",
+				{
+					"PatchPropertyValue": [
+						"m_fRadius",
+						{
+							"Set": {
+								"type": "float32",
+								"value": 0.15000000596046448
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"7ee9f8a91ef18466",
+				{
+					"PatchPropertyValue": [
+						"m_fRadius",
+						{
+							"Set": {
+								"type": "float32",
+								"value": 0.10999999940395355
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"6e5f632cb49c09fd",
+				{
+					"PatchPropertyValue": [
+						"m_fRadius",
+						{
+							"Set": {
+								"type": "float32",
+								"value": 0.10999999940395355
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"efccb2e7122a4218",
+				{
+					"PatchPropertyValue": [
+						"m_fRadius",
+						{
+							"Set": {
+								"type": "float32",
+								"value": 0.11999999731779099
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"0e58631af6b03a2f",
+				{
+					"PatchPropertyValue": [
+						"m_pMeshResource",
+						{
+							"Set": {
+								"type": "ZRuntimeResourceID",
+								"value": {
+									"id": "[assembly:/_pro/characters/assets/individuals/magpie/conor_mcgregor/geometry/conor_mcgregor_body.wl2?/shorts.weightedprim](bodypart).pc_weightedprim",
+									"type": "normal"
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"1f753c1eeb952ada",
+				{
+					"PatchPropertyValue": [
+						"m_fRadius",
+						{
+							"Set": {
+								"type": "float32",
+								"value": 0.15000000596046448
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"5d78508dd30d105f",
+				{
+					"PatchPropertyValue": [
+						"m_fRadius",
+						{
+							"Set": {
+								"type": "float32",
+								"value": 0.11999999731779099
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"24ceb24873db4d30",
+				{ "SetName": "conor_mcgregor_shorts" }
+			]
+		},
+		{
+			"PatchEntity": [
+				"24ceb24873db4d30",
+				{
+					"SetFactory": "[assembly:/_pro/characters/assets/individuals/magpie/conor_mcgregor/materials/conor_mcgregor_shorts.mi].pc_entitytype"
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"24ceb24873db4d30",
+				{
+					"SetBlueprint": "[assembly:/_pro/characters/assets/individuals/magpie/conor_mcgregor/materials/conor_mcgregor_shorts.mi].pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"a67e7c5409cf405b",
+				{
+					"PatchPropertyValue": [
+						"m_pMeshResource",
+						{
+							"Set": {
+								"type": "ZRuntimeResourceID",
+								"value": {
+									"id": "[assembly:/_pro/characters/assets/individuals/magpie/conor_mcgregor/geometry/conor_mcgregor_body.wl2?/shorts.weightedprim](bodypart).pc_weightedprim",
+									"type": "normal"
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"f02fdb8f447aadec",
+				{
+					"PatchPropertyValue": [
+						"m_fRadius",
+						{
+							"Set": {
+								"type": "float32",
+								"value": 0.15000000596046448
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"c7cce8093e63e3b2",
+				{
+					"PatchPropertyValue": [
+						"m_fRadius",
+						{
+							"Set": {
+								"type": "float32",
+								"value": 0.15000000596046448
+							}
+						},
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

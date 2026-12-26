@@ -1,0 +1,43 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/miami/location.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/miami/location.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"9bf87d4396e3ad1a",
+				{
+					"AddEventConnection": [
+						"SierraOutOfCar",
+						"In",
+						"67ef5d5ae239dfba"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"9bf87d4396e3ad1a",
+				{
+					"AddEventConnection": [
+						"MosesGetOutSugarCutScene",
+						"disableTimer",
+						"3b92478ce2999017"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"9bf87d4396e3ad1a",
+				{
+					"AddEventConnection": [
+						"SierraGetOutSugarCutScene",
+						"disableTimer",
+						"3b92478ce2999017"
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

@@ -1,0 +1,91 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/skunk/scenario_gartersnake.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/skunk/scenario_gartersnake.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"ce02eb89bd3d587a",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": -0.8809166,
+										"y": 0.035555787,
+										"z": 1.4084358
+									},
+									"rotation": {
+										"x": -135.1121,
+										"y": -35.090145,
+										"z": -15.742524
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"e9568f9cb5a39b89",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": 0.88167953,
+										"y": 0.03455633,
+										"z": 1.4093866
+									},
+									"rotation": {
+										"x": -136.0861,
+										"y": -30.58431,
+										"z": -42.455883
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"96e56231d2a12ab9",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": 143.1306,
+										"y": -74.92843,
+										"z": 2.883728
+									},
+									"rotation": {
+										"x": -0,
+										"y": 0,
+										"z": 89.97204
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

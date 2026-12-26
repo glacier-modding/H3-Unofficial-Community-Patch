@@ -1,0 +1,27 @@
+{
+	"id": "[assembly:/localization/hitman6/conversations/ui/pro/online/repository/items_elusivetargets.sweetmenutext].pc_localized-textlist",
+	"lines": {
+		"F8B7E382-6893-48B5-B34E-AEC668D20564_KEY_MARAKECH_ET_GUESTLIST_DESCRIPTION": {
+			"chineseSimplified": "含有恐怖晚宴客户名单的平板电脑",
+			"chineseTraditional": "包含恐懼晚宴客戶名單的平板電腦",
+			"english": "Tablet contains the Soirée Horrible client list",
+			"french": "La tablette contient la liste des clients de Soirée horrible.",
+			"german": "Tablet enthält die Kundenliste des Soirée Horrible",
+			"italian": "Il tablet contiene la lista clienti di Soirée Horrible",
+			"japanese": "ソワレ・ホリブルの顧客リストが記録されたタブレット",
+			"russian": "Планшет содержит список клиентов «Суаре Хоррибль»",
+			"spanish": "La tableta contiene la lista de clientes de la Soirée Horrible."
+		},
+		"F8B7E382-6893-48B5-B34E-AEC668D20564_KEY_MARAKECH_ET_GUESTLIST_TITLE": {
+			"chineseSimplified": "客户名单",
+			"chineseTraditional": "客戶名單",
+			"english": "Client List",
+			"french": "Liste des clients",
+			"german": "Kundenliste",
+			"italian": "Lista clienti",
+			"japanese": "顧客リスト",
+			"russian": "Список клиентов",
+			"spanish": "Lista de clientes"
+		}
+	}
+}

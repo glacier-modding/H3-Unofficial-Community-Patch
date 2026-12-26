@@ -1,0 +1,33 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/hokkaido/mission_guidance.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/hokkaido/mission_guidance.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"ac2a0a33edccdab9",
+				{
+					"PatchPropertyValue": [
+						"m_pImageRID",
+						{
+							"Set": {
+								"type": "ZRuntimeResourceID",
+								"value": {
+									"id": "[assembly:/_pro/online/default/cloudstorage/resources/images/opportunities/hokkaido/hokkaido_opp_kaimalfunction.jpg].pc_gfx",
+									"type": "normal"
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"ac2a0a33edccdab9",
+				{ "SetPropertyPostInit": ["m_pImageRID", false] }
+			]
+		}
+	],
+	"patchVersion": 7
+}

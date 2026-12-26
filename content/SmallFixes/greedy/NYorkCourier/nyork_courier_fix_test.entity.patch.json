@@ -1,0 +1,13 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/greedy/mission_raccoon/override_blackjack.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/greedy/mission_raccoon/override_blackjack.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"26814c434c7ecf01",
+				{ "RemoveProperty": "m_bStartEnabled" }
+			]
+		}
+	],
+	"patchVersion": 7
+}

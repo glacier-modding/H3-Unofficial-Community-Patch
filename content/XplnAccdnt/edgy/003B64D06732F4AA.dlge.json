@@ -1,0 +1,59 @@
+{
+	"$schema": "https://tonytools.win/schemas/sweet/dialogevent.schema.json",
+	"id": "[assembly:/localization/hitman6/conversations/ai/fox_icaagent_m07/inca_xplnaccdnt_fox_icaagent_m07.sweetdialog].pc_dialogevent",
+	"ditl": "[assembly:/localization/hitman6.sweet].pc_dialogsoundtemplatelist",
+	"clng": "[assembly:/localization/hitman6.sweet].pc_cascadinglanguagedependencies",
+	"root": {
+		"type": "Random",
+		"containers": [
+			{
+				"type": "WavFile",
+				"name": "inca_xplnaccdnt_fox_icaagent_m07_fox_icaagent_m07_003",
+				"weight": 0.2,
+				"soundtag": "In-world_AI_Important",
+				"languages": {
+					"en": {
+						"wav": "[assembly:/sound/wwise/originals/voices/english(us)/ai/fox_icaagent_m07/inca_xplnaccdnt_fox_icaagent_m07_fox_icaagent_m07_003.wav].pc_wes",
+						"anim": "[assembly:/_pro/facefx/exported_animation/english(us)/ai/fox_icaagent_m07/inca_xplnaccdnt_fox_icaagent_m07_fox_icaagent_m07_003.animset].pc_animset"
+					}
+				}
+			},
+			{
+				"type": "WavFile",
+				"name": "inca_xplnaccdnt_fox_icaagent_m07_fox_icaagent_m07_005",
+				"weight": 0.2,
+				"soundtag": "In-world_AI_Important",
+				"languages": {
+					"en": {
+						"wav": "[assembly:/sound/wwise/originals/voices/english(us)/ai/fox_icaagent_m07/inca_xplnaccdnt_fox_icaagent_m07_fox_icaagent_m07_005.wav].pc_wes",
+						"anim": "[assembly:/_pro/facefx/exported_animation/english(us)/ai/fox_icaagent_m07/inca_xplnaccdnt_fox_icaagent_m07_fox_icaagent_m07_005.animset].pc_animset"
+					}
+				}
+			},
+			{
+				"type": "WavFile",
+				"name": "inca_xplnaccdnt_fox_icaagent_m07_fox_icaagent_m07_006",
+				"weight": 0.3,
+				"soundtag": "In-world_AI_Important",
+				"languages": {
+					"en": {
+						"wav": "[assembly:/sound/wwise/originals/voices/english(us)/ai/fox_icaagent_m07/inca_xplnaccdnt_fox_icaagent_m07_fox_icaagent_m07_006.wav].pc_wes",
+						"anim": "[assembly:/_pro/facefx/exported_animation/english(us)/ai/fox_icaagent_m07/inca_xplnaccdnt_fox_icaagent_m07_fox_icaagent_m07_006.animset].pc_animset"
+					}
+				}
+			},
+			{
+				"type": "WavFile",
+				"name": "inca_xplnaccdnt_fox_icaagent_m07_fox_icaagent_m07_007",
+				"weight": 0.3,
+				"soundtag": "In-world_AI_Important",
+				"languages": {
+					"en": {
+						"wav": "[assembly:/sound/wwise/originals/voices/english(us)/ai/fox_icaagent_m07/inca_xplnaccdnt_fox_icaagent_m07_fox_icaagent_m07_007.wav].pc_wes",
+						"anim": "[assembly:/_pro/facefx/exported_animation/english(us)/ai/fox_icaagent_m07/inca_xplnaccdnt_fox_icaagent_m07_fox_icaagent_m07_007.animset].pc_animset"
+					}
+				}
+			}
+		]
+	}
+}

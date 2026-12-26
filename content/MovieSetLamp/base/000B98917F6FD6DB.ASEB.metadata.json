@@ -1,0 +1,8 @@
+{
+	"id": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/materials/props/lamps/movie_set_lamp_d.mi].entitytype,[modules:/zlightsaveaspect.class].entitytype).pc_entityblueprint",
+	"type": "ASEB",
+	"references": [
+		"[assembly:/_pro/environment/materials/props/lamps/movie_set_lamp_d.mi].pc_entityblueprint",
+		"[modules:/zlightsaveaspect.class].pc_entityblueprint"
+	]
+}

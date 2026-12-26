@@ -1,0 +1,10 @@
+{
+	"id": "[assembly:/_pro/items/geometry/gadget/hitman_comic_a.wl2?/hitman_comic_a_placed.prim].pc_prim",
+	"type": "PRIM",
+	"references": [
+		{
+			"id": "[assembly:/_pro/items/materials/gadget/hitman_comic_a.mi].pc_mi",
+			"type": "normal"
+		}
+	]
+}

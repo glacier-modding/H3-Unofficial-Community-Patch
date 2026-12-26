@@ -1,0 +1,64 @@
+{
+	"id": "[assembly:/_pro/environment/materials/props/accessories/nitrousgel_a_glass_bellini.mi].pc_mi",
+	"name": "nitrousgel_a_glass_bellini.mi",
+	"type": "Standard",
+	"class": "[[assembly:/_pro/environment/materialclasses/basicmaterial_glass_cheap.materialclass].fx](dx11).pc_mate",
+	"descriptor": "[assembly:/_pro/effects/templates/materialdescriptors/fx_md_env_glass.template?/fx_md_env_glass.entitytemplate].pc_entityresource",
+	"classFlags": {
+		"emissive": true,
+		"primStandard": true,
+		"usesDefaultVS": true,
+		"alpha": true,
+		"usesSimpleShader": true,
+		"sampleLighting": true
+	},
+	"instanceFlags": {
+		"transEmissive": true,
+		"opaqueLit": true,
+		"disableShaderLod": true
+	},
+	"renderState": {
+		"enabled": true,
+		"blendEnabled": true,
+		"blendMode": "Trans",
+		"decalBlendDiffuse": 0,
+		"decalBlendNormal": 0,
+		"decalBlendSpecular": 0,
+		"decalBlendRoughness": 0,
+		"decalBlendEmission": 0,
+		"alphaTestEnabled": false,
+		"alphaReference": 255,
+		"fogEnabled": true,
+		"opacity": 1.0,
+		"cullingMode": "DontCare",
+		"zBias": 0,
+		"zOffset": 0.0,
+		"subsurfaceRed": 0.0,
+		"subsurfaceGreen": 0.0,
+		"subsurfaceBlue": 0.0,
+		"subsurfaceValue": 0.0
+	},
+	"properties": {
+		"Diff_Albedo_Value": { "enabled": true, "value": 0.25 },
+		"ConstantVector1D_05_Value": { "enabled": true, "value": 1.0 },
+		"ConstantVector1D_04_Value": { "enabled": true, "value": 0.0 },
+		"ConstantVector1D_06_Value": { "enabled": true, "value": 1.0 },
+		"ConstantVector1D_10_Value": { "enabled": true, "value": 1.0 },
+		"ConstantVector1D_07_Value": { "enabled": true, "value": 0.5 },
+		"mapTexture2D_03": {
+			"enabled": true,
+			"value": "[assembly:/_pro/environment/textures/props/accessories/nitrousgel_a.texture?/specular_a.tex](ascolormap).pc_tex",
+			"type": "AsColorMap"
+		},
+		"mapTexture2D_01": {
+			"enabled": true,
+			"value": "[assembly:/_pro/environment/textures/props/accessories/nitrousgel_a.texture?/diffuse_a.tex](asnormalmap).pc_tex",
+			"type": "AsNormalMap"
+		},
+		"mapTexture2D_04": {
+			"enabled": true,
+			"value": "[assembly:/_pro/environment/textures/props/accessories/nitrousgel_a.texture?/specular_a.tex](ascolormap).pc_tex",
+			"type": "AsColorMap"
+		}
+	}
+}

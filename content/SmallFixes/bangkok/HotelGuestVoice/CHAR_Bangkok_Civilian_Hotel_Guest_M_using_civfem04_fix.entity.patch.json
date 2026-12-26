@@ -1,0 +1,24 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/bangkok/mission_zika.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/bangkok/mission_zika.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"24c1bc75a124b3d7",
+				{
+					"PatchPropertyValue": [
+						"m_eRequiredVoiceVariation",
+						{
+							"Set": {
+								"type": "EActorVoiceVariation",
+								"value": "eAVV_Undefined"
+							}
+						},
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

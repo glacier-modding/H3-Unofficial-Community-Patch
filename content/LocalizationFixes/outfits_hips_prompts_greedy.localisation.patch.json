@@ -1,0 +1,40 @@
+{
+	"id": "[assembly:/localization/hitman6/conversations/ui/pro/outfits_hips_prompts_greedy.sweetmenutext].pc_localized-textlist",
+	"lines": {
+		"OUTFITS_HIPS_PROMPTS_GREEDY_FIREDBANKER": {
+			"english": "as a Fired Banker",
+			"german": "als entlassener Banker",
+			"italian": "come banchiere licenziato",
+			"russian": "как уволенный работник",
+			"spanish": "como banquero despedido"
+		},
+		"OUTFITS_HIPS_PROMPTS_GREEDY_MAINTENANCE": {
+			"english": "as a Janitor",
+			"german": "als Hausmeister",
+			"italian": "come custode",
+			"russian": "как уборщик",
+			"spanish": "como conserje"
+		},
+		"OUTFITS_HIPS_PROMPTS_GREEDY_BANKTELLER": {
+			"english": "as a Bank Teller",
+			"german": "als Kassierer",
+			"italian": "come cassiere",
+			"russian": "как операционист",
+			"spanish": "como cajero"
+		},
+		"OUTFITS_HIPS_PROMPTS_GREEDY_INVESTMENTBANKER": {
+			"english": "as an Investment Banker",
+			"german": "als Investmentbanker",
+			"italian": "come investitore",
+			"russian": "как специалист по инвестициям",
+			"spanish": "como banquero de inversiones"
+		},
+		"OUTFITS_HIPS_PROMPTS_GREEDY_JOBAPPLICANT": {
+			"english": "as a Job Applicant",
+			"german": "als Jobbewerber",
+			"italian": "come candidato",
+			"russian": "как кандидат",
+			"spanish": "como aspirante"
+		}
+	}
+}

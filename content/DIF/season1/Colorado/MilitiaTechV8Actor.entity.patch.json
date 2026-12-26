@@ -1,0 +1,110 @@
+{
+	"factory": "[assembly:/_pro/characters/templates/colorado/char_colorado_guards.template?/outfit_militiatechnician_m_actor_v8.entitytemplate].pc_entitytemplate",
+	"blueprint": "[assembly:/_pro/characters/templates/colorado/char_colorado_guards.template?/outfit_militiatechnician_m_actor_v8.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"cb6c86e392be8985",
+				{
+					"PatchPropertyValue": [
+						"m_aBodyParts",
+						{
+							"ArrayPatch": [
+								{
+									"type": "add",
+									"before": [
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "f4ad7e127f18ec95"
+											},
+											0
+										]
+									],
+									"after": [
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "6821650b50b6417f"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "7a3ff32621ae7949"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "6486897cd07ddf5a"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "d0f0a2c89e6a001c"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "89d1f5984b4c7ffd"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "91ef76c60889c67f"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "187d6880427cff03"
+											},
+											0
+										]
+									],
+									"item": {
+										"type": "SEntityTemplateReference",
+										"value": "cafec0d3fdb9e1a4"
+									}
+								}
+							]
+						},
+						true
+					]
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafec0d3fdb9e1a4",
+				{
+					"parent": "cb6c86e392be8985",
+					"name": "Part_Headset",
+					"factory": "[modules:/zbodypartentity.class].pc_entitytype",
+					"blueprint": "[modules:/zbodypartentity.class].pc_entityblueprint",
+					"properties": {
+						"m_pMeshResource": {
+							"type": "ZRuntimeResourceID",
+							"value": {
+								"id": "[assembly:/_pro/characters/assets/guards/colorado/militia_technician/geometry/male_reg_militia_technician.wl2?/headsset.weightedprim](bodypart).pc_weightedprim",
+								"type": "normal"
+							}
+						},
+						"m_IsHiddenInVR": { "type": "bool", "value": true }
+					}
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

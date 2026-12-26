@@ -1,0 +1,54 @@
+{
+	"id": "[assembly:/_pro/environment/geometry/levels/paris_fashionshow/palace_inside_1stfloor.wl2?/palace_1stf_corridor_d_00.prim].pc_prim",
+	"type": "PRIM",
+	"references": [
+		{
+			"id": "[assembly:/_pro/environment/materials/props/furniture/restaurant_furniture_stainlesssteel_decals_a.mi].pc_mi",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/environment/materials/generic/floor/parquet_diamond_b.mi].pc_mi",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/environment/materials/generic/wall/whitemarble_a.mi].pc_mi",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/environment/materials/generic/ceiling/molding_classic_stuccopanel_talling_b.mi].pc_mi",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/environment/materials/generic/ceiling/molding_classic_stuccopanel_b.mi].pc_mi",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/environment/materials/generic/trim/trims_baroque_stone_a_01.mi].pc_mi",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/environment/materials/generic/wall/panel_gold_ornate_a.mi].pc_mi",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/environment/materials/generic/trim/trims_baroque_stone_a.mi].pc_mi",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/environment/materials/generic/trim/trims_baroque_goldcarving_a.mi].pc_mi",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/environment/materials/generic/wall/doorframe_stone_a01.mi].pc_mi",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/environment/materials/generic/wall/doorframe_stone_a.mi].pc_mi",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/environment/materials/generic/wall/blackmarble_a.mi].pc_mi",
+			"type": "normal"
+		}
+	]
+}

@@ -1,0 +1,67 @@
+{
+	"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_llama_unique.template?/setpiece_llama_general_pickablegrapevine.entitytemplate].pc_entitytype",
+	"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_llama_unique.template?/setpiece_llama_general_pickablegrapevine.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"159acb3136a91f34",
+				{
+					"PatchPropertyValue": [
+						"m_fLODScale",
+						{ "Set": { "type": "float32", "value": 1 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"ec5824b82d9ff493",
+				{
+					"PatchPropertyValue": [
+						"m_fLODOffset",
+						{ "Set": { "type": "float32", "value": 0 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"66c92da28512c441",
+				{
+					"PatchPropertyValue": [
+						"m_fLODOffset",
+						{ "Set": { "type": "float32", "value": 0 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"663f738285bec409",
+				{
+					"PatchPropertyValue": [
+						"m_fLODOffset",
+						{ "Set": { "type": "float32", "value": 0 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"520fc9393b177bf5",
+				{
+					"PatchPropertyValue": [
+						"m_fLODOffset",
+						{ "Set": { "type": "float32", "value": 0 } },
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

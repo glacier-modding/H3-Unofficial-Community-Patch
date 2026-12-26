@@ -1,0 +1,35 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/theark/elusive_skittlebomb.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/theark/elusive_skittlebomb.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"80e569cdfb2d7ba7",
+				{
+					"PatchPropertyValue": [
+						"m_eRequiredVoiceVariation",
+						{
+							"Set": {
+								"type": "EActorVoiceVariation",
+								"value": "eAVV_CIVMALE09"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"80e569cdfb2d7ba7",
+				{
+					"SetPropertyPostInit": [
+						"m_eRequiredVoiceVariation",
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

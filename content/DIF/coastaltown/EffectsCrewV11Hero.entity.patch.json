@@ -1,0 +1,27 @@
+{
+	"factory": "[assembly:/_pro/characters/templates/sapiensa/char_copperhead_crew.template?/outfit_effects_male_heroa_v11.entitytemplate].pc_entitytemplate",
+	"blueprint": "[assembly:/_pro/characters/templates/sapiensa/char_copperhead_crew.template?/outfit_effects_male_heroa_v11.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"1faf05e91d27c781",
+				{
+					"PatchPropertyValue": [
+						"m_pMeshResource",
+						{
+							"Set": {
+								"type": "ZRuntimeResourceID",
+								"value": {
+									"id": "[assembly:/_pro/characters/assets/workers/eventscrew_01/geometry/malereg_crew_fashionshow.wl2?/earprotect_cap.weightedprim](bodypart).pc_weightedprim",
+									"type": "normal"
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

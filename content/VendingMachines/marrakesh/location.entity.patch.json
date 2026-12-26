@@ -1,0 +1,23 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/marrakesh/location.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/marrakesh/location.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"1c90a8992b018dec",
+				{
+					"SetFactory": "[assembly:/_pro/environment/templates/props/street_props/street_electrical_props_a.template?/vending_machine_soda_a.entitytemplate](doormaterial+[assembly:/_pro/environment/materials/props/electronic/vending_machine_soda_d.mi].entitytype).pc_entitytype"
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"1c90a8992b018dec",
+				{
+					"SetBlueprint": "[assembly:/_pro/environment/templates/props/street_props/street_electrical_props_a.template?/vending_machine_soda_a.entitytemplate](doormaterial+[assembly:/_pro/environment/materials/props/electronic/vending_machine_soda_d.mi].entitytype).pc_entityblueprint"
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

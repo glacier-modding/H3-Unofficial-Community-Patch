@@ -1,0 +1,35 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/colombia/scenario_hippo.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/colombia/scenario_hippo.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"7d585a96c53c7071",
+				{ "SetName": "laundry_carts_a" }
+			]
+		},
+		{
+			"PatchEntity": [
+				"7d585a96c53c7071",
+				{
+					"SetFactory": "[assembly:/_pro/environment/geometry/props/containers/laundry_carts_a.wl2?/laundry_carts_a.prim].pc_entitytype"
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"e761f06c24b89097",
+				{ "SetName": "laundry_carts_a_02" }
+			]
+		},
+		{
+			"PatchEntity": [
+				"e761f06c24b89097",
+				{
+					"SetFactory": "[assembly:/_pro/environment/geometry/props/containers/laundry_carts_a.wl2?/laundry_carts_a.prim].pc_entitytype"
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

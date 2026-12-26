@@ -1,0 +1,58 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/ancestral/outfits_bulldog.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/ancestral/outfits_bulldog.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"43b3f13bcc6fb64e",
+				{
+					"PatchPropertyValue": [
+						"m_eOutfitAICategory",
+						{
+							"Set": {
+								"type": "EOutfitAICategory",
+								"value": "OAC_PrivateEye"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"e0e64f39e104904c",
+				{
+					"PatchPropertyValue": [
+						"m_eOutfitAICategory",
+						{
+							"Set": {
+								"type": "EOutfitAICategory",
+								"value": "OAC_Security"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"e3f9ebb35328739b",
+				{
+					"PatchPropertyValue": [
+						"m_eOutfitAICategory",
+						{
+							"Set": {
+								"type": "EOutfitAICategory",
+								"value": "OAC_FamilyGrd"
+							}
+						},
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

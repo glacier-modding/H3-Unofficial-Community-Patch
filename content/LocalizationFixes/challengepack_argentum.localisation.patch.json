@@ -1,0 +1,20 @@
+{
+	"id": "[assembly:/localization/hitman6/conversations/ui/pro/live_s3/challenge_s3/challengepack_argentum.sweetmenutext].pc_localized-textlist",
+	"lines": {
+		"CHALLENGEPACK_ARGENTUM_WOLVERINEFINISHER_DESC": {
+			"spanish": "<li>Completa «Explosiones desatadas».</li><li>Elimina a todos los guardias del tren durante la misión «Intocable» en los Cárpatos, Rumanía.</li><li>Acaba con todo con un viaje por los recuerdos.</li>"
+		},
+		"CHALLENGEPACK_ARGENTUM_WRAPPER_DESC": {
+			"spanish": "Completa todos los desafíos de Código 47. <li>El Dragón Rojo</li><li>Saluda a mi amiguito</li><li>Tradiciones del oficio</li><li>Explosiones desatadas</li><li>La artimaña</li>"
+		},
+		"CHALLENGEPACK_ARGENTUM_TIGERDROWNER_NAME": {
+			"spanish": "Tradiciones del oficio"
+		},
+		"CHALLENGEPACK_ARGENTUM_FOXEXPLODER_DESC": {
+			"spanish": "<li>Completa «Tradiciones del oficio».</li><li>Elimina a 5 agentes de la ICA con explosivos durante la misión «Superdepredador» en Berlín, Alemania.</li><li>Hay que conseguir todas las eliminaciones en una misma partida.</li>"
+		},
+		"CHALLENGEPACK_ARGENTUM_TIGERDROWNER_DESC": {
+			"spanish": "<li>Completa «Saluda a mi amiguito».</li><li>Elimina a cualquier objetivo en Bangkok, Tailandia ahogándolo.</li>"
+		}
+	}
+}

@@ -1,0 +1,11 @@
+{
+	"id": "[assembly:/_pro/characters/assets/guards/hokkaido/resort_security/geometry/male_reg_resort_security.wl2?/holster.weightedprim](bodypart).pc_weightedprim",
+	"type": "PRIM",
+	"references": [
+		"[assembly:/_pro/characters/assets/guards/hokkaido/resort_security/geometry/male_reg_resort_security.wl2?/holster.weightedprim](bodypart).pc_bonerig",
+		{
+			"id": "[assembly:/_pro/characters/assets/guards/hokkaido/resort_security/materials/male_reg_resort_security_holster.mi].pc_mi",
+			"type": "normal"
+		}
+	]
+}

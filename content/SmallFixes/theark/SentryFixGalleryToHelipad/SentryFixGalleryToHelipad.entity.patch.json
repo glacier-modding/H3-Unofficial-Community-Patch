@@ -1,0 +1,92 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"c6a43cc64804c23a",
+				{
+					"PatchPropertyValue": [
+						"m_aDisguisesAllowed",
+						{
+							"ArrayPatch": [
+								{
+									"type": "add",
+									"before": [],
+									"after": [
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "0921c3cfee6d1f10"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "4d3da6ac83f15ac6"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "6b65f9008ce13e0d"
+											},
+											0
+										]
+									],
+									"item": {
+										"type": "SEntityTemplateReference",
+										"value": "f2ebc39f8ed4b3c7"
+									}
+								},
+								{
+									"type": "add",
+									"before": [
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "f2ebc39f8ed4b3c7"
+											},
+											0
+										]
+									],
+									"after": [
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "0921c3cfee6d1f10"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "4d3da6ac83f15ac6"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "6b65f9008ce13e0d"
+											},
+											0
+										]
+									],
+									"item": {
+										"type": "SEntityTemplateReference",
+										"value": "f758324ee6d0ad5a"
+									}
+								}
+							]
+						},
+						true
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

@@ -1,0 +1,35 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/skunk/scenario_gartersnake.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/skunk/scenario_gartersnake.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"666a5b608dad4e4e",
+				{
+					"PatchPropertyValue": [
+						"m_eRequiredVoiceVariation",
+						{
+							"Set": {
+								"type": "EActorVoiceVariation",
+								"value": "eAVV_CIVMALE08"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"666a5b608dad4e4e",
+				{
+					"SetPropertyPostInit": [
+						"m_eRequiredVoiceVariation",
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

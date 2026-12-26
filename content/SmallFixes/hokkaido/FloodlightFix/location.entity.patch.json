@@ -1,0 +1,25 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/hokkaido/location.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/hokkaido/location.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"1977ea3577f883a2",
+				{
+					"PatchPropertyValue": [
+						"On",
+						{ "Set": { "type": "bool", "value": false } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"1977ea3577f883a2",
+				{ "SetPropertyPostInit": ["On", false] }
+			]
+		}
+	],
+	"patchVersion": 7
+}

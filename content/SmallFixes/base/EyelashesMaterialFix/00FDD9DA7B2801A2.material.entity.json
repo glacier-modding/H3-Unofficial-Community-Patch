@@ -1,0 +1,18 @@
+{
+	"factory": "[assembly:/_pro/characters/assets/_base/pro_fem_regular/materials/female_reg_eyelashes.mi].pc_entitytype",
+	"blueprint": "[assembly:/_pro/characters/assets/_base/pro_fem_regular/materials/female_reg_eyelashes.mi].pc_entityblueprint",
+	"material": "[assembly:/_pro/characters/assets/_base/pro_fem_regular/materials/female_reg_eyelashes.mi].pc_mi",
+	"overrides": {
+		"Texture2D_01": {
+			"type": "texture",
+			"value": "[assembly:/_pro/characters/assets/_base/pro_fem_regular/textures/female_reg_eyelashes.texture?/diffuse_a.tex](ascolormap).pc_tex"
+		},
+		"Texture2D_03": {
+			"type": "texture",
+			"value": "[assembly:/_pro/characters/assets/_base/pro_fem_regular/textures/female_reg_eyelashes.texture?/normal_a.tex](ascolormap).pc_tex"
+		},
+		"ConstantVector1D_01_Value": { "type": "float", "value": 0.09 },
+		"ConstantVector1D_03_Value": { "type": "float", "value": 0.8 },
+		"ConstantVector1D_02_Value": { "type": "float", "value": 0.5 }
+	}
+}

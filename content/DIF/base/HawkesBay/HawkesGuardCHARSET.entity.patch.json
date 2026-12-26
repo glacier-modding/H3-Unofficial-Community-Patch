@@ -1,0 +1,47 @@
+{
+	"factory": "[assembly:/_pro/characters/templates/sheep/char_sheep_guard.template?/charset_sheep_guard_bodyguard_m.entitytemplate].pc_entitytype",
+	"blueprint": "[assembly:/_pro/characters/templates/sheep/char_sheep_guard.template?/charset_sheep_guard_bodyguard_m.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"35deb86b4779e83b",
+				{
+					"PatchPropertyValue": [
+						"m_Outfit",
+						{
+							"Set": {
+								"type": "ZRuntimeResourceID",
+								"value": {
+									"id": "[assembly:/_pro/characters/templates/sheep/char_sheep_guard.template?/outfit_sheep_guard_bodyguard_m_heroa_v7.entitytemplate].pc_entitytemplate",
+									"type": "weak"
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"a11c0b2afda6bab3",
+				{
+					"PatchPropertyValue": [
+						"m_Outfit",
+						{
+							"Set": {
+								"type": "ZRuntimeResourceID",
+								"value": {
+									"id": "[assembly:/_pro/characters/templates/sheep/char_sheep_guard.template?/outfit_sheep_guard_bodyguard_m_heroa_v5.entitytemplate].pc_entitytemplate",
+									"type": "weak"
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

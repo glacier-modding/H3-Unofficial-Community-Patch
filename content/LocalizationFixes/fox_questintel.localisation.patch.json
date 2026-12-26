@@ -1,0 +1,14 @@
+{
+	"id": "[assembly:/localization/hitman6/conversations/ui/pro/quest_intel/quest_edgy/fox_questintel.sweetmenutext].pc_localized-textlist",
+	"lines": {
+		"FOX_QUESTITEMS_DRUGSBAG_DESC": {
+			"english": "A small plastic bag filled with nondescript pills, euphemistically dubbed \"Allergy Pills\" by the man outside the club entrance."
+		},
+		"FOX_QUESTITEMS_DRUGSBAG_TITLE": {
+			"english": "Bag of \"Allergy Pills\""
+		},
+		"FOX_QUESTINTEL_GUESTLISTREVEAL_DESC": {
+			"english": "A man outside the entrance claims he can get you into the club if you help him find his missing \"Allergy Pills\". They're probably close by..."
+		}
+	}
+}

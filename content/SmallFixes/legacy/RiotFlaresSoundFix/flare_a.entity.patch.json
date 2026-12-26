@@ -1,0 +1,35 @@
+{
+	"factory": "[assembly:/_pro/environment/templates/props/accessories/demonstration_assets_a.template?/flare_a.entitytemplate].pc_entitytype",
+	"blueprint": "[assembly:/_pro/environment/templates/props/accessories/demonstration_assets_a.template?/flare_a.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"4e071b0b7d81b87b",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": 0,
+										"y": 0,
+										"z": 0.25
+									},
+									"rotation": {
+										"x": -0,
+										"y": 0,
+										"z": -0
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

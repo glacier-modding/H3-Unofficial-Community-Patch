@@ -1,0 +1,31 @@
+{
+	"factory": "[assembly:/_pro/design/setpieces/setpieces_distractions.template?/setpiece_distraction_power_fusebox_inwall.entitytemplate].pc_entitytype",
+	"blueprint": "[assembly:/_pro/design/setpieces/setpieces_distractions.template?/setpiece_distraction_power_fusebox_inwall.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"d61eb0bb7e1b3fa1",
+				{
+					"RemoveEventConnection": [
+						"PollFalse",
+						"LidOpen",
+						"bff15823092bce83"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"d61eb0bb7e1b3fa1",
+				{
+					"AddEventConnection": [
+						"PollFalse",
+						"LidClose",
+						"bff15823092bce83"
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

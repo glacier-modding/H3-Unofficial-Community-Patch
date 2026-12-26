@@ -1,0 +1,17 @@
+{
+	"id": "[assembly:/localization/hitman6/conversations/ui/pro/game_store_metadata_s2.sweetmenutext].pc_localized-textlist",
+	"lines": {
+		"18684FE2": {
+			"spanish": "Ubicación de HITMAN 2: Bahía de Hawke, Nueva Zelanda<br>Disfruta de un paseo a la luz de la luna con el sonido de las olas de fondo por la costa de Bahía de Hawke (Nueva Zelanda) y, de noche, retírate a la terraza de una segura y lujosa casa de playa diseñada por el famoso arquitecto Oscar Wong."
+		},
+		"4B357FC0": {
+			"spanish": "¡El Paquete Bombay de HITMAN 2 te da acceso a todo el contenido permanente y futuro de las ubicaciones Bahía de Hawke y Bombay, así como al mapa de Asesino francotirador Himmelstein!<br><br>Si te gusta el Paquete Bombay, podrás mejorar a la experiencia completa de HITMAN 2 a precio reducido."
+		},
+		"A61F4B52": {
+			"spanish": "¡Obtén acceso gratuito a la primera misión de HITMAN 2! ¿Serás capaz de ayudar al Agente 47 a escapar del peligroso giro de los acontecimientos?<br>Disfruta de la rejugabilidad única de HITMAN 2, donde podrás experimentar, improvisar y completar todos los desafíos que Bahía de Hawke ofrece."
+		},
+		"GAME_STORE_METADATA_S2_DLC07_TITLE": {
+			"spanish": "Bahía de Hawke"
+		}
+	}
+}

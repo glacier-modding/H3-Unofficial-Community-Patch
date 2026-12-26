@@ -1,0 +1,53 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/wet/scenario_rat.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/wet/scenario_rat.brick].pc_entityblueprint",
+	"patch": [
+		{ "RemoveEntity": "cf26bf33d47bc021" },
+		{
+			"PatchEntity": [
+				"7ab61fc1f1b2841c",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": -104.2938,
+										"y": 114.333,
+										"z": 113.2931
+									},
+									"rotation": {
+										"x": -0,
+										"y": 0,
+										"z": -90.522255
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"7ab61fc1f1b2841c",
+				{
+					"PatchPropertyValue": [
+						"m_fCoverLength",
+						{
+							"Set": {
+								"type": "float32",
+								"value": 4.400000095367432
+							}
+						},
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

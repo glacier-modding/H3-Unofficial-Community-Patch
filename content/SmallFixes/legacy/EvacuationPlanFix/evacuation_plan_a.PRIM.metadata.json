@@ -1,0 +1,10 @@
+{
+	"id": "[assembly:/_pro/environment/geometry/props/gameplay/activators/evacuation_plan_a.wl2?/evacuation_plan_a.prim].pc_prim",
+	"type": "PRIM",
+	"references": [
+		{
+			"id": "[assembly:/_pro/environment/materials/props/gameplay/activators/evacuation_plan_a.mi].pc_mi",
+			"type": "normal"
+		}
+	]
+}

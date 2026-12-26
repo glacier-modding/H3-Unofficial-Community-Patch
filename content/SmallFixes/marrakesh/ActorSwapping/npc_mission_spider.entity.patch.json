@@ -1,0 +1,41 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/marrakesh/npc_mission_spider.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/marrakesh/npc_mission_spider.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"ddcdf55c643feeb5",
+				{
+					"PatchPropertyValue": [
+						"m_targetEntity",
+						{
+							"Set": {
+								"type": "SEntityTemplateReference",
+								"value": "15b00947bdd250a7"
+							}
+						},
+						true
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"38e3a33792f95495",
+				{
+					"PatchPropertyValue": [
+						"m_targetEntity",
+						{
+							"Set": {
+								"type": "SEntityTemplateReference",
+								"value": "950a92814c3d81c0"
+							}
+						},
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

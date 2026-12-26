@@ -1,0 +1,80 @@
+{
+	"id": "[assembly:/_pro/environment/materials/architecture/doors/door_palace_entrance_metal_a.mi].pc_mi",
+	"name": "door_palace_entrance_metal_a.mi",
+	"type": "Standard",
+	"class": "[[assembly:/_pro/environment/materialclasses/basicmaterial_hardalpha.materialclass].fx](dx11).pc_mate",
+	"descriptor": "[assembly:/_pro/effects/templates/materialdescriptors/fx_md_env_metal.template?/fx_md_env_metal.entitytemplate].pc_entityresource",
+	"classFlags": {
+		"lighting": true,
+		"emissive": true,
+		"discard": true,
+		"primStandard": true,
+		"usesDefaultVS": true,
+		"usesSimpleShader": true
+	},
+	"instanceFlags": { "opaqueLit": true, "disableShaderLod": true },
+	"renderState": {
+		"enabled": true,
+		"blendEnabled": false,
+		"decalBlendDiffuse": 0,
+		"decalBlendNormal": 0,
+		"decalBlendSpecular": 0,
+		"decalBlendRoughness": 0,
+		"decalBlendEmission": 0,
+		"alphaTestEnabled": false,
+		"alphaReference": 255,
+		"fogEnabled": true,
+		"cullingMode": "DontCare",
+		"zBias": 0,
+		"zOffset": 0.0,
+		"subsurfaceRed": 0.0,
+		"subsurfaceGreen": 0.0,
+		"subsurfaceBlue": 0.0,
+		"subsurfaceValue": 0.0
+	},
+	"properties": {
+		"gm_mTransform2D_01": {
+			"enabled": true,
+			"value": [1.0, -0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0]
+		},
+		"ConstantVector1D_01_Value": { "enabled": true, "value": 0.5 },
+		"ShaderLOD_Distance": { "enabled": true, "value": 60.0 },
+		"ShaderLOD_FadeLength": { "enabled": true, "value": 5.0 },
+		"ConstantVector1D_06_Value": { "enabled": true, "value": 1.0 },
+		"Specular_Multiplier_Value": { "enabled": true, "value": 1.0 },
+		"ConstantVector1D_04_Value": { "enabled": true, "value": 0.0 },
+		"ConstantVector1D_05_Value": { "enabled": true, "value": 0.6 },
+		"ShaderLOD_Gloss": { "enabled": true, "value": 0.19 },
+		"ConstantVector1D_07_Value": { "enabled": true, "value": 0.0 },
+		"ConstantVector1D_08_Value": { "enabled": true, "value": 0.5 },
+		"mapTexture2D_01": {
+			"enabled": true,
+			"value": "[assembly:/_pro/environment/textures/architecture/doors/door_palace_entrance_a.texture?/diffuse_a.tex](ascolormap).pc_tex",
+			"type": "AsColorMap"
+		},
+		"mapTexture2DNormal_01": {
+			"enabled": true,
+			"value": "[assembly:/_pro/environment/textures/architecture/doors/door_palace_entrance_a.texture?/normal_a.tex](asnormalmap).pc_tex",
+			"type": "AsNormalMap"
+		},
+		"mapTexture2D_03": {
+			"enabled": true,
+			"value": "[assembly:/_pro/environment/textures/architecture/doors/door_palace_entrance_a.texture?/specular_a.tex](ascolormap).pc_tex",
+			"type": "AsColorMap"
+		},
+		"mapTexture2D_04": {
+			"enabled": true,
+			"value": "[assembly:/_pro/environment/textures/constants/color_black.texture?/diffuse_a.tex](ascolormap).pc_tex",
+			"type": "AsColorMap"
+		},
+		"ConstantColorRGB_02_Value": {
+			"enabled": true,
+			"value": "#ffffff"
+		},
+		"ShaderLOD_Speccolor": { "enabled": true, "value": "#383838" },
+		"ConstantColorRGB_01_Value": {
+			"enabled": true,
+			"value": "#ffffff"
+		}
+	}
+}

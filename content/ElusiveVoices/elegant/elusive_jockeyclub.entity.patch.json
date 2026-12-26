@@ -1,0 +1,52 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/elegant/elusive_jockeyclub.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/elegant/elusive_jockeyclub.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"bcde6fcb83e1b890",
+				{
+					"PatchPropertyValue": [
+						"m_eRequiredVoiceVariation",
+						{
+							"Set": {
+								"type": "EActorVoiceVariation",
+								"value": "eAVV_CIVFEM05"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"5f143077f930c3bb",
+				{
+					"PatchPropertyValue": [
+						"m_eRequiredVoiceVariation",
+						{
+							"Set": {
+								"type": "EActorVoiceVariation",
+								"value": "eAVV_BDYGRD06"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"5f143077f930c3bb",
+				{
+					"SetPropertyPostInit": [
+						"m_eRequiredVoiceVariation",
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

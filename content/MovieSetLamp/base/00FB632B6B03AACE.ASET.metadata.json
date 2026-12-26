@@ -1,0 +1,9 @@
+{
+	"id": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/materials/props/lamps/movie_set_lamp_d.mi].entitytype,[modules:/zlightsaveaspect.class].entitytype).pc_entitytype",
+	"type": "ASET",
+	"references": [
+		"[assembly:/_pro/environment/materials/props/lamps/movie_set_lamp_d.mi].pc_entitytype",
+		"[modules:/zlightsaveaspect.class].pc_entitytype",
+		"[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/materials/props/lamps/movie_set_lamp_d.mi].entitytype,[modules:/zlightsaveaspect.class].entitytype).pc_entityblueprint"
+	]
+}

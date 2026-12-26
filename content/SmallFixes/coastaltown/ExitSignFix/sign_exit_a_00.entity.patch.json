@@ -1,0 +1,35 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/coastaltown/dressing_caves_biolab.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/coastaltown/dressing_caves_biolab.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"3857413d4b3f110e",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": 6.1197815,
+										"y": 2.2996902,
+										"z": 2.536813
+									},
+									"rotation": {
+										"x": -0,
+										"y": 0,
+										"z": -90
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

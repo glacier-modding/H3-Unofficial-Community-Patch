@@ -1,0 +1,80 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/skunk/elusive_alabamaslammer.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/skunk/elusive_alabamaslammer.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"d66ae8b1021aaf0c",
+				{
+					"PatchPropertyValue": [
+						"m_eRequiredVoiceVariation",
+						{
+							"Set": {
+								"type": "EActorVoiceVariation",
+								"value": "eAVV_CIVMALE07"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"d66ae8b1021aaf0c",
+				{
+					"SetPropertyPostInit": [
+						"m_eRequiredVoiceVariation",
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"85841e7261ff8edd",
+				{
+					"PatchPropertyValue": [
+						"m_eRequiredVoiceVariation",
+						{
+							"Set": {
+								"type": "EActorVoiceVariation",
+								"value": "eAVV_CIVMALE07"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"fbba0c2d3b4f1abe",
+				{
+					"PatchPropertyValue": [
+						"m_eRequiredVoiceVariation",
+						{
+							"Set": {
+								"type": "EActorVoiceVariation",
+								"value": "eAVV_CIVMALE09"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"fbba0c2d3b4f1abe",
+				{
+					"SetPropertyPostInit": [
+						"m_eRequiredVoiceVariation",
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

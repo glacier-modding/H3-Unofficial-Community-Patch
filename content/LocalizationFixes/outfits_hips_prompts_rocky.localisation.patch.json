@@ -1,0 +1,40 @@
+{
+	"id": "[assembly:/localization/hitman6/conversations/ui/pro/outfits_hips_prompts_rocky.sweetmenutext].pc_localized-textlist",
+	"lines": {
+		"OUTFITS_HIPS_PROMPTS_ROCKY_METALWORKER": {
+			"english": "as a Metalworker",
+			"german": "als Metallarbeiter",
+			"italian": "come operaio metalmeccanico",
+			"russian": "под видом рабочего по металлу",
+			"spanish": "de obrero metalúrgico"
+		},
+		"217C45A6": {
+			"english": "as an Engineer",
+			"german": "als Ingenieur",
+			"italian": "come tecnico",
+			"russian": "под видом инженера",
+			"spanish": "de ingeniero"
+		},
+		"OUTFITS_HIPS_PROMPTS_ROCKY_MILITIA": {
+			"english": "as Militia Member",
+			"german": "als Miliz-Mitglied",
+			"italian": "come membro della milizia",
+			"russian": "под видом боевика",
+			"spanish": "de miembro de la milicia"
+		},
+		"OUTFITS_HIPS_PROMPTS_ROCKY_PIRATE": {
+			"english": "as a Pirate",
+			"german": "als Pirat",
+			"italian": "come pirata",
+			"russian": "под видом пирата",
+			"spanish": "de pirata"
+		},
+		"OUTFITS_HIPS_PROMPTS_ROCKY_FOODWORKER": {
+			"english": "as a Cook",
+			"german": "als Koch",
+			"italian": "come cuoco",
+			"russian": "под видом повара",
+			"spanish": "de cocinero"
+		}
+	}
+}

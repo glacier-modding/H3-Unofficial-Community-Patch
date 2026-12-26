@@ -1,0 +1,13 @@
+{
+	"id": "[assembly:/localization/hitman6/conversations/ui/pro/online/contracts/missions_s2.sweetmenutext].pc_localized-textlist",
+	"lines": {
+		"UI_CONTRACT_MAGPIE_KIDNAP_CONSTANT_OBJ": {
+			"english": "Help Lucas Grey extract The Constant [Optional]",
+			"french": "Aidez Lucas Grey à enlever le Constant [Secondaire]",
+			"german": "Helfen Sie Lucas Grey, die Konstante zu entführen [Optional]",
+			"italian": "Aiuta Lucas Grey a rapire la Costante [Facoltativo]",
+			"russian": "Помогите Лукасу Грею похитить Константу [Дополнительно]",
+			"spanish": "Ayuda a Lucas Grey a secuestrar al Constante [Opcional]"
+		}
+	}
+}

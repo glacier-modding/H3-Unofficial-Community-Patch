@@ -1,0 +1,75 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/coastaltown/templates-mission_copperhead/copperhead_props.template?/movie_set_lamp_a.entitytemplate].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/coastaltown/templates-mission_copperhead/copperhead_props.template?/movie_set_lamp_a.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"9784294b2116eaca",
+				{
+					"PatchPropertyValue": [
+						"Clients",
+						{
+							"ArrayPatch": [
+								{
+									"type": "remove",
+									"item": [
+										{
+											"type": "SEntityTemplateReference",
+											"value": "fd2667a4520332f3"
+										},
+										0
+									]
+								}
+							]
+						},
+						true
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"a9bd2458bc6a7116",
+				{
+					"AddEventConnection": [
+						"GlowPower",
+						"ConstantVector1D_07_Value",
+						"cafe55a0c28c7d10"
+					]
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe55a0c28c7d10",
+				{
+					"parent": "4e567be40ada2f59",
+					"name": "movie_set_lamp_d",
+					"factory": "[assembly:/_pro/environment/materials/props/lamps/movie_set_lamp_d.mi].pc_entitytype",
+					"blueprint": "[assembly:/_pro/environment/materials/props/lamps/movie_set_lamp_d.mi].pc_entityblueprint",
+					"properties": {
+						"ConstantColorRGB_01_Value_op": {
+							"type": "IRenderMaterialEntity.EModifierOperation",
+							"value": "eReplace"
+						},
+						"ConstantVector1D_07_Value_op": {
+							"type": "IRenderMaterialEntity.EModifierOperation",
+							"value": "eReplace"
+						},
+						"Clients": {
+							"type": "TArray<SEntityTemplateReference>",
+							"value": ["fd2667a4520332f3"],
+							"postInit": true
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": null,
+							"postInit": true
+						}
+					}
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

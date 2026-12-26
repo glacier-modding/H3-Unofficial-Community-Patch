@@ -1,0 +1,361 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/wet/scenario_rat.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/wet/scenario_rat.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"221afeda077958da",
+				{
+					"PatchPropertyValue": [
+						"GlowPower",
+						{ "Set": { "type": "float32", "value": 400 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"221afeda077958da",
+				{
+					"PatchPropertyValue": [
+						"DiffusePower",
+						{ "Set": { "type": "float32", "value": 1000 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"221afeda077958da",
+				{ "SetPropertyPostInit": ["DiffusePower", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"3e28dc50fa40e6b0",
+				{
+					"PatchPropertyValue": [
+						"GlowPower",
+						{ "Set": { "type": "float32", "value": 200 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"3e28dc50fa40e6b0",
+				{ "SetPropertyPostInit": ["GlowPower", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"3e28dc50fa40e6b0",
+				{
+					"PatchPropertyValue": [
+						"DiffusePower",
+						{ "Set": { "type": "float32", "value": 1000 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"3e28dc50fa40e6b0",
+				{ "SetPropertyPostInit": ["DiffusePower", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"a3eab4abd5a30b9c",
+				{
+					"PatchPropertyValue": [
+						"GlowPower",
+						{ "Set": { "type": "float32", "value": 200 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"a3eab4abd5a30b9c",
+				{ "SetPropertyPostInit": ["GlowPower", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"a3eab4abd5a30b9c",
+				{
+					"PatchPropertyValue": [
+						"DiffusePower",
+						{ "Set": { "type": "float32", "value": 1000 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"a3eab4abd5a30b9c",
+				{ "SetPropertyPostInit": ["DiffusePower", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"519509e2cebc023f",
+				{
+					"PatchPropertyValue": [
+						"GlowPower",
+						{ "Set": { "type": "float32", "value": 200 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"519509e2cebc023f",
+				{
+					"PatchPropertyValue": [
+						"DiffusePower",
+						{ "Set": { "type": "float32", "value": 1000 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"519509e2cebc023f",
+				{ "SetPropertyPostInit": ["DiffusePower", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"0306277ac7e50041",
+				{
+					"PatchPropertyValue": [
+						"GlowPower",
+						{ "Set": { "type": "float32", "value": 400 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"0306277ac7e50041",
+				{ "SetPropertyPostInit": ["GlowPower", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"0306277ac7e50041",
+				{
+					"PatchPropertyValue": [
+						"DiffusePower",
+						{ "Set": { "type": "float32", "value": 1000 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"0306277ac7e50041",
+				{ "SetPropertyPostInit": ["DiffusePower", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"2bb0c4be87ea9cf2",
+				{
+					"PatchPropertyValue": [
+						"GlowPower",
+						{ "Set": { "type": "float32", "value": 400 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"2bb0c4be87ea9cf2",
+				{
+					"PatchPropertyValue": [
+						"DiffusePower",
+						{ "Set": { "type": "float32", "value": 1000 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"a6f1a9e359187939",
+				{
+					"PatchPropertyValue": [
+						"GlowPower",
+						{ "Set": { "type": "float32", "value": 50 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"a6f1a9e359187939",
+				{ "SetPropertyPostInit": ["GlowPower", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"a6f1a9e359187939",
+				{
+					"PatchPropertyValue": [
+						"DiffusePower",
+						{ "Set": { "type": "float32", "value": 400 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"a6f1a9e359187939",
+				{ "SetPropertyPostInit": ["DiffusePower", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"24651209746c27ab",
+				{
+					"PatchPropertyValue": [
+						"GlowPower",
+						{ "Set": { "type": "float32", "value": 200 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"24651209746c27ab",
+				{
+					"PatchPropertyValue": [
+						"DiffusePower",
+						{ "Set": { "type": "float32", "value": 1000 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"24651209746c27ab",
+				{ "SetPropertyPostInit": ["DiffusePower", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"3334200293a81a4a",
+				{
+					"PatchPropertyValue": [
+						"GlowPower",
+						{ "Set": { "type": "float32", "value": 50 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"3334200293a81a4a",
+				{ "SetPropertyPostInit": ["GlowPower", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"3334200293a81a4a",
+				{
+					"PatchPropertyValue": [
+						"DiffusePower",
+						{ "Set": { "type": "float32", "value": 400 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"3334200293a81a4a",
+				{ "SetPropertyPostInit": ["DiffusePower", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"8e6ac2a204676b7f",
+				{
+					"PatchPropertyValue": [
+						"GlowPower",
+						{ "Set": { "type": "float32", "value": 200 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"8e6ac2a204676b7f",
+				{
+					"PatchPropertyValue": [
+						"DiffusePower",
+						{ "Set": { "type": "float32", "value": 1000 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"8e6ac2a204676b7f",
+				{ "SetPropertyPostInit": ["DiffusePower", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"e256eabbe731e9fc",
+				{
+					"PatchPropertyValue": [
+						"GlowPower",
+						{ "Set": { "type": "float32", "value": 400 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"e256eabbe731e9fc",
+				{
+					"PatchPropertyValue": [
+						"DiffusePower",
+						{ "Set": { "type": "float32", "value": 1000 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"e256eabbe731e9fc",
+				{ "SetPropertyPostInit": ["DiffusePower", false] }
+			]
+		}
+	],
+	"patchVersion": 7
+}

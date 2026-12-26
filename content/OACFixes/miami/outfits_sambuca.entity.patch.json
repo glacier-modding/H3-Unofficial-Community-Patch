@@ -1,0 +1,24 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/miami/outfits_sambuca.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/miami/outfits_sambuca.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"f396fe4e649d7af1",
+				{
+					"PatchPropertyValue": [
+						"m_eOutfitAICategory",
+						{
+							"Set": {
+								"type": "EOutfitAICategory",
+								"value": "OAC_Scientist"
+							}
+						},
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

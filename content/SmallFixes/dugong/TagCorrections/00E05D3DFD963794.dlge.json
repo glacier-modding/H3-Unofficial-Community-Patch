@@ -1,0 +1,17 @@
+{
+	"$schema": "https://tonytools.win/schemas/sweet/dialogevent.schema.json",
+	"id": "[assembly:/localization/hitman6/conversations/rocky/dugong/46000_ambient/da46118_pirateengnrchat.sweetdialog?/da46118_pirateengnrchat_dugong_engineer_mhi02_006.sweetdialogitem].pc_dialogevent",
+	"ditl": "[assembly:/localization/hitman6.sweet].pc_dialogsoundtemplatelist",
+	"clng": "[assembly:/localization/hitman6.sweet].pc_cascadinglanguagedependencies",
+	"root": {
+		"type": "WavFile",
+		"name": "da46118_pirateengnrchat_dugong_engineer_mhi02_006",
+		"soundtag": "In-world_Mission_UnImportant",
+		"languages": {
+			"en": {
+				"wav": "[assembly:/sound/wwise/originals/voices/english(us)/rocky/dugong/46000_ambient/da46118_pirateengnrchat_dugong_engineer_mhi02_006.wav].pc_wes",
+				"anim": "[assembly:/_pro/facefx/exported_animation/english(us)/rocky/dugong/46000_ambient/da46118_pirateengnrchat_dugong_engineer_mhi02_006.animset].pc_animset"
+			}
+		}
+	}
+}

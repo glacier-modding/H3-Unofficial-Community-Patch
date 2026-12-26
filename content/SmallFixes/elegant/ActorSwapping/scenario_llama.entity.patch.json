@@ -1,0 +1,109 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/elegant/scenario_llama.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/elegant/scenario_llama.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"77d1b5f79d78c715",
+				{
+					"PatchPropertyValue": [
+						"CIVFEMES01",
+						{
+							"Set": {
+								"type": "SEntityTemplateReference",
+								"value": "0a4c6f3f0dbb00c1"
+							}
+						},
+						true
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"77d1b5f79d78c715",
+				{
+					"PatchPropertyValue": [
+						"CIVFEMES02",
+						{
+							"Set": {
+								"type": "SEntityTemplateReference",
+								"value": "e0da18ef3bb37115"
+							}
+						},
+						true
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"eaaf9af3491951dd",
+				{
+					"PatchPropertyValue": [
+						"m_eRequiredVoiceVariation",
+						{
+							"Set": {
+								"type": "EActorVoiceVariation",
+								"value": "eAVV_CIVFEMES01"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"fc6c0ef081581452",
+				{
+					"PatchPropertyValue": [
+						"LLAMA_MAID_FES02",
+						{
+							"Set": {
+								"type": "SEntityTemplateReference",
+								"value": "be921932570ea027"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"fc6c0ef081581452",
+				{
+					"PatchPropertyValue": [
+						"LLAMA_MAID_FES01",
+						{
+							"Set": {
+								"type": "SEntityTemplateReference",
+								"value": "1ba0aa019e150459"
+							}
+						},
+						true
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"b9baf5fd688f8356",
+				{
+					"PatchPropertyValue": [
+						"m_eRequiredVoiceVariation",
+						{
+							"Set": {
+								"type": "EActorVoiceVariation",
+								"value": "eAVV_CIVFEMES02"
+							}
+						},
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

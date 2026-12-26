@@ -1,0 +1,67 @@
+{
+	"factory": "[assembly:/_pro/design/items/prop_questitems_runtimes.template?/prop_questitem_dugong_mcguffinkey_a_runtime.entitytemplate].pc_entitytemplate",
+	"blueprint": "[assembly:/_pro/design/items/prop_questitems_runtimes.template?/prop_questitem_dugong_mcguffinkey_a_runtime.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"ff2a80aa835cc42c",
+				{
+					"PatchPropertyValue": [
+						"m_pHeader",
+						{
+							"Set": {
+								"type": "ZRuntimeResourceID",
+								"value": {
+									"id": "[assembly:/localization/hitman6/conversations/ui/pro/quest_intel/quest_rocky/dugong_questintel.sweetmenutext?/dugong_questintel_orsonmcguffin_title.sweetline].pc_sweetline",
+									"type": "normal"
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"ff2a80aa835cc42c",
+				{
+					"PatchPropertyValue": [
+						"m_pTitle",
+						{
+							"Set": {
+								"type": "ZRuntimeResourceID",
+								"value": {
+									"id": "[assembly:/localization/hitman6/conversations/ui/pro/quest_intel/quest_rocky/dugong_questintel.sweetmenutext?/dugong_questintel_orsonmcguffin_title.sweetline].pc_sweetline",
+									"type": "normal"
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"ff2a80aa835cc42c",
+				{
+					"PatchPropertyValue": [
+						"m_pDescription",
+						{
+							"Set": {
+								"type": "ZRuntimeResourceID",
+								"value": {
+									"id": "[assembly:/localization/hitman6/conversations/ui/pro/quest_intel/quest_rocky/dugong_questintel.sweetmenutext?/dugong_questintel_orsonmcguffin_desc.sweetline].pc_sweetline",
+									"type": "normal"
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

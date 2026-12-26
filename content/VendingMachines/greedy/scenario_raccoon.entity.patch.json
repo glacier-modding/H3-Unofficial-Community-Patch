@@ -1,0 +1,71 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"631571eb8e234e75",
+				{
+					"SetFactory": "[assembly:/_pro/environment/templates/props/street_props/street_electrical_props_a.template?/vending_machine_soda_a.entitytemplate](doormaterial+[assembly:/_pro/environment/materials/props/electronic/vending_machine_soda_d.mi].entitytype).pc_entitytype"
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"631571eb8e234e75",
+				{
+					"SetBlueprint": "[assembly:/_pro/environment/templates/props/street_props/street_electrical_props_a.template?/vending_machine_soda_a.entitytemplate](doormaterial+[assembly:/_pro/environment/materials/props/electronic/vending_machine_soda_d.mi].entitytype).pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"81e1ea8d7f7f8d67",
+				{
+					"SetFactory": "[assembly:/_pro/environment/templates/props/street_props/street_electrical_props_a.template?/vending_machine_soda_a.entitytemplate](doormaterial+[assembly:/_pro/environment/materials/props/electronic/vending_machine_soda_d.mi].entitytype).pc_entitytype"
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"81e1ea8d7f7f8d67",
+				{
+					"SetBlueprint": "[assembly:/_pro/environment/templates/props/street_props/street_electrical_props_a.template?/vending_machine_soda_a.entitytemplate](doormaterial+[assembly:/_pro/environment/materials/props/electronic/vending_machine_soda_d.mi].entitytype).pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"45c6aa39e09f33c3",
+				{
+					"SetFactory": "[assembly:/_pro/environment/templates/props/street_props/street_electrical_props_a.template?/vending_machine_soda_a.entitytemplate](doormaterial+[assembly:/_pro/environment/materials/props/electronic/vending_machine_soda_d.mi].entitytype).pc_entitytype"
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"45c6aa39e09f33c3",
+				{
+					"SetBlueprint": "[assembly:/_pro/environment/templates/props/street_props/street_electrical_props_a.template?/vending_machine_soda_a.entitytemplate](doormaterial+[assembly:/_pro/environment/materials/props/electronic/vending_machine_soda_d.mi].entitytype).pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"88fe4383a65b11de",
+				{
+					"SetFactory": "[assembly:/_pro/environment/templates/props/street_props/street_electrical_props_a.template?/vending_machine_soda_a.entitytemplate](doormaterial+[assembly:/_pro/environment/materials/props/electronic/vending_machine_soda_d.mi].entitytype).pc_entitytype"
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"88fe4383a65b11de",
+				{
+					"SetBlueprint": "[assembly:/_pro/environment/templates/props/street_props/street_electrical_props_a.template?/vending_machine_soda_a.entitytemplate](doormaterial+[assembly:/_pro/environment/materials/props/electronic/vending_machine_soda_d.mi].entitytype).pc_entityblueprint"
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

@@ -1,0 +1,103 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/coastaltown/templates-mission_copperhead/copperhead_common.template?/movie_set_lamp_interactive.entitytemplate].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/coastaltown/templates-mission_copperhead/copperhead_common.template?/movie_set_lamp_interactive.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"a58c550661918e55",
+				{
+					"PatchPropertyValue": [
+						"m_fDiffusePower",
+						{ "Set": { "type": "float32", "value": 1 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"c1fb5b4ad78c33d1",
+				{
+					"PatchPropertyValue": [
+						"Clients",
+						{
+							"ArrayPatch": [
+								{
+									"type": "replace",
+									"item": [
+										{
+											"type": "SEntityTemplateReference",
+											"value": "0ef9b712d8a8dbc6"
+										},
+										0
+									],
+									"new": {
+										"type": "SEntityTemplateReference",
+										"value": "57ecc21207512d74"
+									}
+								}
+							]
+						},
+						true
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"8d221ffd2a41a3fc",
+				{
+					"AddEventConnection": [
+						"DiffuseColor",
+						"ConstantColorRGB_01_Value",
+						"cafe3a9972a423d7"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"8d221ffd2a41a3fc",
+				{
+					"AddEventConnection": [
+						"GlowPower",
+						"ConstantVector1D_07_Value",
+						"cafe3a9972a423d7"
+					]
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe3a9972a423d7",
+				{
+					"parent": "9d333140bf897c5d",
+					"name": "movie_set_lamp_d",
+					"factory": "[assembly:/_pro/environment/materials/props/lamps/movie_set_lamp_d.mi].pc_entitytype",
+					"blueprint": "[assembly:/_pro/environment/materials/props/lamps/movie_set_lamp_d.mi].pc_entityblueprint",
+					"properties": {
+						"ConstantColorRGB_01_Value_op": {
+							"type": "IRenderMaterialEntity.EModifierOperation",
+							"value": "eReplace"
+						},
+						"ConstantVector1D_07_Value_op": {
+							"type": "IRenderMaterialEntity.EModifierOperation",
+							"value": "eReplace"
+						},
+						"Clients": {
+							"type": "TArray<SEntityTemplateReference>",
+							"value": ["0ef9b712d8a8dbc6"],
+							"postInit": true
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "9d333140bf897c5d",
+							"postInit": true
+						}
+					}
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

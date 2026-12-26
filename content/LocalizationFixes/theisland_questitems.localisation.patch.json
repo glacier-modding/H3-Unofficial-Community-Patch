@@ -1,0 +1,8 @@
+{
+	"id": "[assembly:/localization/hitman6/conversations/ui/pro/quest_intel/quest_theisland/theisland_questitems.sweetmenutext].pc_localized-textlist",
+	"lines": {
+		"THEISLAND_QUESTITEMS_BURIAL_DAGGER_DESCRIPTION": {
+			"english": "A ceremonial dagger."
+		}
+	}
+}
