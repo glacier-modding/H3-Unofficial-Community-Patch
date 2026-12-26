@@ -116,13 +116,6 @@
 			"data": { "contentFolders": ["superfan"] }
 		},
 		{
-			"id": "disable-online-res",
-			"type": "boolean",
-			"name": "Disable Online Resources",
-			"description": "Allows for edits to the REPO, such as changing NPC names or certain weapon details. Not necessary if using Peacock. If you enable this and use the Peacock server, you need to also install https://github.com/thepeacockproject/peacock-strings for Peacock’s text to display properly.",
-			"defaultValue": false
-		},
-		{
 			"id": "repo-edits",
 			"type": "boolean",
 			"name": "REPO Edits",
