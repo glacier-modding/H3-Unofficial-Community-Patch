@@ -42,7 +42,8 @@
 		],
 		"blobFolders": ["blobs"],
 		"restoreResources": [
-			"[assembly:/_pro/environment/materials/props/gameplay/activators/evacuation_plan_a.mi].pc_mi"
+			"[assembly:/_pro/environment/materials/props/gameplay/activators/evacuation_plan_a.mi].pc_mi",
+			"[assembly:/localization/hitman6/conversations/ai/civmale04/inca_brk2civ_civmale04.sweetdialog].pc_dialogevent"
 		],
 		"deployBefore": ["KevinRudd.FreelancerVariations@^2.1.0"],
 		"deployAfter": ["invalid.Earpiecevoices@^1.6.0"]
