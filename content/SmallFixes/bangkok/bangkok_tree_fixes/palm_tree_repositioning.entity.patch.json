@@ -1,0 +1,288 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entityblueprint",
+	"patch": [
+		{ "RemoveEntity": "4acb67d888baa2a3" },
+		{
+			"PatchEntity": [
+				"3a32e1eb9a0c8a10",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": 24.76091,
+										"y": -34.04449,
+										"z": -3.8719597
+									},
+									"rotation": {
+										"x": -0,
+										"y": 0,
+										"z": 57.36313
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"9d4d1c3a6a8cd3a6",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": -16.168571,
+										"y": -7.387867,
+										"z": 0.68278503
+									},
+									"rotation": {
+										"x": -10.096505,
+										"y": -6.2303133,
+										"z": -148.64156
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"4cf932954fe49591",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": 2.6777313,
+										"y": -71.9915,
+										"z": -0.033107758
+									},
+									"rotation": {
+										"x": 1.8385268,
+										"y": 0.18060873,
+										"z": 40.147884
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"152f43b29e34b393",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": -2.2249908,
+										"y": 3.7213566,
+										"z": -0.8895111
+									},
+									"rotation": {
+										"x": -0,
+										"y": 0,
+										"z": -15.479148
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"6d44965dce15fc4b",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": 6.9333057,
+										"y": 12.193829,
+										"z": 0.4651909
+									},
+									"rotation": {
+										"x": -13.78866,
+										"y": -19.227936,
+										"z": 153.42361
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"62c5d494c2bff09e",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": 2.3561249,
+										"y": -0.00579834,
+										"z": -0.39120102
+									},
+									"rotation": {
+										"x": -8.189742,
+										"y": -11.648937,
+										"z": -131.24028
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"8c04d41ef8b0453d",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": 24.35149,
+										"y": -27.568205,
+										"z": -3.1638298
+									},
+									"rotation": {
+										"x": 8.154928,
+										"y": 0.090916015,
+										"z": -161.20093
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"f2bb1bc577dbe9e4",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": 0.90114594,
+										"y": -6.38187,
+										"z": -0.42676598
+									},
+									"rotation": {
+										"x": -11.548619,
+										"y": -18.257082,
+										"z": -81.92306
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"742f4f8eb78ddbf7",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": 1.4315186,
+										"y": 8.790188,
+										"z": 0.43218994
+									},
+									"rotation": {
+										"x": -9.23839,
+										"y": -28.026312,
+										"z": 37.253384
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"60b4d8da4adb8a8b",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": 18.487953,
+										"y": -57.84603,
+										"z": -5.072426
+									},
+									"rotation": {
+										"x": 8.624886,
+										"y": 1.9711386,
+										"z": 83.6278
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

@@ -1,0 +1,47 @@
+{
+	"$schema": "https://tonytools.win/schemas/sweet/dialogevent.schema.json",
+	"id": "[assembly:/localization/hitman6/conversations/ai/bosco/inca_xplnaccdnt_bosco.sweetdialog].pc_dialogevent",
+	"ditl": "[assembly:/localization/hitman6.sweet].pc_dialogsoundtemplatelist",
+	"clng": "[assembly:/localization/hitman6.sweet].pc_cascadinglanguagedependencies",
+	"root": {
+		"type": "Random",
+		"containers": [
+			{
+				"type": "WavFile",
+				"name": "inca_xplnaccdnt_bosco_bosco_001",
+				"weight": 0.34,
+				"soundtag": "In-world_AI_Important",
+				"languages": {
+					"en": {
+						"wav": "[assembly:/sound/wwise/originals/voices/english(us)/ai/bosco/inca_xplnaccdnt_bosco_bosco_001.wav].pc_wes",
+						"anim": "[assembly:/_pro/facefx/exported_animation/english(us)/ai/bosco/inca_xplnaccdnt_bosco_bosco_001.animset].pc_animset"
+					}
+				}
+			},
+			{
+				"type": "WavFile",
+				"name": "inca_xplnaccdnt_bosco_bosco_002",
+				"weight": 0.32,
+				"soundtag": "In-world_AI_Important",
+				"languages": {
+					"en": {
+						"wav": "[assembly:/sound/wwise/originals/voices/english(us)/ai/bosco/inca_xplnaccdnt_bosco_bosco_002.wav].pc_wes",
+						"anim": "[assembly:/_pro/facefx/exported_animation/english(us)/ai/bosco/inca_xplnaccdnt_bosco_bosco_002.animset].pc_animset"
+					}
+				}
+			},
+			{
+				"type": "WavFile",
+				"name": "inca_xplnaccdnt_bosco_bosco_003",
+				"weight": 0.34,
+				"soundtag": "In-world_AI_Important",
+				"languages": {
+					"en": {
+						"wav": "[assembly:/sound/wwise/originals/voices/english(us)/ai/bosco/inca_xplnaccdnt_bosco_bosco_003.wav].pc_wes",
+						"anim": "[assembly:/_pro/facefx/exported_animation/english(us)/ai/bosco/inca_xplnaccdnt_bosco_bosco_003.animset].pc_animset"
+					}
+				}
+			}
+		]
+	}
+}

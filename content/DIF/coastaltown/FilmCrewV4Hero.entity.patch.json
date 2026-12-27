@@ -1,0 +1,36 @@
+{
+	"factory": "[assembly:/_pro/characters/templates/sapiensa/char_copperhead_crew.template?/outfit_filmcrew_male_heroa_v4.entitytemplate].pc_entitytemplate",
+	"blueprint": "[assembly:/_pro/characters/templates/sapiensa/char_copperhead_crew.template?/outfit_filmcrew_male_heroa_v4.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"3bdb55f2f35ddf39",
+				{
+					"PatchPropertyValue": [
+						"Diffuse_Saturation_01_Value",
+						{
+							"Set": {
+								"type": "float32",
+								"value": 0.8399999737739563
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"3bdb55f2f35ddf39",
+				{
+					"PatchPropertyValue": [
+						"ConstantVector1D_01_Value",
+						{ "Set": { "type": "float32", "value": 0.75 } },
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

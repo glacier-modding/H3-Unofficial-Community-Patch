@@ -1,0 +1,11 @@
+{
+	"id": "[assembly:/localization/hitman6/conversations/ui/pro/online/repository/actors.sweetmenutext].pc_localized-textlist",
+	"lines": {
+		"7387E648-AD6B-408D-A0EE-3B3943767E78_RICHARDEKWENSI_DESCRIPTION": {
+			"english": "Richard Ekwensi is a dictator in exile. Educated in France as a part of the nation's continuing post-colonial links, he became increasingly unstable and paranoid after taking up the reins of power from his father. This culminated in a bloody massacre in the Kanhaar Valley where French military equipment was used against civillians. International opinion turned firmly against the Ekwensi regime, and he was removed from power in a short but decisive military campaign executed by a joint Chinese/NATO military force. The caretaker government appears stable, but the target no doubt entertains ambitions of a return to the presidential palace."
+		},
+		"C4502487-26FB-4B6C-8760-3CC63AC873EC_WENTSAI_DESCRIPTION": {
+			"english": "Wen Ts'ai is a food critic infamous across the Pacific rim, and beyond. He is urbane, cultivated and has a dedication to epicurean perfection that is unmatched. He travels the world, sampling the finest cuisine and writing about it on his much-followed foodie blog, and in various lifestyle media programs. <br><br>He prides himself on being above such crass specifics as \"texture\" and \"flavor.\" Instead, he applies himself to the experience as a whole, and does not dirty his palate with plebeian things. <br><br>His ongoing crusade against \"the peddlers of filthy degustation\" has earned him a wide following that delights in his biting wit and cruel attention to detail.<br><br>During a restaurant visit in Shanghai, he livestreamed an extended diatribe triggered by his ur-glacial water being 2 degrees overchilled (as measured by his trademark IR thermometer). In Auckland he spent an hour berating the kitchen staff for failing to coordinate the color of his foraged Sicillian truffles to the plate they were served on. In Tokyo he dedicated an entire weekend to meticulously deconstructing every menu item at Kabi Lounge.<br><br>He maintains a strict and well managed regime of nutrient consumption to ensure a sufficient calorie intake, and thus avoid \"base needs.\" As such he has never actually tasted any of the food he has so meticulously critiqued."
+		}
+	}
+}

@@ -1,0 +1,11 @@
+{
+	"id": "[assembly:/_pro/characters/assets/individuals/italy/deacon/geometry/male_reg_deacon.wl2?/polo_01.weightedprim](bodypart).pc_weightedprim",
+	"type": "PRIM",
+	"references": [
+		"[assembly:/_pro/characters/assets/individuals/italy/deacon/geometry/male_reg_deacon.wl2?/polo_01.weightedprim](bodypart).pc_bonerig",
+		{
+			"id": "[assembly:/_pro/characters/assets/individuals/italy/deacon/material/male_regular_deacon_polo_01.mi].pc_mi",
+			"type": "normal"
+		}
+	]
+}

@@ -1,0 +1,25 @@
+{
+	"factory": "[assembly:/_pro/environment/templates/props/furniture/antique_furniture_b.template?/grandfather_clock_tuscan_a.entitytemplate].pc_entitytype",
+	"blueprint": "[assembly:/_pro/environment/templates/props/furniture/antique_furniture_b.template?/grandfather_clock_tuscan_a.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"2e78e91fbcb20de8",
+				{
+					"PatchPropertyValue": [
+						"m_bValue",
+						{ "Set": { "type": "bool", "value": true } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"2e78e91fbcb20de8",
+				{ "SetPropertyPostInit": ["m_bValue", false] }
+			]
+		}
+	],
+	"patchVersion": 7
+}

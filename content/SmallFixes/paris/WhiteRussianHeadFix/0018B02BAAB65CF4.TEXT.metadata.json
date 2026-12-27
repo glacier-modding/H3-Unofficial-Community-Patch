@@ -1,0 +1,10 @@
+{
+	"id": "[assembly:/_pro/characters/assets/individuals/paris/elusive_target_whiterussian/textures/whiterussian_head_01.texture?/diffuse_a.tex](ascolormap).pc_tex",
+	"type": "TEXT",
+	"references": [
+		{
+			"id": "[assembly:/_pro/characters/assets/individuals/paris/elusive_target_whiterussian/textures/whiterussian_head_01.texture?/diffuse_a.tex](ascolormap).pc_mipblock1",
+			"type": "weak"
+		}
+	]
+}

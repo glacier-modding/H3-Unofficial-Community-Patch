@@ -1,0 +1,24 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/skunk/override_solitaire.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/skunk/override_solitaire.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"be6b577a9d782796",
+				{
+					"PatchPropertyValue": [
+						"m_eRequiredVoiceVariation",
+						{
+							"Set": {
+								"type": "EActorVoiceVariation",
+								"value": "eAVV_CIVMALE09"
+							}
+						},
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

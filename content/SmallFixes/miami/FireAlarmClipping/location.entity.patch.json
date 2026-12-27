@@ -1,0 +1,35 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/miami/location.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/miami/location.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"3f3d80488363156e",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": -62.647,
+										"y": 4.240818,
+										"z": 0.2
+									},
+									"rotation": {
+										"x": -0,
+										"y": 0,
+										"z": -90
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

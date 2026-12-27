@@ -1,0 +1,59 @@
+{
+	"id": "[assembly:/_pro/characters/assets/individuals/colorado/elusivetarget_blackrussian/geometry/male_reg_blackrussian.wl2?/full_character.weightedprim](bodypart).pc_weightedprim",
+	"type": "PRIM",
+	"references": [
+		"[assembly:/_pro/characters/assets/individuals/colorado/elusivetarget_blackrussian/geometry/male_reg_blackrussian.wl2?/full_character.weightedprim](bodypart).pc_bonerig",
+		{
+			"id": "[assembly:/_pro/characters/assets/individuals/colorado/elusivetarget_blackrussian/material/male_reg_blackrussian_pants.mi].pc_mi",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/characters/assets/individuals/colorado/elusivetarget_blackrussian/material/male_reg_blackrussian_shoes.mi].pc_mi",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/characters/assets/individuals/colorado/elusivetarget_blackrussian/material/male_reg_blackrussian_legpouches.mi].pc_mi",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/characters/assets/individuals/colorado/elusivetarget_blackrussian/material/male_reg_blackrussian_holster.mi].pc_mi",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/characters/assets/individuals/sean/materials/male_regular_sean_02_vest_01.mi].pc_mi",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/characters/assets/individuals/colorado/elusivetarget_blackrussian/material/male_reg_blackrussian_belt.mi].pc_mi",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/characters/assets/individuals/colorado/elusivetarget_blackrussian/material/male_reg_blackrussian_kneepads.mi].pc_mi",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/characters/assets/individuals/colorado/elusivetarget_blackrussian/material/male_reg_blackrussian_glove.mi].pc_mi",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/characters/assets/individuals/colorado/elusivetarget_blackrussian/material/male_reg_blackrussian_tshirt.mi].pc_mi",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/characters/assets/individuals/colorado/elusivetarget_blackrussian/material/male_reg_blackrussian_head_01.mi].pc_mi",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/characters/assets/_base/pro_male_regular/materials/base_male_head.mi].pc_mi",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/characters/assets/_base/pro_male_regular/materials/base_male_teeth.mi].pc_mi",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/characters/assets/individuals/colorado/elusivetarget_blackrussian/material/male_reg_blackrussian_eye.mi].pc_mi",
+			"type": "normal"
+		}
+	]
+}

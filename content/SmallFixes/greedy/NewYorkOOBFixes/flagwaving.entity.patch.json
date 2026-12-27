@@ -1,0 +1,1327 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"4703f8b09b6220f6",
+				{
+					"PatchPropertyValue": [
+						"m_fFrustumFarDistanceProperty",
+						{ "Set": { "type": "float32", "value": 200 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"4d07078c092f33d5",
+				{
+					"PatchPropertyValue": [
+						"m_fFrustumFarDistanceProperty",
+						{ "Set": { "type": "float32", "value": 200 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"4d07078c092f33d5",
+				{
+					"SetPropertyPostInit": [
+						"m_fFrustumFarDistanceProperty",
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"4d07078c092f33d5",
+				{
+					"PatchPropertyValue": [
+						"ConstantColorRGB_02_Value",
+						{
+							"Set": {
+								"type": "SColorRGB",
+								"value": "#c9c9c9"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"4d07078c092f33d5",
+				{
+					"SetPropertyPostInit": [
+						"ConstantColorRGB_02_Value",
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"4d07078c092f33d5",
+				{
+					"PatchPropertyValue": [
+						"ConstantVector1D_04_Value",
+						{
+							"Set": {
+								"type": "float32",
+								"value": 0.800000011920929
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"4d07078c092f33d5",
+				{
+					"SetPropertyPostInit": [
+						"ConstantVector1D_04_Value",
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"219c790a2afb34dc",
+				{
+					"PatchPropertyValue": [
+						"m_fFrustumFarDistanceProperty",
+						{ "Set": { "type": "float32", "value": 200 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"219c790a2afb34dc",
+				{
+					"SetPropertyPostInit": [
+						"m_fFrustumFarDistanceProperty",
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"219c790a2afb34dc",
+				{
+					"PatchPropertyValue": [
+						"ConstantColorRGB_02_Value",
+						{
+							"Set": {
+								"type": "SColorRGB",
+								"value": "#c9c9c9"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"219c790a2afb34dc",
+				{
+					"SetPropertyPostInit": [
+						"ConstantColorRGB_02_Value",
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"219c790a2afb34dc",
+				{
+					"PatchPropertyValue": [
+						"ConstantVector1D_04_Value",
+						{
+							"Set": {
+								"type": "float32",
+								"value": 0.800000011920929
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"219c790a2afb34dc",
+				{
+					"SetPropertyPostInit": [
+						"ConstantVector1D_04_Value",
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"8f6ff15dd0d9ec03",
+				{
+					"PatchPropertyValue": [
+						"m_fFrustumFarDistanceProperty",
+						{ "Set": { "type": "float32", "value": 200 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"3682f63f357adcaf",
+				{
+					"PatchPropertyValue": [
+						"m_fFrustumFarDistanceProperty",
+						{ "Set": { "type": "float32", "value": 200 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"3682f63f357adcaf",
+				{
+					"SetPropertyPostInit": [
+						"m_fFrustumFarDistanceProperty",
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"3682f63f357adcaf",
+				{
+					"PatchPropertyValue": [
+						"ConstantColorRGB_02_Value",
+						{
+							"Set": {
+								"type": "SColorRGB",
+								"value": "#c9c9c9"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"3682f63f357adcaf",
+				{
+					"SetPropertyPostInit": [
+						"ConstantColorRGB_02_Value",
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"3682f63f357adcaf",
+				{
+					"PatchPropertyValue": [
+						"ConstantVector1D_04_Value",
+						{
+							"Set": {
+								"type": "float32",
+								"value": 0.800000011920929
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"3682f63f357adcaf",
+				{
+					"SetPropertyPostInit": [
+						"ConstantVector1D_04_Value",
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"decd0b85511ce424",
+				{
+					"PatchPropertyValue": [
+						"m_fFrustumFarDistanceProperty",
+						{ "Set": { "type": "float32", "value": 200 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"decd0b85511ce424",
+				{
+					"SetPropertyPostInit": [
+						"m_fFrustumFarDistanceProperty",
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"decd0b85511ce424",
+				{
+					"PatchPropertyValue": [
+						"ConstantColorRGB_02_Value",
+						{
+							"Set": {
+								"type": "SColorRGB",
+								"value": "#c9c9c9"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"decd0b85511ce424",
+				{
+					"SetPropertyPostInit": [
+						"ConstantColorRGB_02_Value",
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"decd0b85511ce424",
+				{
+					"PatchPropertyValue": [
+						"ConstantVector1D_04_Value",
+						{
+							"Set": {
+								"type": "float32",
+								"value": 0.800000011920929
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"decd0b85511ce424",
+				{
+					"SetPropertyPostInit": [
+						"ConstantVector1D_04_Value",
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"9706bdce490f17bd",
+				{
+					"PatchPropertyValue": [
+						"ConstantColorRGB_02_Value",
+						{
+							"Set": {
+								"type": "SColorRGB",
+								"value": "#c9c9c9"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"9706bdce490f17bd",
+				{
+					"PatchPropertyValue": [
+						"ConstantVector1D_04_Value",
+						{
+							"Set": {
+								"type": "float32",
+								"value": 0.800000011920929
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"9706bdce490f17bd",
+				{
+					"PatchPropertyValue": [
+						"m_fFrustumFarDistanceProperty",
+						{ "Set": { "type": "float32", "value": 200 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"9706bdce490f17bd",
+				{
+					"SetPropertyPostInit": [
+						"m_fFrustumFarDistanceProperty",
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"47d72e4af97abed3",
+				{
+					"PatchPropertyValue": [
+						"m_fFrustumFarDistanceProperty",
+						{ "Set": { "type": "float32", "value": 100 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"47d72e4af97abed3",
+				{
+					"SetPropertyPostInit": [
+						"m_fFrustumFarDistanceProperty",
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"47d72e4af97abed3",
+				{
+					"PatchPropertyValue": [
+						"ConstantColorRGB_02_Value",
+						{
+							"Set": {
+								"type": "SColorRGB",
+								"value": "#c9c9c9"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"47d72e4af97abed3",
+				{
+					"SetPropertyPostInit": [
+						"ConstantColorRGB_02_Value",
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"47d72e4af97abed3",
+				{
+					"PatchPropertyValue": [
+						"ConstantVector1D_04_Value",
+						{ "Set": { "type": "float32", "value": 1 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"47d72e4af97abed3",
+				{
+					"SetPropertyPostInit": [
+						"ConstantVector1D_04_Value",
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"87e08bab5d6e99d5",
+				{
+					"PatchPropertyValue": [
+						"m_fFrustumFarDistanceProperty",
+						{ "Set": { "type": "float32", "value": 100 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"87e08bab5d6e99d5",
+				{
+					"SetPropertyPostInit": [
+						"m_fFrustumFarDistanceProperty",
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"87e08bab5d6e99d5",
+				{
+					"PatchPropertyValue": [
+						"ConstantColorRGB_02_Value",
+						{
+							"Set": {
+								"type": "SColorRGB",
+								"value": "#c9c9c9"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"87e08bab5d6e99d5",
+				{
+					"SetPropertyPostInit": [
+						"ConstantColorRGB_02_Value",
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"87e08bab5d6e99d5",
+				{
+					"PatchPropertyValue": [
+						"ConstantVector1D_04_Value",
+						{ "Set": { "type": "float32", "value": 1 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"87e08bab5d6e99d5",
+				{
+					"SetPropertyPostInit": [
+						"ConstantVector1D_04_Value",
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"cf513f53ba5813ee",
+				{
+					"PatchPropertyValue": [
+						"m_fFrustumFarDistanceProperty",
+						{ "Set": { "type": "float32", "value": 200 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"cf513f53ba5813ee",
+				{
+					"SetPropertyPostInit": [
+						"m_fFrustumFarDistanceProperty",
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"cf513f53ba5813ee",
+				{
+					"PatchPropertyValue": [
+						"ConstantColorRGB_02_Value",
+						{
+							"Set": {
+								"type": "SColorRGB",
+								"value": "#c9c9c9"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"cf513f53ba5813ee",
+				{
+					"SetPropertyPostInit": [
+						"ConstantColorRGB_02_Value",
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"cf513f53ba5813ee",
+				{
+					"PatchPropertyValue": [
+						"ConstantVector1D_04_Value",
+						{
+							"Set": {
+								"type": "float32",
+								"value": 0.800000011920929
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"cf513f53ba5813ee",
+				{
+					"SetPropertyPostInit": [
+						"ConstantVector1D_04_Value",
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"e2dc56c5ae0f4d4e",
+				{
+					"PatchPropertyValue": [
+						"m_fFrustumFarDistanceProperty",
+						{ "Set": { "type": "float32", "value": 200 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"e2dc56c5ae0f4d4e",
+				{
+					"SetPropertyPostInit": [
+						"m_fFrustumFarDistanceProperty",
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"e2dc56c5ae0f4d4e",
+				{
+					"PatchPropertyValue": [
+						"ConstantColorRGB_02_Value",
+						{
+							"Set": {
+								"type": "SColorRGB",
+								"value": "#c9c9c9"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"e2dc56c5ae0f4d4e",
+				{
+					"SetPropertyPostInit": [
+						"ConstantColorRGB_02_Value",
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"e2dc56c5ae0f4d4e",
+				{
+					"PatchPropertyValue": [
+						"ConstantVector1D_04_Value",
+						{
+							"Set": {
+								"type": "float32",
+								"value": 0.800000011920929
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"e2dc56c5ae0f4d4e",
+				{
+					"SetPropertyPostInit": [
+						"ConstantVector1D_04_Value",
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"86372815151f5ded",
+				{
+					"PatchPropertyValue": [
+						"m_fFrustumFarDistanceProperty",
+						{ "Set": { "type": "float32", "value": 200 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"86372815151f5ded",
+				{
+					"SetPropertyPostInit": [
+						"m_fFrustumFarDistanceProperty",
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"86372815151f5ded",
+				{
+					"PatchPropertyValue": [
+						"ConstantColorRGB_02_Value",
+						{
+							"Set": {
+								"type": "SColorRGB",
+								"value": "#c9c9c9"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"86372815151f5ded",
+				{
+					"SetPropertyPostInit": [
+						"ConstantColorRGB_02_Value",
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"86372815151f5ded",
+				{
+					"PatchPropertyValue": [
+						"ConstantVector1D_04_Value",
+						{
+							"Set": {
+								"type": "float32",
+								"value": 0.800000011920929
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"86372815151f5ded",
+				{
+					"SetPropertyPostInit": [
+						"ConstantVector1D_04_Value",
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"b3d30d9997005502",
+				{
+					"PatchPropertyValue": [
+						"m_fFrustumFarDistanceProperty",
+						{ "Set": { "type": "float32", "value": 200 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"b3d30d9997005502",
+				{
+					"SetPropertyPostInit": [
+						"m_fFrustumFarDistanceProperty",
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"b3d30d9997005502",
+				{
+					"PatchPropertyValue": [
+						"ConstantColorRGB_02_Value",
+						{
+							"Set": {
+								"type": "SColorRGB",
+								"value": "#c9c9c9"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"b3d30d9997005502",
+				{
+					"SetPropertyPostInit": [
+						"ConstantColorRGB_02_Value",
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"b3d30d9997005502",
+				{
+					"PatchPropertyValue": [
+						"ConstantVector1D_04_Value",
+						{
+							"Set": {
+								"type": "float32",
+								"value": 0.800000011920929
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"b3d30d9997005502",
+				{
+					"SetPropertyPostInit": [
+						"ConstantVector1D_04_Value",
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"bbe9f9c64b095ef1",
+				{
+					"PatchPropertyValue": [
+						"m_fFrustumFarDistanceProperty",
+						{ "Set": { "type": "float32", "value": 200 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"bbe9f9c64b095ef1",
+				{
+					"SetPropertyPostInit": [
+						"m_fFrustumFarDistanceProperty",
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"bbe9f9c64b095ef1",
+				{
+					"PatchPropertyValue": [
+						"ConstantColorRGB_02_Value",
+						{
+							"Set": {
+								"type": "SColorRGB",
+								"value": "#c9c9c9"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"bbe9f9c64b095ef1",
+				{
+					"SetPropertyPostInit": [
+						"ConstantColorRGB_02_Value",
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"bbe9f9c64b095ef1",
+				{
+					"PatchPropertyValue": [
+						"ConstantVector1D_04_Value",
+						{
+							"Set": {
+								"type": "float32",
+								"value": 0.800000011920929
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"bbe9f9c64b095ef1",
+				{
+					"SetPropertyPostInit": [
+						"ConstantVector1D_04_Value",
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"a1446c9baf9f1ba0",
+				{
+					"PatchPropertyValue": [
+						"m_fFrustumFarDistanceProperty",
+						{ "Set": { "type": "float32", "value": 200 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"a1446c9baf9f1ba0",
+				{
+					"SetPropertyPostInit": [
+						"m_fFrustumFarDistanceProperty",
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"a1446c9baf9f1ba0",
+				{
+					"PatchPropertyValue": [
+						"ConstantColorRGB_02_Value",
+						{
+							"Set": {
+								"type": "SColorRGB",
+								"value": "#c9c9c9"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"a1446c9baf9f1ba0",
+				{
+					"SetPropertyPostInit": [
+						"ConstantColorRGB_02_Value",
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"a1446c9baf9f1ba0",
+				{
+					"PatchPropertyValue": [
+						"ConstantVector1D_04_Value",
+						{
+							"Set": {
+								"type": "float32",
+								"value": 0.800000011920929
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"a1446c9baf9f1ba0",
+				{
+					"SetPropertyPostInit": [
+						"ConstantVector1D_04_Value",
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"6904080e14fa741c",
+				{
+					"PatchPropertyValue": [
+						"m_fFrustumFarDistanceProperty",
+						{ "Set": { "type": "float32", "value": 200 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"6904080e14fa741c",
+				{
+					"SetPropertyPostInit": [
+						"m_fFrustumFarDistanceProperty",
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"6904080e14fa741c",
+				{
+					"PatchPropertyValue": [
+						"ConstantColorRGB_02_Value",
+						{
+							"Set": {
+								"type": "SColorRGB",
+								"value": "#c9c9c9"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"6904080e14fa741c",
+				{
+					"SetPropertyPostInit": [
+						"ConstantColorRGB_02_Value",
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"6904080e14fa741c",
+				{
+					"PatchPropertyValue": [
+						"ConstantVector1D_04_Value",
+						{
+							"Set": {
+								"type": "float32",
+								"value": 0.800000011920929
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"6904080e14fa741c",
+				{
+					"SetPropertyPostInit": [
+						"ConstantVector1D_04_Value",
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"844dce8f23173fc6",
+				{
+					"PatchPropertyValue": [
+						"ConstantColorRGB_02_Value",
+						{
+							"Set": {
+								"type": "SColorRGB",
+								"value": "#c9c9c9"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"844dce8f23173fc6",
+				{
+					"PatchPropertyValue": [
+						"m_fFrustumFarDistanceProperty",
+						{ "Set": { "type": "float32", "value": 200 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"844dce8f23173fc6",
+				{
+					"SetPropertyPostInit": [
+						"m_fFrustumFarDistanceProperty",
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"7095b0be7506dd36",
+				{
+					"PatchPropertyValue": [
+						"m_fFrustumFarDistanceProperty",
+						{ "Set": { "type": "float32", "value": 200 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"7095b0be7506dd36",
+				{
+					"SetPropertyPostInit": [
+						"m_fFrustumFarDistanceProperty",
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"7095b0be7506dd36",
+				{
+					"PatchPropertyValue": [
+						"ConstantColorRGB_02_Value",
+						{
+							"Set": {
+								"type": "SColorRGB",
+								"value": "#c9c9c9"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"7095b0be7506dd36",
+				{
+					"SetPropertyPostInit": [
+						"ConstantColorRGB_02_Value",
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"7095b0be7506dd36",
+				{
+					"PatchPropertyValue": [
+						"ConstantVector1D_04_Value",
+						{
+							"Set": {
+								"type": "float32",
+								"value": 0.800000011920929
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"7095b0be7506dd36",
+				{
+					"SetPropertyPostInit": [
+						"ConstantVector1D_04_Value",
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"ba10445d2153b4be",
+				{
+					"PatchPropertyValue": [
+						"m_fFrustumFarDistanceProperty",
+						{ "Set": { "type": "float32", "value": 200 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"c56e7102b683d53e",
+				{
+					"PatchPropertyValue": [
+						"m_fFrustumFarDistanceProperty",
+						{ "Set": { "type": "float32", "value": 200 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"d8fb71cb590270ab",
+				{
+					"PatchPropertyValue": [
+						"m_fFrustumFarDistanceProperty",
+						{ "Set": { "type": "float32", "value": 200 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"d8fb71cb590270ab",
+				{
+					"SetPropertyPostInit": [
+						"m_fFrustumFarDistanceProperty",
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"d8fb71cb590270ab",
+				{
+					"PatchPropertyValue": [
+						"ConstantColorRGB_02_Value",
+						{
+							"Set": {
+								"type": "SColorRGB",
+								"value": "#c9c9c9"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"d8fb71cb590270ab",
+				{
+					"SetPropertyPostInit": [
+						"ConstantColorRGB_02_Value",
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"d8fb71cb590270ab",
+				{
+					"PatchPropertyValue": [
+						"ConstantVector1D_04_Value",
+						{
+							"Set": {
+								"type": "float32",
+								"value": 0.800000011920929
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"d8fb71cb590270ab",
+				{
+					"SetPropertyPostInit": [
+						"ConstantVector1D_04_Value",
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

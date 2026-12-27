@@ -1,0 +1,8 @@
+{
+	"id": "[assembly:/localization/hitman6/conversations/ui/pro/map_locations/map_areadiscovered_skunk.sweetmenutext].pc_localized-textlist",
+	"lines": {
+		"MAP_AREADISCOVERED_SKUNK_FROG": {
+			"english": "Protected<br>Reservoir"
+		}
+	}
+}

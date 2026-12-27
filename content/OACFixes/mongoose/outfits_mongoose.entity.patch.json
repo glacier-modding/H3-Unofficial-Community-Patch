@@ -1,0 +1,41 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/mumbai/outfits_mongoose.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/mumbai/outfits_mongoose.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"18935cfab3b4cf18",
+				{
+					"PatchPropertyValue": [
+						"m_eOutfitAICategory",
+						{
+							"Set": {
+								"type": "EOutfitAICategory",
+								"value": "OAC_Food"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"05829c56506fd5db",
+				{
+					"PatchPropertyValue": [
+						"m_eOutfitAICategory",
+						{
+							"Set": {
+								"type": "EOutfitAICategory",
+								"value": "OAC_Metalwkr"
+							}
+						},
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

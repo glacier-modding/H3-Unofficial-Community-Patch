@@ -1,0 +1,35 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"e917097e82c2ece5",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": -32.66281,
+										"y": -18.15944,
+										"z": 53.998447
+									},
+									"rotation": {
+										"x": -0,
+										"y": 0,
+										"z": 90
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

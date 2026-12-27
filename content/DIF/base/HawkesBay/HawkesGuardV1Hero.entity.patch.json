@@ -1,0 +1,99 @@
+{
+	"factory": "[assembly:/_pro/characters/templates/sheep/char_sheep_guard.template?/outfit_sheep_guard_bodyguard_m_heroa_v1.entitytemplate].pc_entitytemplate",
+	"blueprint": "[assembly:/_pro/characters/templates/sheep/char_sheep_guard.template?/outfit_sheep_guard_bodyguard_m_heroa_v1.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"75b48aa0c6194815",
+				{
+					"PatchPropertyValue": [
+						"m_aBodyParts",
+						{
+							"ArrayPatch": [
+								{
+									"type": "add",
+									"before": [],
+									"after": [
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "232b9f5918ba650e"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "c7956a13a1ff5ccb"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "6ad67bf853c07dad"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "7a0228a75a540d8b"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "57ad3589bcfcdfa9"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "09d5cbdb545eea59"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "eff892ac39f15e77"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "742b561d137c8944"
+											},
+											0
+										]
+									],
+									"item": {
+										"type": "SEntityTemplateReference",
+										"value": "cafe75bcf854f9f1"
+									}
+								}
+							]
+						},
+						true
+					]
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe75bcf854f9f1",
+				{
+					"parent": "75b48aa0c6194815",
+					"name": "Necklace_Cross_GoldChain_L",
+					"factory": "[assembly:/_pro/characters/templates/_part_library/male_apparel/male_reg_apparel_neckwear.template?/necklace_cross_goldchain_l.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/characters/templates/_part_library/male_apparel/male_reg_apparel_neckwear.template?/necklace_cross_goldchain_l.entitytemplate].pc_entityblueprint"
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

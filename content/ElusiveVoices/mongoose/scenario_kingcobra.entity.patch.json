@@ -1,0 +1,24 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/mumbai/scenario_kingcobra.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/mumbai/scenario_kingcobra.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"c8c9c64c6f4ba856",
+				{
+					"PatchPropertyValue": [
+						"m_eRequiredVoiceVariation",
+						{
+							"Set": {
+								"type": "EActorVoiceVariation",
+								"value": "eAVV_CIVMALE06"
+							}
+						},
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

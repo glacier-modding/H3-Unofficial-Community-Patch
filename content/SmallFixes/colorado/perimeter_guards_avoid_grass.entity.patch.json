@@ -1,0 +1,49 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/colorado_2/location.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/colorado_2/location.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"AddEntity": [
+				"cafe2ce79e236f41",
+				{
+					"parent": "f1c4bfb36efa8ac2",
+					"name": "PFObstacle_outpost_grassfix",
+					"factory": "[modules:/zpfobstacleentity.class].pc_entitytype",
+					"blueprint": "[modules:/zpfobstacleentity.class].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"position": {
+									"x": 61.807602,
+									"y": 14.838632,
+									"z": 13.629404
+								},
+								"rotation": { "x": -0, "y": 0, "z": -0 }
+							}
+						},
+						"m_vGlobalSize": {
+							"type": "SVector3",
+							"value": {
+								"x": 3.200000047683716,
+								"y": 5.699999809265137,
+								"z": 3.1549999713897705
+							}
+						},
+						"m_bEnabled": { "type": "bool", "value": true },
+						"m_fPenaltyMultiplier": {
+							"type": "float32",
+							"value": 3
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "f1c4bfb36efa8ac2",
+							"postInit": true
+						}
+					}
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

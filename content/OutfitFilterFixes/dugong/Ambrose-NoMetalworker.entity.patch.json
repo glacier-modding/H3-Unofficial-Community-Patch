@@ -1,0 +1,6 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/rocky/outfits_dugong.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/rocky/outfits_dugong.brick].pc_entityblueprint",
+	"patch": [{ "RemoveEntity": "db982684caf1dbc2" }],
+	"patchVersion": 7
+}

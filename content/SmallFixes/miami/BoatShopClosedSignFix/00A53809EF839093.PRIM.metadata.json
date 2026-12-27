@@ -1,0 +1,26 @@
+{
+	"id": "[assembly:/_pro/environment/geometry/props/street_props/entrance_signs_miami_a.wl2?/miami_shop_closed_sign_a.prim].pc_prim",
+	"type": "PRIM",
+	"references": [
+		{
+			"id": "[assembly:/_pro/environment/materials/props/signs/miami_shop_closed_sign_a.mi].pc_mi",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/environment/materials/props/signs/closed_shops_signs_italy_a.mi].pc_mi",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/environment/materials/decals/mechanical/decals_screws_a.mi].pc_mi",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/environment/materials/generic/plastic/plastic_black_a_matte.mi].pc_mi",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/environment/materials/generic/plastic/plastic_black_a_satin.mi].pc_mi",
+			"type": "normal"
+		}
+	]
+}

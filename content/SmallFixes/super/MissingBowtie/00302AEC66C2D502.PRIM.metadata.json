@@ -1,0 +1,11 @@
+{
+	"id": "[assembly:/_pro/characters/assets/civilians/formal_01/geometry/male_reg_civ_formal_01.wl2?/bowtie.weightedprim](bodypart).pc_weightedprim",
+	"type": "PRIM",
+	"references": [
+		"[assembly:/_pro/characters/assets/civilians/formal_01/geometry/male_reg_civ_formal_03.wl2?/bowtie_01.weightedprim](bodypart).pc_bonerig",
+		{
+			"id": "[assembly:/_pro/characters/assets/_genericparts/male/formal_01/materials/male_formal_01_accessories_bowtie_01.mi].pc_mi",
+			"type": "normal"
+		}
+	]
+}

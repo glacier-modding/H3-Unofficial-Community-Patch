@@ -1,0 +1,41 @@
+{
+	"factory": "[assembly:/_pro/environment/materials/props/containers/suitcase_box_a.mi].pc_entitytype",
+	"blueprint": "[assembly:/_pro/environment/materials/props/containers/suitcase_box_a.mi].pc_entityblueprint",
+	"material": "[assembly:/_pro/environment/materials/props/containers/suitcase_box_a.mi].pc_mi",
+	"overrides": {
+		"Texture2D_01": {
+			"type": "texture",
+			"value": "[assembly:/_pro/environment/textures/props/containers/suitcase_box_a.texture?/diffuse_a.tex](ascolormap).pc_tex"
+		},
+		"Texture2DNormal_01": {
+			"type": "texture",
+			"value": "[assembly:/_pro/environment/textures/props/containers/suitcase_box_a.texture?/normal_a.tex](asnormalmap).pc_tex"
+		},
+		"Texture2D_03": {
+			"type": "texture",
+			"value": "[assembly:/_pro/environment/textures/props/containers/suitcase_box_a.texture?/specular_a.tex](ascolormap).pc_tex"
+		},
+		"Texture2D_04": {
+			"type": "texture",
+			"value": "[assembly:/_pro/environment/textures/constants/color_black.texture?/diffuse_a.tex](ascolormap).pc_tex"
+		},
+		"ConstantColorRGB_02_Value": {
+			"type": "color",
+			"value": "#ffffff"
+		},
+		"ShaderLOD_Speccolor": { "type": "color", "value": "#383838" },
+		"ConstantColorRGB_01_Value": {
+			"type": "color",
+			"value": "#ffffff"
+		},
+		"ConstantVector1D_01_Value": { "type": "float", "value": 0.33 },
+		"ShaderLOD_Distance": { "type": "float", "value": 40.0 },
+		"ShaderLOD_FadeLength": { "type": "float", "value": 5.0 },
+		"ConstantVector1D_06_Value": { "type": "float", "value": 1.0 },
+		"Specular_Multiplier_Value": { "type": "float", "value": 3.0 },
+		"ConstantVector1D_04_Value": { "type": "float", "value": 0.0 },
+		"ConstantVector1D_05_Value": { "type": "float", "value": 1.0 },
+		"ShaderLOD_Gloss": { "type": "float", "value": 0.0 },
+		"ConstantVector1D_07_Value": { "type": "float", "value": 0.0 }
+	}
+}

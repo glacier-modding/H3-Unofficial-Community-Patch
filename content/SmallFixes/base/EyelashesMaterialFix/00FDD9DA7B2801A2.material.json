@@ -1,0 +1,50 @@
+{
+	"id": "[assembly:/_pro/characters/assets/_base/pro_fem_regular/materials/female_reg_eyelashes.mi].pc_mi",
+	"name": "female_reg_eyelashes.mi",
+	"type": "Standard",
+	"class": "[[assembly:/_pro/characters/materialclasses/basic_decal.materialclass].fx](dx11).pc_mate",
+	"descriptor": "[assembly:/_pro/effects/templates/materialdescriptors/fx_md_char_flesh.template?/fx_md_char_flesh.entitytemplate].pc_entityresource",
+	"classFlags": {
+		"lighting": true,
+		"discard": true,
+		"primStandard": true,
+		"usesDefaultVS": true,
+		"alpha": true,
+		"usesSimpleShader": true
+	},
+	"instanceFlags": { "opaqueLit": true, "disableShaderLod": true },
+	"renderState": {
+		"enabled": true,
+		"blendEnabled": false,
+		"decalBlendDiffuse": 0,
+		"decalBlendNormal": 0,
+		"decalBlendSpecular": 0,
+		"decalBlendRoughness": 0,
+		"decalBlendEmission": 0,
+		"alphaTestEnabled": false,
+		"alphaReference": 255,
+		"fogEnabled": true,
+		"cullingMode": "TwoSided",
+		"zBias": 0,
+		"zOffset": 0.0,
+		"subsurfaceRed": 0.0,
+		"subsurfaceGreen": 0.0,
+		"subsurfaceBlue": 0.0,
+		"subsurfaceValue": 0.0
+	},
+	"properties": {
+		"ConstantVector1D_01_Value": { "enabled": true, "value": 0.09 },
+		"ConstantVector1D_03_Value": { "enabled": true, "value": 0.8 },
+		"ConstantVector1D_02_Value": { "enabled": true, "value": 0.5 },
+		"mapTexture2D_01": {
+			"enabled": true,
+			"value": "[assembly:/_pro/characters/assets/_base/pro_fem_regular/textures/female_reg_eyelashes.texture?/diffuse_a.tex](ascolormap).pc_tex",
+			"type": "AsColorMap"
+		},
+		"mapTexture2D_03": {
+			"enabled": true,
+			"value": "[assembly:/_pro/characters/assets/_base/pro_fem_regular/textures/female_reg_eyelashes.texture?/normal_a.tex](ascolormap).pc_tex",
+			"type": "AsColorMap"
+		}
+	}
+}

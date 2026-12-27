@@ -1,0 +1,52 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/hokkaido/mission_flu.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/hokkaido/mission_flu.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"1c3b8bc862db9082",
+				{
+					"PatchPropertyValue": [
+						"m_eRequiredVoiceVariation",
+						{
+							"Set": {
+								"type": "EActorVoiceVariation",
+								"value": "eAVV_WS_WATSON"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"1c3b8bc862db9082",
+				{
+					"SetPropertyPostInit": [
+						"m_eRequiredVoiceVariation",
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"01432e3710a37da0",
+				{
+					"PatchPropertyValue": [
+						"m_eRequiredVoiceVariation",
+						{
+							"Set": {
+								"type": "EActorVoiceVariation",
+								"value": "eAVV_WS_BOULTON"
+							}
+						},
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

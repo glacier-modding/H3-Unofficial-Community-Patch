@@ -1,0 +1,47 @@
+{
+	"$schema": "https://tonytools.win/schemas/sweet/dialogevent.schema.json",
+	"id": "[assembly:/localization/hitman6/conversations/ai/knox_r/inca_xplnaccdnt_knox_r.sweetdialog].pc_dialogevent",
+	"ditl": "[assembly:/localization/hitman6.sweet].pc_dialogsoundtemplatelist",
+	"clng": "[assembly:/localization/hitman6.sweet].pc_cascadinglanguagedependencies",
+	"root": {
+		"type": "Random",
+		"containers": [
+			{
+				"type": "WavFile",
+				"name": "inca_xplnaccdnt_knox_r_knox_r_001",
+				"weight": 0.34,
+				"soundtag": "In-world_AI_Important",
+				"languages": {
+					"en": {
+						"wav": "[assembly:/sound/wwise/originals/voices/english(us)/ai/knox_r/inca_xplnaccdnt_knox_r_knox_r_001.wav].pc_wes",
+						"anim": "[assembly:/_pro/facefx/exported_animation/english(us)/ai/knox_r/inca_xplnaccdnt_knox_r_knox_r_001.animset].pc_animset"
+					}
+				}
+			},
+			{
+				"type": "WavFile",
+				"name": "inca_xplnaccdnt_knox_r_knox_r_005",
+				"weight": 0.33,
+				"soundtag": "In-world_AI_Important",
+				"languages": {
+					"en": {
+						"wav": "[assembly:/sound/wwise/originals/voices/english(us)/ai/knox_r/inca_xplnaccdnt_knox_r_knox_r_005.wav].pc_wes",
+						"anim": "[assembly:/_pro/facefx/exported_animation/english(us)/ai/knox_r/inca_xplnaccdnt_knox_r_knox_r_005.animset].pc_animset"
+					}
+				}
+			},
+			{
+				"type": "WavFile",
+				"name": "inca_xplnx_knox_r_knox_r_005",
+				"weight": 0.33,
+				"soundtag": "In-world_AI_Important",
+				"languages": {
+					"en": {
+						"wav": "[assembly:/sound/wwise/originals/voices/english(us)/ai/knox_r/inca_xplnx_knox_r_knox_r_005.wav].pc_wes",
+						"anim": "[assembly:/_pro/facefx/exported_animation/english(us)/ai/knox_r/inca_xplnx_knox_r_knox_r_005.animset].pc_animset"
+					}
+				}
+			}
+		]
+	}
+}

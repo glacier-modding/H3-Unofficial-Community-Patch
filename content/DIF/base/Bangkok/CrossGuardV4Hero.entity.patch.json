@@ -1,0 +1,129 @@
+{
+	"factory": "[assembly:/_pro/characters/templates/bangkok/char_bangkok_guards.template?/outfit_bandsecurity_m_heroa_v4.entitytemplate].pc_entitytemplate",
+	"blueprint": "[assembly:/_pro/characters/templates/bangkok/char_bangkok_guards.template?/outfit_bandsecurity_m_heroa_v4.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"70962007579f2d65",
+				{
+					"PatchPropertyValue": [
+						"m_aBodyParts",
+						{
+							"ArrayPatch": [
+								{
+									"type": "add",
+									"before": [],
+									"after": [
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "603a3380cd956d99"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "e79c06c006ee193e"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "9b4543617cc40ba3"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "da8672bf737b4ea0"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "ba5467b87ee0f157"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "7b7c07fe21ab4132"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "74fc996b5bcfbf8a"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "95f7447b3da172e2"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "fd11ca899f5967bc"
+											},
+											0
+										]
+									],
+									"item": {
+										"type": "SEntityTemplateReference",
+										"value": "c0b93e1eceebbc33"
+									}
+								},
+								{
+									"type": "remove",
+									"item": [
+										{
+											"type": "SEntityTemplateReference",
+											"value": "74fc996b5bcfbf8a"
+										},
+										0
+									]
+								},
+								{
+									"type": "remove",
+									"item": [
+										{
+											"type": "SEntityTemplateReference",
+											"value": "ba5467b87ee0f157"
+										},
+										0
+									]
+								},
+								{
+									"type": "replace",
+									"item": [
+										{
+											"type": "SEntityTemplateReference",
+											"value": "9b4543617cc40ba3"
+										},
+										0
+									],
+									"new": {
+										"type": "SEntityTemplateReference",
+										"value": "c6d4e11024a51ef1"
+									}
+								}
+							]
+						},
+						true
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

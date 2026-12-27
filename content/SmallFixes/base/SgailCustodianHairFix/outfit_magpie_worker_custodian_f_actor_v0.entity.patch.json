@@ -1,0 +1,27 @@
+{
+	"factory": "[assembly:/_pro/characters/templates/magpie/char_magpie_workers.template?/outfit_magpie_worker_custodian_f_actor_v0.entitytemplate].pc_entitytemplate",
+	"blueprint": "[assembly:/_pro/characters/templates/magpie/char_magpie_workers.template?/outfit_magpie_worker_custodian_f_actor_v0.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"2ec0f6f4995c13d8",
+				{
+					"PatchPropertyValue": [
+						"m_pMeshResource",
+						{
+							"Set": {
+								"type": "ZRuntimeResourceID",
+								"value": {
+									"id": "[assembly:/_pro/characters/assets/_sourcefiles/fem_reg/geometry/fem_reg_hair_long.wl2?/hair_l_ponytail_loose_braid_cut_hat.weightedprim](bodypart).pc_weightedprim",
+									"type": "normal"
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

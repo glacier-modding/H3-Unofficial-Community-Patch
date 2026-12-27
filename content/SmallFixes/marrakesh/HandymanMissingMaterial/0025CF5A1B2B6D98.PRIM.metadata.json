@@ -1,0 +1,11 @@
+{
+	"id": "[assembly:/_pro/characters/assets/individuals/italy/plumbers/geometry/male_reg_plumber_01.wl2?/acc_01.weightedprim](bodypart).pc_weightedprim",
+	"type": "PRIM",
+	"references": [
+		"[assembly:/_pro/characters/assets/individuals/italy/plumbers/geometry/male_reg_plumber_01.wl2?/acc_01.weightedprim](bodypart).pc_bonerig",
+		{
+			"id": "[assembly:/_pro/characters/assets/individuals/italy/plumbers/materials/male_reg_plumber_belt_tools.mi].pc_mi",
+			"type": "normal"
+		}
+	]
+}

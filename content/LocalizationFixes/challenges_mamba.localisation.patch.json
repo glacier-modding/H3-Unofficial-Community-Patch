@@ -1,0 +1,12 @@
+{
+	"id": "[assembly:/localization/hitman6/conversations/ui/pro/online/challenges/challenges_mamba.sweetmenutext].pc_localized-textlist",
+	"lines": {
+		"UI_CHALLENGES_MAMBA_47_SNIPER_ASSASSIN_DESC": {
+			"english": "<li>Complete \"Landslide.\"</li><li>Assassinate your target with a sniper rifle.</li><li>Only eliminate the target.</li><li>Do not get spotted.</li><li>If you are detected by cameras, erase or destroy the evidence.</li>",
+			"spanish": "<li>Completa «Mayoría absoluta».</li><li>Asesina al objetivo con un rifle de francotirador.</li><li>Elimina solo al objetivo.</li><li>Evita que te descubran.</li><li>Si te detectan las cámaras, borra o destruye las pruebas.</li>"
+		},
+		"UI_CHALLENGES_MAMBA_47_SILENT_ASSASSIN_DESC": {
+			"spanish": "<li>Completa «Mayoría absoluta».</li><li>Elimina solo al objetivo.</li><li>Que no descubran cuerpos.</li><li>Evita que te descubran.</li><li>Si te detectan las cámaras, borra o destruye las pruebas.</li>"
+		}
+	}
+}

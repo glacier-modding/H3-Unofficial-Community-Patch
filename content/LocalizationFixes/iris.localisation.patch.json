@@ -1,0 +1,17 @@
+{
+	"id": "[assembly:/localization/hitman6/conversations/ui/pro/online/contracts/escalations/marrakesh_escalations/iris.sweetmenutext].pc_localized-textlist",
+	"lines": {
+		"UI_CONTRACT_IRIS_LEVEL_2_DESC": {
+			"english": "Eliminate Shahin Abdul-Barr Maalouf with a battle axe. <br>Eliminate Mahbub Jalal al Din Ganim while disguised as the Headmaster."
+		},
+		"UI_CONTRACT_IRIS_LEVEL_5_DESC": {
+			"english": "Eliminate Shahin Abdul-Barr Maalouf with a battle axe. <br>Eliminate Mahbub Jalal al Din Ganim while disguised as the Headmaster. <br>Break into the safe in the school and steal the contents. <br>Wild Card: Some things have been moved, removed or added to the level. <br>You are allowed one disguise change while playing the mission. If you change disguise more than once, you will fail the mission."
+		},
+		"UI_CONTRACT_IRIS_LEVEL_3_DESC": {
+			"english": "Eliminate Shahin Abdul-Barr Maalouf with a battle axe. <br>Eliminate Mahbub Jalal al Din Ganim while disguised as the Headmaster. <br>Break into the safe in the school and steal the contents."
+		},
+		"UI_CONTRACT_IRIS_LEVEL_4_DESC": {
+			"english": "Eliminate Shahin Abdul-Barr Maalouf with a battle axe. <br>Eliminate Mahbub Jalal al Din Ganim while disguised as the Headmaster. <br>Break into the safe in the school and steal the contents. <br>Wild Card: Some things have been moved, removed or added to the level."
+		}
+	}
+}

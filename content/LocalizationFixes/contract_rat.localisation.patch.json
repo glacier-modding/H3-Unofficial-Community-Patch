@@ -1,0 +1,12 @@
+{
+	"id": "[assembly:/localization/hitman6/conversations/ui/pro/live_s3/mission_s3/contract_rat.sweetmenutext].pc_localized-textlist",
+	"lines": {
+		"UI_CONTRACT_RAT_OBJ_DATACORE_TITLE_OPTIONAL": {
+			"english": "Hack Data Core [Optional]",
+			"french": "Piratez le cœur de données [Optionnel]",
+			"italian": "Viola il sistema centrale dati [Opzionale]",
+			"russian": "Взломайте серверный накопитель [Дополнительно]",
+			"spanish": "Piratea el núcleo de datos [Opcional]"
+		}
+	}
+}

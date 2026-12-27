@@ -1,0 +1,49 @@
+{
+	"id": "[assembly:/localization/hitman6/conversations/ui/pro/outfits_hips_prompts_theisland.sweetmenutext].pc_localized-textlist",
+	"lines": {
+		"OUTFITS_HIPS_PROMPTS_THEISLAND_WAITER": {
+			"english": "as a Waiter",
+			"italian": "come cameriere"
+		},
+		"OUTFITS_HIPS_PROMPTS_THEISLAND_BLAKE": {
+			"english": "as Blake Nathaniel",
+			"italian": "come Blake Nathaniel"
+		},
+		"OUTFITS_HIPS_PROMPTS_THEISLAND_BLOCK": {
+			"english": "as Jebediah Block",
+			"italian": "come Jebediah Block"
+		},
+		"OUTFITS_HIPS_PROMPTS_THEISLAND_INITIATE": {
+			"english": "as an Initiate",
+			"italian": "come iniziato"
+		},
+		"OUTFITS_HIPS_PROMPTS_THEISLAND_CUSTODIAN": {
+			"english": "as a Custodian",
+			"italian": "come custode"
+		},
+		"OUTFITS_HIPS_PROMPTS_THEISLAND_CHEF": {
+			"english": "as a Chef",
+			"italian": "come cuoco"
+		},
+		"OUTFITS_HIPS_PROMPTS_THEISLAND_ARKMEMBER": {
+			"english": "as an Ark Member",
+			"italian": "come membro della Ark"
+		},
+		"OUTFITS_HIPS_PROMPTS_THEISLAND_ARCHITECT": {
+			"english": "as an Architect",
+			"italian": "come architetto"
+		},
+		"OUTFITS_HIPS_PROMPTS_THEISLAND_BURIALROBES": {
+			"english": "in Burial Robes",
+			"italian": "in abiti da sepoltura"
+		},
+		"OUTFITS_HIPS_PROMPTS_THEISLAND_ARMOUREDKNIGHT": {
+			"english": "as an Armored Knight",
+			"italian": "come cavaliere con l'armatura"
+		},
+		"F44D30E3": {
+			"english": "as the Master of Ceremonies",
+			"italian": "come Maestro delle cerimonie"
+		}
+	}
+}

@@ -1,0 +1,9 @@
+{
+	"id": "[assembly:/localization/hitman6/conversations/ui/pro/online/repository/outfits_hero_s3.sweetmenutext].pc_localized-textlist",
+	"lines": {
+		"CHAR_REWARD_SAPIENZA_HERO_SUPERFAN_M_NAME": {
+			"french": "Fan ultime",
+			"german": "Superfan"
+		}
+	}
+}

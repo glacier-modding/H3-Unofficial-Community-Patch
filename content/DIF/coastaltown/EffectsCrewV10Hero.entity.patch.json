@@ -1,0 +1,32 @@
+{
+	"factory": "[assembly:/_pro/characters/templates/sapiensa/char_copperhead_crew.template?/outfit_effects_male_heroa_v10.entitytemplate].pc_entitytemplate",
+	"blueprint": "[assembly:/_pro/characters/templates/sapiensa/char_copperhead_crew.template?/outfit_effects_male_heroa_v10.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"441a7e85d944f65a",
+				{
+					"PatchPropertyValue": [
+						"m_aBodyParts",
+						{
+							"ArrayPatch": [
+								{
+									"type": "remove",
+									"item": [
+										{
+											"type": "SEntityTemplateReference",
+											"value": "bbe814dea059da28"
+										},
+										0
+									]
+								}
+							]
+						},
+						true
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

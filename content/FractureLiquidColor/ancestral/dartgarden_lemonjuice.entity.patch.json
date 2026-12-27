@@ -1,0 +1,91 @@
+{
+	"factory": "[assembly:/_pro/environment/templates/props/utensils/kitchen_utensils_a.template?/cup_plastic_juice_b.entitytemplate].pc_entitytype",
+	"blueprint": "[assembly:/_pro/environment/templates/props/utensils/kitchen_utensils_a.template?/cup_plastic_juice_b.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"72893f8de26ed725",
+				{
+					"AddPropertyAlias": [
+						"ConstantColorRGB_01_Value",
+						{
+							"originalProperty": "LiquidColorStart",
+							"originalEntity": "cafe8c54c4d14843"
+						}
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"72893f8de26ed725",
+				{
+					"AddPropertyAlias": [
+						"ConstantColorRGB_01_Value",
+						{
+							"originalProperty": "LiquidColorEnd",
+							"originalEntity": "cafe8c54c4d14843"
+						}
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"a093a80b0affb359",
+				{
+					"AddEventConnection": [
+						"OnInitialDetach",
+						"Activate",
+						"cafe8c54c4d14843"
+					]
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe8c54c4d14843",
+				{
+					"parent": "1d671e42e54ce63f",
+					"name": "Liquid_Color",
+					"factory": "[assembly:/_pro/effects/templates/shatter/fx_shatter_food.template?/fx_e_shatter_food_liquid.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/effects/templates/shatter/fx_shatter_food.template?/fx_e_shatter_food_liquid.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"position": {
+									"x": 0.183636,
+									"y": 0.088984,
+									"z": 0.17107
+								},
+								"rotation": { "x": -0, "y": 0, "z": -0 }
+							}
+						},
+						"SmokeColorStart": {
+							"type": "SColorRGB",
+							"value": "#707070"
+						},
+						"SmokeColorEnd": {
+							"type": "SColorRGB",
+							"value": "#363636"
+						},
+						"LiquidMinSize": {
+							"type": "float32",
+							"value": 100
+						},
+						"LiquidMaxSize": {
+							"type": "float32",
+							"value": 160
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "a093a80b0affb359"
+						}
+					}
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

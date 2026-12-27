@@ -1,0 +1,24 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/edgy/mission_fox/elusive_radler.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/edgy/mission_fox/elusive_radler.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"ecf14e3c3364cf74",
+				{
+					"PatchPropertyValue": [
+						"m_eRequiredVoiceVariation",
+						{
+							"Set": {
+								"type": "EActorVoiceVariation",
+								"value": "eAVV_CIVMALE11"
+							}
+						},
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

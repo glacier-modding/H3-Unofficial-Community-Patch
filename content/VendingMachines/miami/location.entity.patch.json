@@ -1,0 +1,455 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/miami/location.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/miami/location.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"96e295908e82beb0",
+				{
+					"SetFactory": "[assembly:/_pro/environment/templates/props/street_props/street_electrical_props_a.template?/vending_machine_soda_a.entitytemplate](doormaterial+[assembly:/_pro/environment/materials/props/electronic/vending_machine_soda_d.mi].entitytype).pc_entitytype"
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"96e295908e82beb0",
+				{
+					"SetBlueprint": "[assembly:/_pro/environment/templates/props/street_props/street_electrical_props_a.template?/vending_machine_soda_a.entitytemplate](doormaterial+[assembly:/_pro/environment/materials/props/electronic/vending_machine_soda_d.mi].entitytype).pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"96e295908e82beb0",
+				{
+					"PatchPropertyValue": [
+						"GlowPower",
+						{ "Set": { "type": "float32", "value": 30 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"96e295908e82beb0",
+				{ "SetPropertyPostInit": ["GlowPower", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"96e295908e82beb0",
+				{
+					"PatchPropertyValue": [
+						"DiffusePower",
+						{ "Set": { "type": "float32", "value": 100 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"96e295908e82beb0",
+				{ "SetPropertyPostInit": ["DiffusePower", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"675ea363942cb699",
+				{
+					"PatchPropertyValue": [
+						"GlowPower",
+						{ "Set": { "type": "float32", "value": 30 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"675ea363942cb699",
+				{ "SetPropertyPostInit": ["GlowPower", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"675ea363942cb699",
+				{
+					"PatchPropertyValue": [
+						"DiffusePower",
+						{ "Set": { "type": "float32", "value": 100 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"675ea363942cb699",
+				{ "SetPropertyPostInit": ["DiffusePower", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"1ba2b88d37693d4a",
+				{
+					"SetFactory": "[assembly:/_pro/environment/templates/props/street_props/street_electrical_props_a.template?/vending_machine_soda_a.entitytemplate](doormaterial+[assembly:/_pro/environment/materials/props/electronic/vending_machine_soda_d.mi].entitytype).pc_entitytype"
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"1ba2b88d37693d4a",
+				{
+					"SetBlueprint": "[assembly:/_pro/environment/templates/props/street_props/street_electrical_props_a.template?/vending_machine_soda_a.entitytemplate](doormaterial+[assembly:/_pro/environment/materials/props/electronic/vending_machine_soda_d.mi].entitytype).pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"1ba2b88d37693d4a",
+				{
+					"PatchPropertyValue": [
+						"GlowPower",
+						{ "Set": { "type": "float32", "value": 30 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"1ba2b88d37693d4a",
+				{ "SetPropertyPostInit": ["GlowPower", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"1ba2b88d37693d4a",
+				{
+					"PatchPropertyValue": [
+						"DiffusePower",
+						{ "Set": { "type": "float32", "value": 100 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"1ba2b88d37693d4a",
+				{ "SetPropertyPostInit": ["DiffusePower", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"bac12258d79a11bf",
+				{
+					"SetFactory": "[assembly:/_pro/environment/templates/props/street_props/street_electrical_props_a.template?/vending_machine_soda_a.entitytemplate](doormaterial+[assembly:/_pro/environment/materials/props/electronic/vending_machine_soda_d.mi].entitytype).pc_entitytype"
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"bac12258d79a11bf",
+				{
+					"SetBlueprint": "[assembly:/_pro/environment/templates/props/street_props/street_electrical_props_a.template?/vending_machine_soda_a.entitytemplate](doormaterial+[assembly:/_pro/environment/materials/props/electronic/vending_machine_soda_d.mi].entitytype).pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"2142e4caaa971e7a",
+				{
+					"PatchPropertyValue": [
+						"GlowPower",
+						{ "Set": { "type": "float32", "value": 30 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"2142e4caaa971e7a",
+				{ "SetPropertyPostInit": ["GlowPower", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"2142e4caaa971e7a",
+				{
+					"PatchPropertyValue": [
+						"DiffusePower",
+						{ "Set": { "type": "float32", "value": 100 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"2142e4caaa971e7a",
+				{ "SetPropertyPostInit": ["DiffusePower", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"1e734895aba3db75",
+				{
+					"PatchPropertyValue": [
+						"GlowPower",
+						{ "Set": { "type": "float32", "value": 20 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"1e734895aba3db75",
+				{ "SetPropertyPostInit": ["GlowPower", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"1e734895aba3db75",
+				{
+					"PatchPropertyValue": [
+						"DiffusePower",
+						{ "Set": { "type": "float32", "value": 100 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"1e734895aba3db75",
+				{ "SetPropertyPostInit": ["DiffusePower", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"f221369951f0330f",
+				{
+					"PatchPropertyValue": [
+						"GlowPower",
+						{ "Set": { "type": "float32", "value": 20 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"f221369951f0330f",
+				{ "SetPropertyPostInit": ["GlowPower", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"f221369951f0330f",
+				{
+					"PatchPropertyValue": [
+						"DiffusePower",
+						{ "Set": { "type": "float32", "value": 100 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"f221369951f0330f",
+				{ "SetPropertyPostInit": ["DiffusePower", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"efac5a0d29a22018",
+				{
+					"PatchPropertyValue": [
+						"GlowPower",
+						{ "Set": { "type": "float32", "value": 20 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"efac5a0d29a22018",
+				{
+					"PatchPropertyValue": [
+						"DiffusePower",
+						{ "Set": { "type": "float32", "value": 100 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"efac5a0d29a22018",
+				{ "SetPropertyPostInit": ["DiffusePower", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"5ff5609f426d28a0",
+				{
+					"SetFactory": "[assembly:/_pro/environment/templates/props/street_props/street_electrical_props_a.template?/vending_machine_soda_a.entitytemplate](doormaterial+[assembly:/_pro/environment/materials/props/electronic/vending_machine_soda_d.mi].entitytype).pc_entitytype"
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"5ff5609f426d28a0",
+				{
+					"SetBlueprint": "[assembly:/_pro/environment/templates/props/street_props/street_electrical_props_a.template?/vending_machine_soda_a.entitytemplate](doormaterial+[assembly:/_pro/environment/materials/props/electronic/vending_machine_soda_d.mi].entitytype).pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"2e993ada29eb65f4",
+				{ "RemoveProperty": "DiffuseColor" }
+			]
+		},
+		{
+			"PatchEntity": [
+				"2e993ada29eb65f4",
+				{
+					"PatchPropertyValue": [
+						"DiffusePower",
+						{ "Set": { "type": "float32", "value": 100 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"aeda74a9472adbb5",
+				{
+					"SetFactory": "[assembly:/_pro/environment/templates/props/street_props/street_electrical_props_a.template?/vending_machine_soda_a.entitytemplate](doormaterial+[assembly:/_pro/environment/materials/props/electronic/vending_machine_soda_d.mi].entitytype).pc_entitytype"
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"aeda74a9472adbb5",
+				{
+					"SetBlueprint": "[assembly:/_pro/environment/templates/props/street_props/street_electrical_props_a.template?/vending_machine_soda_a.entitytemplate](doormaterial+[assembly:/_pro/environment/materials/props/electronic/vending_machine_soda_d.mi].entitytype).pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"aeda74a9472adbb5",
+				{
+					"PatchPropertyValue": [
+						"DiffusePower",
+						{ "Set": { "type": "float32", "value": 100 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"aeda74a9472adbb5",
+				{ "SetPropertyPostInit": ["DiffusePower", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"aae63bb7252ead7b",
+				{
+					"SetFactory": "[assembly:/_pro/environment/templates/props/street_props/street_electrical_props_a.template?/vending_machine_soda_a.entitytemplate](doormaterial+[assembly:/_pro/environment/materials/props/electronic/vending_machine_soda_d.mi].entitytype).pc_entitytype"
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"aae63bb7252ead7b",
+				{
+					"SetBlueprint": "[assembly:/_pro/environment/templates/props/street_props/street_electrical_props_a.template?/vending_machine_soda_a.entitytemplate](doormaterial+[assembly:/_pro/environment/materials/props/electronic/vending_machine_soda_d.mi].entitytype).pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"aae63bb7252ead7b",
+				{ "RemoveProperty": "DiffuseColor" }
+			]
+		},
+		{
+			"PatchEntity": [
+				"aae63bb7252ead7b",
+				{
+					"PatchPropertyValue": [
+						"DiffusePower",
+						{ "Set": { "type": "float32", "value": 100 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"cc2cdd8715b74302",
+				{
+					"SetFactory": "[assembly:/_pro/environment/templates/props/street_props/street_electrical_props_a.template?/vending_machine_soda_a.entitytemplate](doormaterial+[assembly:/_pro/environment/materials/props/electronic/vending_machine_soda_d.mi].entitytype).pc_entitytype"
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"cc2cdd8715b74302",
+				{
+					"SetBlueprint": "[assembly:/_pro/environment/templates/props/street_props/street_electrical_props_a.template?/vending_machine_soda_a.entitytemplate](doormaterial+[assembly:/_pro/environment/materials/props/electronic/vending_machine_soda_d.mi].entitytype).pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"cc2cdd8715b74302",
+				{
+					"PatchPropertyValue": [
+						"GlowPower",
+						{ "Set": { "type": "float32", "value": 20 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"cc2cdd8715b74302",
+				{ "SetPropertyPostInit": ["GlowPower", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"cc2cdd8715b74302",
+				{
+					"PatchPropertyValue": [
+						"DiffusePower",
+						{ "Set": { "type": "float32", "value": 100 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"cc2cdd8715b74302",
+				{ "SetPropertyPostInit": ["DiffusePower", false] }
+			]
+		}
+	],
+	"patchVersion": 7
+}

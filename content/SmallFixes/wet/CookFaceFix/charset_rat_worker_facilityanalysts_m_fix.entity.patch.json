@@ -1,0 +1,125 @@
+{
+	"factory": "[assembly:/_pro/characters/templates/rat/char_rat_workers.template?/charset_rat_worker_facilityanalysts_m.entitytemplate].pc_entitytype",
+	"blueprint": "[assembly:/_pro/characters/templates/rat/char_rat_workers.template?/charset_rat_worker_facilityanalysts_m.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"d7be8be18ddbb3fa",
+				{
+					"PatchPropertyValue": [
+						"m_aVariations",
+						{
+							"ArrayPatch": [
+								{
+									"type": "add",
+									"before": [],
+									"after": [
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "c2589517ef046c03"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "564a6d326c6ffa26"
+											},
+											0
+										]
+									],
+									"item": {
+										"type": "SEntityTemplateReference",
+										"value": "cafe6966e4578685"
+									}
+								}
+							]
+						},
+						true
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"232c75dba2852c0d",
+				{
+					"PatchPropertyValue": [
+						"m_aVariations",
+						{
+							"ArrayPatch": [
+								{
+									"type": "add",
+									"before": [],
+									"after": [
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "e2682163c7121feb"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "8a41ee20431c71ff"
+											},
+											0
+										]
+									],
+									"item": {
+										"type": "SEntityTemplateReference",
+										"value": "cafef2028ecd0c70"
+									}
+								}
+							]
+						},
+						true
+					]
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe6966e4578685",
+				{
+					"parent": "d7be8be18ddbb3fa",
+					"name": "2",
+					"factory": "[modules:/zoutfitvariation.class].pc_entitytype",
+					"blueprint": "[modules:/zoutfitvariation.class].pc_entityblueprint",
+					"properties": {
+						"m_Outfit": {
+							"type": "ZRuntimeResourceID",
+							"value": {
+								"id": "[assembly:/_pro/characters/templates/rat/char_rat_workers.template?/outfit_rat_worker_facilityanalysts_m_actor_v2.entitytemplate].pc_entitytemplate",
+								"type": "weak"
+							}
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafef2028ecd0c70",
+				{
+					"parent": "232c75dba2852c0d",
+					"name": "Var2",
+					"factory": "[modules:/zoutfitvariation.class].pc_entitytype",
+					"blueprint": "[modules:/zoutfitvariation.class].pc_entityblueprint",
+					"properties": {
+						"m_Outfit": {
+							"type": "ZRuntimeResourceID",
+							"value": {
+								"id": "[assembly:/_pro/characters/templates/rat/char_rat_workers.template?/outfit_rat_worker_facilityanalysts_m_nude_v2.entitytemplate].pc_entitytemplate",
+								"type": "weak"
+							}
+						}
+					}
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

@@ -1,0 +1,35 @@
+{
+	"factory": "[assembly:/_pro/environment/templates/levels/marrakesh/consulate_carpark_elements.template?/power_cabinet_a.entitytemplate].pc_entitytype",
+	"blueprint": "[assembly:/_pro/environment/templates/levels/marrakesh/consulate_carpark_elements.template?/power_cabinet_a.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"ec23d5e3b7948737",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": -0.24343,
+										"y": -0.281664,
+										"z": -0.006757
+									},
+									"rotation": {
+										"x": 90.13029,
+										"y": 1.6793503,
+										"z": 0.4616065
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

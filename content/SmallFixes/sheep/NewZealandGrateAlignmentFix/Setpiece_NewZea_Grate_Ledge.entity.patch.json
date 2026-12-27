@@ -1,0 +1,35 @@
+{
+	"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_newzealand_unique.template?/setpiece_newzea_grate_ledge.entitytemplate].pc_entitytype",
+	"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_newzealand_unique.template?/setpiece_newzea_grate_ledge.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"dbdddc9e4c01acf7",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": -0.00415,
+										"y": -0.07,
+										"z": 0.714972
+									},
+									"rotation": {
+										"x": -0,
+										"y": 0,
+										"z": -0
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

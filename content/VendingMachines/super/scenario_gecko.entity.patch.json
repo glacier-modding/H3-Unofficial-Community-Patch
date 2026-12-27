@@ -1,0 +1,91 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"44b3e81c0caec75f",
+				{ "RemoveProperty": "DiffuseColor" }
+			]
+		},
+		{
+			"PatchEntity": [
+				"a6cfbb599e2a4cc5",
+				{
+					"PatchPropertyValue": [
+						"DiffusePower",
+						{ "Set": { "type": "float32", "value": 400 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"a6cfbb599e2a4cc5",
+				{ "SetPropertyPostInit": ["DiffusePower", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"a6cfbb599e2a4cc5",
+				{
+					"PatchPropertyValue": [
+						"GlowPower",
+						{ "Set": { "type": "float32", "value": 40 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"a6cfbb599e2a4cc5",
+				{ "SetPropertyPostInit": ["GlowPower", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"a48a8037bfd859d3",
+				{ "RemoveProperty": "DiffuseColor" }
+			]
+		},
+		{
+			"PatchEntity": [
+				"088642476bb3668a",
+				{
+					"PatchPropertyValue": [
+						"DiffusePower",
+						{ "Set": { "type": "float32", "value": 400 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"088642476bb3668a",
+				{ "SetPropertyPostInit": ["DiffusePower", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"088642476bb3668a",
+				{
+					"PatchPropertyValue": [
+						"GlowPower",
+						{ "Set": { "type": "float32", "value": 40 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"088642476bb3668a",
+				{ "SetPropertyPostInit": ["GlowPower", false] }
+			]
+		}
+	],
+	"patchVersion": 7
+}

@@ -1,0 +1,32 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/snug/mission_vanilla.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/snug/mission_vanilla.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"bc7de6c25d6ff6b1",
+				{
+					"PatchPropertyValue": [
+						"m_aValuesconditionsvisible",
+						{
+							"ArrayPatch": [
+								{
+									"type": "remove",
+									"item": [
+										{
+											"type": "SEntityTemplateReference",
+											"value": "013c6c451444289a"
+										},
+										0
+									]
+								}
+							]
+						},
+						true
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

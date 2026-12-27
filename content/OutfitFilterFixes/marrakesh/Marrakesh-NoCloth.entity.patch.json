@@ -1,0 +1,9 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/marrakesh/marrakesh_outfits.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/marrakesh/marrakesh_outfits.brick].pc_entityblueprint",
+	"patch": [
+		{ "RemoveEntity": "3a96dd6bc884a995" },
+		{ "RemoveEntity": "6e4a97ed3f57d4ec" }
+	],
+	"patchVersion": 7
+}

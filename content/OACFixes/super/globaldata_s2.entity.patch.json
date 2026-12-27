@@ -1,0 +1,24 @@
+{
+	"factory": "[assembly:/_pro/scenes/bricks/globaldata_s2.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/bricks/globaldata_s2.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"1ffd99ad16340790",
+				{
+					"PatchPropertyValue": [
+						"m_eOutfitAICategory",
+						{
+							"Set": {
+								"type": "EOutfitAICategory",
+								"value": "OAC_Fallback"
+							}
+						},
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

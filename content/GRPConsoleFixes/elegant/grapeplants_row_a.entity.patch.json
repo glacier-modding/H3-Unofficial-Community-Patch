@@ -1,0 +1,91 @@
+{
+	"factory": "[assembly:/_pro/environment/templates/foliage/grapevine_plants_a.template?/grapeplants_row_a.entitytemplate].pc_entitytype",
+	"blueprint": "[assembly:/_pro/environment/templates/foliage/grapevine_plants_a.template?/grapeplants_row_a.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"4e402345f4c57939",
+				{
+					"PatchPropertyValue": [
+						"m_fLODOffset",
+						{ "Set": { "type": "float32", "value": 0 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"5d2580ba9458a2d3",
+				{
+					"PatchPropertyValue": [
+						"m_fLODOffset",
+						{ "Set": { "type": "float32", "value": 0 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"b2a6ce564013e048",
+				{
+					"PatchPropertyValue": [
+						"m_fLODOffset",
+						{ "Set": { "type": "float32", "value": 0 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"308106f8ca06596e",
+				{
+					"PatchPropertyValue": [
+						"m_fLODScale",
+						{ "Set": { "type": "float32", "value": 1 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"7f144c0a55786f22",
+				{
+					"PatchPropertyValue": [
+						"m_fLODOffset",
+						{ "Set": { "type": "float32", "value": 0 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"6951da1e9a9fd326",
+				{
+					"PatchPropertyValue": [
+						"m_bVisible",
+						{ "Set": { "type": "bool", "value": false } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"18bb7f9337194f0e",
+				{
+					"PatchPropertyValue": [
+						"m_bVisible",
+						{ "Set": { "type": "bool", "value": false } },
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

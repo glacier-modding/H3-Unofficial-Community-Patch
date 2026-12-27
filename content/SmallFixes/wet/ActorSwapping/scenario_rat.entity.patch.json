@@ -1,0 +1,99 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/wet/scenario_rat.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/wet/scenario_rat.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"8979d081c00a9834",
+				{
+					"PatchPropertyValue": [
+						"m_aWaypoints",
+						{
+							"ArrayPatch": [
+								{
+									"type": "replace",
+									"item": [
+										{
+											"type": "SEntityTemplateReference",
+											"value": "b6f30948f9abd3ed"
+										},
+										0
+									],
+									"new": {
+										"type": "SEntityTemplateReference",
+										"value": "cf6610c4edadd60c"
+									}
+								}
+							]
+						},
+						true
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"ee0240599217f859",
+				{
+					"PatchPropertyValue": [
+						"m_eRequiredVoiceVariation",
+						{
+							"Set": {
+								"type": "EActorVoiceVariation",
+								"value": "eAVV_CIVFEMCH02"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"0536da83cf518d72",
+				{
+					"PatchPropertyValue": [
+						"m_eRequiredVoiceVariation",
+						{
+							"Set": {
+								"type": "EActorVoiceVariation",
+								"value": "eAVV_CIVFEMCH01"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"d7c693c4c4fd765d",
+				{
+					"PatchPropertyValue": [
+						"m_aWaypoints",
+						{
+							"ArrayPatch": [
+								{
+									"type": "replace",
+									"item": [
+										{
+											"type": "SEntityTemplateReference",
+											"value": "cf6610c4edadd60c"
+										},
+										0
+									],
+									"new": {
+										"type": "SEntityTemplateReference",
+										"value": "b6f30948f9abd3ed"
+									}
+								}
+							]
+						},
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

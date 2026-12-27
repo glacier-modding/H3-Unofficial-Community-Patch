@@ -1,0 +1,35 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/sheep/elusive_adonis.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/sheep/elusive_adonis.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"5c6ba1a2b414f2e3",
+				{
+					"PatchPropertyValue": [
+						"m_eRequiredVoiceVariation",
+						{
+							"Set": {
+								"type": "EActorVoiceVariation",
+								"value": "eAVV_CIVFEM09"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"5c6ba1a2b414f2e3",
+				{
+					"SetPropertyPostInit": [
+						"m_eRequiredVoiceVariation",
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

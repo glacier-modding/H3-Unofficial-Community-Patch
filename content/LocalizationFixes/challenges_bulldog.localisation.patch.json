@@ -1,0 +1,8 @@
+{
+	"id": "[assembly:/localization/hitman6/conversations/ui/pro/live_s3/challenge_s3/challenges_bulldog.sweetmenutext].pc_localized-textlist",
+	"lines": {
+		"UI_CHALLENGES_BULLDOG_BUTLER_DID_IT_DESC": {
+			"english": "<li>[REDACTED]</li>"
+		}
+	}
+}

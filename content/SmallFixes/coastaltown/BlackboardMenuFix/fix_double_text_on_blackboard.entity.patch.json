@@ -1,0 +1,6 @@
+{
+	"factory": "[assembly:/_pro/environment/templates/props/signs/signs_italy_a.template?/blackboard_menu_italy_a_cafedessert_00.entitytemplate].pc_entitytype",
+	"blueprint": "[assembly:/_pro/environment/templates/props/signs/signs_italy_a.template?/blackboard_menu_italy_a_cafedessert_00.entitytemplate].pc_entityblueprint",
+	"patch": [{ "RemoveEntity": "c19e4cc9f93251ce" }],
+	"patchVersion": 7
+}

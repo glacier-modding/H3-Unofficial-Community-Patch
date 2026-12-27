@@ -1,0 +1,47 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/marrakesh/marrakesh_outfits.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/marrakesh/marrakesh_outfits.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"c187c381a478146c",
+				{
+					"PatchPropertyValue": [
+						"m_eOutfitAICategory",
+						{
+							"Set": {
+								"type": "EOutfitAICategory",
+								"value": "OAC_Elite"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"cdd321420b4e6ef0",
+				{
+					"PatchPropertyValue": [
+						"m_eOutfitAICategory",
+						{
+							"Set": {
+								"type": "EOutfitAICategory",
+								"value": "OAC_Headmaster"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"cdd321420b4e6ef0",
+				{ "SetPropertyPostInit": ["m_eOutfitAICategory", false] }
+			]
+		}
+	],
+	"patchVersion": 7
+}

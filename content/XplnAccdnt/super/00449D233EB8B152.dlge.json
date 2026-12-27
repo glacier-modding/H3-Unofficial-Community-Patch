@@ -1,0 +1,59 @@
+{
+	"$schema": "https://tonytools.win/schemas/sweet/dialogevent.schema.json",
+	"id": "[assembly:/localization/hitman6/conversations/ai/civfemhi02/inca_xplnaccdnt_civfemhi02.sweetdialog].pc_dialogevent",
+	"ditl": "[assembly:/localization/hitman6.sweet].pc_dialogsoundtemplatelist",
+	"clng": "[assembly:/localization/hitman6.sweet].pc_cascadinglanguagedependencies",
+	"root": {
+		"type": "Random",
+		"containers": [
+			{
+				"type": "WavFile",
+				"name": "inca_xplnaccdnt_civfemhi02_civfemhi02_001",
+				"weight": 0.25,
+				"soundtag": "In-world_AI_Important",
+				"languages": {
+					"en": {
+						"wav": "[assembly:/sound/wwise/originals/voices/english(us)/ai/civfemhi02/inca_xplnaccdnt_civfemhi02_civfemhi02_001.wav].pc_wes",
+						"anim": "[assembly:/_pro/facefx/exported_animation/english(us)/ai/civfemhi02/inca_xplnaccdnt_civfemhi02_civfemhi02_001.animset].pc_animset"
+					}
+				}
+			},
+			{
+				"type": "WavFile",
+				"name": "inca_xplnaccdnt_civfemhi02_civfemhi02_002",
+				"weight": 0.25,
+				"soundtag": "In-world_AI_Important",
+				"languages": {
+					"en": {
+						"wav": "[assembly:/sound/wwise/originals/voices/english(us)/ai/civfemhi02/inca_xplnaccdnt_civfemhi02_civfemhi02_002.wav].pc_wes",
+						"anim": "[assembly:/_pro/facefx/exported_animation/english(us)/ai/civfemhi02/inca_xplnaccdnt_civfemhi02_civfemhi02_002.animset].pc_animset"
+					}
+				}
+			},
+			{
+				"type": "WavFile",
+				"name": "inca_xplnaccdnt_civfemhi02_civfemhi02_003",
+				"weight": 0.25,
+				"soundtag": "In-world_AI_Important",
+				"languages": {
+					"en": {
+						"wav": "[assembly:/sound/wwise/originals/voices/english(us)/ai/civfemhi02/inca_xplnaccdnt_civfemhi02_civfemhi02_003.wav].pc_wes",
+						"anim": "[assembly:/_pro/facefx/exported_animation/english(us)/ai/civfemhi02/inca_xplnaccdnt_civfemhi02_civfemhi02_003.animset].pc_animset"
+					}
+				}
+			},
+			{
+				"type": "WavFile",
+				"name": "inca_xplnaccdnt_civfemhi02_civfemhi02_004",
+				"weight": 0.25,
+				"soundtag": "In-world_AI_Important",
+				"languages": {
+					"en": {
+						"wav": "[assembly:/sound/wwise/originals/voices/english(us)/ai/civfemhi02/inca_xplnaccdnt_civfemhi02_civfemhi02_004.wav].pc_wes",
+						"anim": "[assembly:/_pro/facefx/exported_animation/english(us)/ai/civfemhi02/inca_xplnaccdnt_civfemhi02_civfemhi02_004.animset].pc_animset"
+					}
+				}
+			}
+		]
+	}
+}

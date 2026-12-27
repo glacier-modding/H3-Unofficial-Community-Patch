@@ -1,0 +1,59 @@
+{
+	"$schema": "https://tonytools.win/schemas/sweet/dialogevent.schema.json",
+	"id": "[assembly:/localization/hitman6/conversations/ai/civmale02/inca_xplnaccdnt_civmale02.sweetdialog].pc_dialogevent",
+	"ditl": "[assembly:/localization/hitman6.sweet].pc_dialogsoundtemplatelist",
+	"clng": "[assembly:/localization/hitman6.sweet].pc_cascadinglanguagedependencies",
+	"root": {
+		"type": "Random",
+		"containers": [
+			{
+				"type": "WavFile",
+				"name": "inca_xplnaccdnt_civmale02_civmale02_001",
+				"weight": 0.25,
+				"soundtag": "In-world_AI_Important",
+				"languages": {
+					"en": {
+						"wav": "[assembly:/sound/wwise/originals/voices/english(us)/ai/civmale02/inca_xplnaccdnt_civmale02_civmale02_001.wav].pc_wes",
+						"anim": "[assembly:/_pro/facefx/exported_animation/english(us)/ai/civmale02/inca_xplnaccdnt_civmale02_civmale02_001.animset].pc_animset"
+					}
+				}
+			},
+			{
+				"type": "WavFile",
+				"name": "inca_xplnaccdnt_civmale02_civmale02_002",
+				"weight": 0.25,
+				"soundtag": "In-world_AI_Important",
+				"languages": {
+					"en": {
+						"wav": "[assembly:/sound/wwise/originals/voices/english(us)/ai/civmale02/inca_xplnaccdnt_civmale02_civmale02_002.wav].pc_wes",
+						"anim": "[assembly:/_pro/facefx/exported_animation/english(us)/ai/civmale02/inca_xplnaccdnt_civmale02_civmale02_002.animset].pc_animset"
+					}
+				}
+			},
+			{
+				"type": "WavFile",
+				"name": "inca_xplnaccdnt_civmale02_civmale02_003",
+				"weight": 0.25,
+				"soundtag": "In-world_AI_Important",
+				"languages": {
+					"en": {
+						"wav": "[assembly:/sound/wwise/originals/voices/english(us)/ai/civmale02/inca_xplnaccdnt_civmale02_civmale02_003.wav].pc_wes",
+						"anim": "[assembly:/_pro/facefx/exported_animation/english(us)/ai/civmale02/inca_xplnaccdnt_civmale02_civmale02_003.animset].pc_animset"
+					}
+				}
+			},
+			{
+				"type": "WavFile",
+				"name": "inca_xplnaccdnt_civmale02_civmale02_004",
+				"weight": 0.25,
+				"soundtag": "In-world_AI_Important",
+				"languages": {
+					"en": {
+						"wav": "[assembly:/sound/wwise/originals/voices/english(us)/ai/civmale02/inca_xplnaccdnt_civmale02_civmale02_004.wav].pc_wes",
+						"anim": "[assembly:/_pro/facefx/exported_animation/english(us)/ai/civmale02/inca_xplnaccdnt_civmale02_civmale02_004.animset].pc_animset"
+					}
+				}
+			}
+		]
+	}
+}

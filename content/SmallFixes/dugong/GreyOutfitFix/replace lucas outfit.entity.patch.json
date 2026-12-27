@@ -1,0 +1,19 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"1ad52b972b57c746",
+				{ "SetFactory": "00C4C4271E7C1E98" }
+			]
+		},
+		{
+			"PatchEntity": [
+				"1ad52b972b57c746",
+				{ "SetBlueprint": "00FA8068DAB49605" }
+			]
+		}
+	],
+	"patchVersion": 7
+}

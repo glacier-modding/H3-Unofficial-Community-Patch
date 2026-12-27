@@ -1,0 +1,76 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/coastaltown/location.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/coastaltown/location.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"61e9a7bdcbaa32a9",
+				{
+					"PatchPropertyValue": [
+						"m_eRoomBehaviour",
+						{
+							"Set": {
+								"type": "ZSpatialEntity.ERoomBehaviour",
+								"value": "ROOM_DYNAMIC"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"61e9a7bdcbaa32a9",
+				{ "SetPropertyPostInit": ["m_eRoomBehaviour", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"62553c2077e235a7",
+				{
+					"PatchPropertyValue": [
+						"m_eRoomBehaviour",
+						{
+							"Set": {
+								"type": "ZSpatialEntity.ERoomBehaviour",
+								"value": "ROOM_DYNAMIC"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"62553c2077e235a7",
+				{ "SetPropertyPostInit": ["m_eRoomBehaviour", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"e4d7e41ef9dfecc1",
+				{
+					"PatchPropertyValue": [
+						"m_eRoomBehaviour",
+						{
+							"Set": {
+								"type": "ZSpatialEntity.ERoomBehaviour",
+								"value": "ROOM_DYNAMIC"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"e4d7e41ef9dfecc1",
+				{ "SetPropertyPostInit": ["m_eRoomBehaviour", false] }
+			]
+		}
+	],
+	"patchVersion": 7
+}

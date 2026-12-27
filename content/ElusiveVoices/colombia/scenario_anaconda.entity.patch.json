@@ -1,0 +1,35 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/colombia/scenario_anaconda.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/colombia/scenario_anaconda.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"6a09ab8604e17e87",
+				{
+					"PatchPropertyValue": [
+						"m_eRequiredVoiceVariation",
+						{
+							"Set": {
+								"type": "EActorVoiceVariation",
+								"value": "eAVV_CIVMALE07"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"6a09ab8604e17e87",
+				{
+					"SetPropertyPostInit": [
+						"m_eRequiredVoiceVariation",
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

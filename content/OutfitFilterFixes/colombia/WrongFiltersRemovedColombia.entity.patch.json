@@ -1,0 +1,24 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/colombia/scenario_hippo.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/colombia/scenario_hippo.brick].pc_entityblueprint",
+	"patch": [
+		{ "RemoveEntity": "4ce56160c61d5639" },
+		{ "RemoveEntity": "5809e68dfb0242f4" },
+		{ "RemoveEntity": "ca349469e7d6da4b" },
+		{ "RemoveEntity": "a05fe8f0d1af3bc0" },
+		{ "RemoveEntity": "8314edd72fa6d76b" },
+		{ "RemoveEntity": "093a80114da2d698" },
+		{ "RemoveEntity": "73cbe02841fd1c7d" },
+		{ "RemoveEntity": "fe34b3892712457a" },
+		{ "RemoveEntity": "2889c58714b5aa20" },
+		{ "RemoveEntity": "d02fac29bf4b4d40" },
+		{ "RemoveEntity": "b1e23c99030ae88d" },
+		{ "RemoveEntity": "362d107e0f449202" },
+		{ "RemoveEntity": "18b09339a0f1946a" },
+		{ "RemoveEntity": "5821a6c82afb11f0" },
+		{ "RemoveEntity": "6829e739daf3185b" },
+		{ "RemoveEntity": "cc5d839beb9af0f4" },
+		{ "RemoveEntity": "d99d931c45017634" }
+	],
+	"patchVersion": 7
+}

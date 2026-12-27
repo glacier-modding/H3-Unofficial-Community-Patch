@@ -1,0 +1,58 @@
+{
+	"factory": "[assembly:/_pro/scenes/bricks/globaldata_s3.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/bricks/globaldata_s3.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"12476f8f17abe252",
+				{
+					"PatchPropertyValue": [
+						"m_eOutfitAICategory",
+						{
+							"Set": {
+								"type": "EOutfitAICategory",
+								"value": "OAC_Tux"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"b1f5deacb5ed414a",
+				{
+					"PatchPropertyValue": [
+						"m_eOutfitAICategory",
+						{
+							"Set": {
+								"type": "EOutfitAICategory",
+								"value": "OAC_47STARTOUTFIT"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"6ddf6ccdb8c962b3",
+				{
+					"PatchPropertyValue": [
+						"m_eOutfitAICategory",
+						{
+							"Set": {
+								"type": "EOutfitAICategory",
+								"value": "OAC_47Suit"
+							}
+						},
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

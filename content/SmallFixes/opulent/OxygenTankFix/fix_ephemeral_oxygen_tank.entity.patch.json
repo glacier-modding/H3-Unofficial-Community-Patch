@@ -1,0 +1,30 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"0c021f1995e87ea9",
+				{
+					"PatchPropertyValue": [
+						"m_eRoomBehaviour",
+						{
+							"Set": {
+								"type": "ZSpatialEntity.ERoomBehaviour",
+								"value": "ROOM_DYNAMIC"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"0c021f1995e87ea9",
+				{ "SetPropertyPostInit": ["m_eRoomBehaviour", false] }
+			]
+		}
+	],
+	"patchVersion": 7
+}

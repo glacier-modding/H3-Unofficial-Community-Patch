@@ -1,0 +1,68 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/bangkok/outfits_baiju.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/bangkok/outfits_baiju.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"476766a133e23f77",
+				{
+					"PatchPropertyValue": [
+						"m_rDefaultVoiceVariations",
+						{
+							"ArrayPatch": [
+								{
+									"type": "add",
+									"before": [
+										[
+											{
+												"type": "EActorVoiceVariation",
+												"value": "eAVV_CIVFEM10"
+											},
+											0
+										],
+										[
+											{
+												"type": "EActorVoiceVariation",
+												"value": "eAVV_CIVFEM05"
+											},
+											0
+										]
+									],
+									"after": [
+										[
+											{
+												"type": "EActorVoiceVariation",
+												"value": "eAVV_CIVFEMES02"
+											},
+											0
+										],
+										[
+											{
+												"type": "EActorVoiceVariation",
+												"value": "eAVV_CIVFEM08"
+											},
+											0
+										],
+										[
+											{
+												"type": "EActorVoiceVariation",
+												"value": "eAVV_CIVFEM09"
+											},
+											0
+										]
+									],
+									"item": {
+										"type": "EActorVoiceVariation",
+										"value": "eAVV_CIVFEM10"
+									}
+								}
+							]
+						},
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

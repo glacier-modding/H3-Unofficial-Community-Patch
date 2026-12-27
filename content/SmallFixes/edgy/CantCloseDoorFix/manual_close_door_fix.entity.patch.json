@@ -1,0 +1,19 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"62e1a768ff241433",
+				{
+					"PatchPropertyValue": [
+						"m_bManualClose",
+						{ "Set": { "type": "bool", "value": true } },
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

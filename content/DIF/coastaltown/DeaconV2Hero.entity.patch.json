@@ -1,0 +1,95 @@
+{
+	"factory": "[assembly:/_pro/characters/templates/workers/service.template?/outfit_deacon_heroa_v2.entitytemplate].pc_entitytemplate",
+	"blueprint": "[assembly:/_pro/characters/templates/workers/service.template?/outfit_deacon_heroa_v2.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"5d72ff87263219e3",
+				{
+					"PatchPropertyValue": [
+						"m_aBodyParts",
+						{
+							"ArrayPatch": [
+								{
+									"type": "add",
+									"before": [
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "cb69c56b0449ab68"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "73bf726a1ac01bb7"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "42eee51b99b1b6b8"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "acee5a1945f0a0dc"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "7dde9e66b63ddf47"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "8f638d6a04895178"
+											},
+											0
+										]
+									],
+									"after": [],
+									"item": {
+										"type": "SEntityTemplateReference",
+										"value": "feed5991f6f2a80e"
+									}
+								}
+							]
+						},
+						true
+					]
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"feed5991f6f2a80e",
+				{
+					"parent": "5d72ff87263219e3",
+					"name": "Mesh_Glasses",
+					"factory": "[modules:/zbodypartentity.class].pc_entitytype",
+					"blueprint": "[modules:/zbodypartentity.class].pc_entityblueprint",
+					"properties": {
+						"m_pMeshResource": {
+							"type": "ZRuntimeResourceID",
+							"value": {
+								"id": "[assembly:/_pro/characters/assets/individuals/italy/deacon/geometry/male_reg_deacon.wl2?/glasses_01.weightedprim](bodypart).pc_weightedprim",
+								"type": "normal"
+							}
+						},
+						"m_IsHiddenInVR": { "type": "bool", "value": true }
+					}
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

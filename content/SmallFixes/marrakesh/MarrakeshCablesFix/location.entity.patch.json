@@ -1,0 +1,272 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/marrakesh/location.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/marrakesh/location.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"95bc16af89705ea6",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": 6.320282,
+										"y": -1.741694,
+										"z": 0.068
+									},
+									"rotation": {
+										"x": -180,
+										"y": -0.00000000000000000000001445037,
+										"z": 170.00008
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"b25aae22ddadb111",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": -0.01062,
+										"y": -0.086121,
+										"z": 0.153
+									},
+									"rotation": {
+										"x": -16.28298,
+										"y": -3.558749,
+										"z": -168.00122
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"da384adfc03b72da",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": 2.166315,
+										"y": -0.094,
+										"z": 0.793464
+									},
+									"rotation": {
+										"x": 89.99994,
+										"y": 0.00017188735,
+										"z": 19.999569
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"83a054f8a8234b77",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": 5.22876,
+										"y": -12.71426,
+										"z": 0.193
+									},
+									"rotation": {
+										"x": -0,
+										"y": 0,
+										"z": -59.52616
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"b1af5d89c0acb348",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": 1.630051,
+										"y": -12.92839,
+										"z": 0.068
+									},
+									"rotation": {
+										"x": -0,
+										"y": 0,
+										"z": -95.1307
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"d650c2e7e4cfb630",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": 5.190704,
+										"y": -0.522195,
+										"z": -0.068
+									},
+									"rotation": {
+										"x": -0,
+										"y": 0,
+										"z": -88.00043
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"b2d9772728ad44ab",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": 1.969818,
+										"y": -0.602085,
+										"z": 0.068
+									},
+									"rotation": {
+										"x": -0,
+										"y": 0,
+										"z": -73.000404
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"a6c70727dd109494",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": 4.212036,
+										"y": -12.05857,
+										"z": 0.068
+									},
+									"rotation": {
+										"x": -180,
+										"y": 0.00000000000000000000010754683,
+										"z": 45.069645
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafef08fbcff54f0",
+				{
+					"parent": "03d99d5cbdae6097",
+					"name": "CollisionBox03",
+					"factory": "[assembly:/templates/physics/collisionvolumes.template?/collisionbox.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/templates/physics/collisionvolumes.template?/collisionbox.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"position": {
+									"x": -11.215,
+									"y": -26.75,
+									"z": 0.515
+								},
+								"rotation": {
+									"x": -0,
+									"y": 0,
+									"z": 19.800001
+								}
+							}
+						},
+						"m_vBoxSize": {
+							"type": "SVector3",
+							"value": {
+								"x": 0.6000000238418579,
+								"y": 0.550000011920929,
+								"z": 1
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "928bb7afc7009f5f",
+							"postInit": true
+						}
+					}
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

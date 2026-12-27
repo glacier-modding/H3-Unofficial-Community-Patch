@@ -1,0 +1,41 @@
+{
+	"factory": "[assembly:/_pro/environment/templates/architecture/windows/windows_office_consulate.template?/consulate_windowsection_4x4m_facade.entitytemplate].pc_entitytype",
+	"blueprint": "[assembly:/_pro/environment/templates/architecture/windows/windows_office_consulate.template?/consulate_windowsection_4x4m_facade.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"9d1353bea7bfc3ab",
+				{
+					"SetBlueprint": "[assembly:/templates/geometrytemplatestaticcoll.template?/geomentity01.entitytemplate].pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"9d1353bea7bfc3ab",
+				{
+					"PatchPropertyValue": [
+						"m_CollisionResourceID",
+						{
+							"Set": {
+								"type": "ZRuntimeResourceID",
+								"value": {
+									"id": "[assembly:/_pro/environment/geometry/architecture/windows/windows_modern_consulate.wl2?/consulate_windowsection_4x4m_b_frosted.prim].pc_coll",
+									"type": "normal"
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"9d1353bea7bfc3ab",
+				{ "SetPropertyPostInit": ["m_CollisionResourceID", false] }
+			]
+		}
+	],
+	"patchVersion": 7
+}

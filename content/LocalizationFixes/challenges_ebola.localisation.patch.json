@@ -1,0 +1,9 @@
+{
+	"id": "[assembly:/localization/hitman6/conversations/ui/pro/online/challenges/challenges_ebola.sweetmenutext].pc_localized-textlist",
+	"lines": {
+		"UI_CHALLENGES_EBOLA_47_SNIPER_ASSASSIN_DESC": {
+			"english": "<li>Complete \"The Author.\"</li><li>Assassinate your targets with a sniper rifle.</li><li>Only kill the targets.</li><li>Do not get spotted.</li><li>If you are detected by cameras, erase or destroy the evidence.</li>",
+			"spanish": "<li>Completa «El autor».</li><li>Asesina a los objetivos con un rifle de francotirador.</li><li>Elimina solo a los objetivo.</li><li>Evita que te descubran.</li><li>Si te detectan las cámaras, borra o destruye las pruebas.</li>"
+		}
+	}
+}

@@ -1,0 +1,77 @@
+{
+	"id": "[assembly:/localization/hitman6/conversations/ui/pro/online/challenges/challenges_global.sweetmenutext].pc_localized-textlist",
+	"lines": {
+		"UI_CHALLENGES_ESCALATION_S2_TIER_5_DESC": {
+			"spanish": "<li>Completa 12 intensificaciones en estas ubicaciones:</li><li>Bahía de Hawke, Miami, Santa Fortuna, Bombay, Whittleton Creek, Isla de Sgàil, Nueva York, Isla Haven.</li>"
+		},
+		"UI_CHALLENGES_FEATURED_CONTRACT_7_DESC": {
+			"spanish": "<li>Completa 35 contratos destacados en estas ubicaciones:</li><li>París, Sapienza, Marrakech, Bangkok, Colorado, Hokkaido.</li><li>Bahía de Hawke, Miami, Santa Fortuna, Bombay, Whittleton Creek, Isla de Sgàil, Nueva York, Isla Haven.</li>"
+		},
+		"UI_CHALLENGES_ESCALATION_S2_TIER_2_DESC": {
+			"spanish": "<li>Completa 3 intensificaciones en estas ubicaciones:</li><li>Bahía de Hawke, Miami, Santa Fortuna, Bombay, Whittleton Creek, Isla de Sgàil, Nueva York, Isla Haven.</li>"
+		},
+		"UI_CHALLENGES_ESCALATION_S2_TIER_10_DESC": {
+			"spanish": "<li>Completa 26 intensificaciones en estas ubicaciones:</li><li>Bahía de Hawke, Miami, Santa Fortuna, Bombay, Whittleton Creek, Isla de Sgàil, Nueva York, Isla Haven.</li>"
+		},
+		"UI_CHALLENGES_FEATURED_CONTRACT_I_DESC": {
+			"spanish": "<li>Completa 10 contratos destacados en estas ubicaciones:</li><li>París, Sapienza, Marrakech, Bangkok, Colorado, Hokkaido.</li><li>Bahía de Hawke, Miami, Santa Fortuna, Bombay, Whittleton Creek, Isla de Sgàil, Nueva York, Isla Haven.</li>"
+		},
+		"UI_CHALLENGES_FEATURED_CONTRACT_9_DESC": {
+			"spanish": "<li>Completa 45 contratos destacados en estas ubicaciones:</li><li>París, Sapienza, Marrakech, Bangkok, Colorado, Hokkaido.</li><li>Bahía de Hawke, Miami, Santa Fortuna, Bombay, Whittleton Creek, Isla de Sgàil, Nueva York, Isla Haven.</li>"
+		},
+		"UI_CHALLENGES_FEATURED_CONTRACT_2_DESC": {
+			"spanish": "<li>Completa 10 contratos destacados en estas ubicaciones:</li><li>París, Sapienza, Marrakech, Bangkok, Colorado, Hokkaido.</li><li>Bahía de Hawke, Miami, Santa Fortuna, Bombay, Whittleton Creek, Isla de Sgàil, Nueva York, Isla Haven.</li>"
+		},
+		"UI_CHALLENGES_ESCALATION_S2_TIER_7_DESC": {
+			"spanish": "<li>Completa 18 intensificaciones en estas ubicaciones:</li><li>Bahía de Hawke, Miami, Santa Fortuna, Bombay, Whittleton Creek, Isla de Sgàil, Nueva York, Isla Haven.</li>"
+		},
+		"UI_CHALLENGES_FEATURED_CONTRACT_III_DESC": {
+			"spanish": "<li>Completa 30 contratos destacados en estas ubicaciones:</li><li>París, Sapienza, Marrakech, Bangkok, Colorado, Hokkaido.</li><li>Bahía de Hawke, Miami, Santa Fortuna, Bombay, Whittleton Creek, Isla de Sgàil, Nueva York, Isla Haven.</li>"
+		},
+		"UI_CHALLENGES_FEATURED_CONTRACT_II_DESC": {
+			"spanish": "<li>Completa 20 contratos destacados en estas ubicaciones:</li><li>París, Sapienza, Marrakech, Bangkok, Colorado, Hokkaido.</li><li>Bahía de Hawke, Miami, Santa Fortuna, Bombay, Whittleton Creek, Isla de Sgàil, Nueva York, Isla Haven.</li>"
+		},
+		"UI_CHALLENGES_FEATURED_CONTRACT_5_DESC": {
+			"spanish": "<li>Completa 25 contratos destacados en estas ubicaciones:</li><li>París, Sapienza, Marrakech, Bangkok, Colorado, Hokkaido.</li><li>Bahía de Hawke, Miami, Santa Fortuna, Bombay, Whittleton Creek, Isla de Sgàil, Nueva York, Isla Haven.</li>"
+		},
+		"UI_CHALLENGES_ESCALATION_S2_TIER_9_DESC": {
+			"spanish": "<li>Completa 24 intensificaciones en estas ubicaciones:</li><li>Bahía de Hawke, Miami, Santa Fortuna, Bombay, Whittleton Creek, Isla de Sgàil, Nueva York, Isla Haven.</li>"
+		},
+		"UI_CHALLENGES_ESCALATION_S2_TIER_6_DESC": {
+			"spanish": "<li>Completa 15 intensificaciones en estas ubicaciones:</li><li>Bahía de Hawke, Miami, Santa Fortuna, Bombay, Whittleton Creek, Isla de Sgàil, Nueva York, Isla Haven.</li>"
+		},
+		"UI_CHALLENGES_FEATURED_CONTRACT_3_DESC": {
+			"spanish": "<li>Completa 15 contratos destacados en estas ubicaciones:</li><li>París, Sapienza, Marrakech, Bangkok, Colorado, Hokkaido.</li><li>Bahía de Hawke, Miami, Santa Fortuna, Bombay, Whittleton Creek, Isla de Sgàil, Nueva York, Isla Haven.</li>"
+		},
+		"UI_CHALLENGES_FEATURED_CONTRACT_4_DESC": {
+			"spanish": "<li>Completa 20 contratos destacados en estas ubicaciones:</li><li>París, Sapienza, Marrakech, Bangkok, Colorado, Hokkaido.</li><li>Bahía de Hawke, Miami, Santa Fortuna, Bombay, Whittleton Creek, Isla de Sgàil, Nueva York, Isla Haven.</li>"
+		},
+		"UI_CHALLENGES_ESCALATION_S2_TIER_1_DESC": {
+			"spanish": "<li>Completa 1 intensificación en estas ubicaciones:</li><li>Bahía de Hawke, Miami, Santa Fortuna, Bombay, Whittleton Creek, Isla de Sgàil, Nueva York, Isla Haven.</li>"
+		},
+		"UI_CHALLENGES_FEATURED_CONTRACT_IV_DESC": {
+			"spanish": "<li>Completa 40 contratos destacados en estas ubicaciones:</li><li>París, Sapienza, Marrakech, Bangkok, Colorado, Hokkaido.</li><li>Bahía de Hawke, Miami, Santa Fortuna, Bombay, Whittleton Creek, Isla de Sgàil, Nueva York, Isla Haven.</li>"
+		},
+		"UI_CHALLENGES_ESCALATION_S2_TIER_8_DESC": {
+			"spanish": "<li>Completa 21 intensificaciones en estas ubicaciones:</li><li>Bahía de Hawke, Miami, Santa Fortuna, Bombay, Whittleton Creek, Isla de Sgàil, Nueva York, Isla Haven.</li>"
+		},
+		"UI_CHALLENGES_FEATURED_CONTRACT_1_DESC": {
+			"spanish": "<li>Completa 5 contratos destacados en estas ubicaciones:</li><li>París, Sapienza, Marrakech, Bangkok, Colorado, Hokkaido.</li><li>Bahía de Hawke, Miami, Santa Fortuna, Bombay, Whittleton Creek, Isla de Sgàil, Nueva York, Isla Haven.</li>"
+		},
+		"UI_CHALLENGES_ESCALATION_S2_TIER_4_DESC": {
+			"spanish": "<li>Completa 9 intensificaciones en estas ubicaciones:</li><li>Bahía de Hawke, Miami, Santa Fortuna, Bombay, Whittleton Creek, Isla de Sgàil, Nueva York, Isla Haven.</li>"
+		},
+		"UI_CHALLENGES_ESCALATION_S2_TIER_11_DESC": {
+			"spanish": "<li>Completa 28 intensificaciones en estas ubicaciones:</li><li>Bahía de Hawke, Miami, Santa Fortuna, Bombay, Whittleton Creek, Isla de Sgàil, Nueva York, Isla Haven.</li>"
+		},
+		"UI_CHALLENGES_ESCALATION_S2_TIER_3_DESC": {
+			"spanish": "<li>Completa 6 intensificaciones en estas ubicaciones:</li><li>Bahía de Hawke, Miami, Santa Fortuna, Bombay, Whittleton Creek, Isla de Sgàil, Nueva York, Isla Haven.</li>"
+		},
+		"UI_CHALLENGES_FEATURED_CONTRACT_6_DESC": {
+			"spanish": "<li>Completa 30 contratos destacados en estas ubicaciones:</li><li>París, Sapienza, Marrakech, Bangkok, Colorado, Hokkaido.</li><li>Bahía de Hawke, Miami, Santa Fortuna, Bombay, Whittleton Creek, Isla de Sgàil, Nueva York, Isla Haven.</li>"
+		},
+		"UI_CHALLENGES_FEATURED_CONTRACT_8_DESC": {
+			"spanish": "<li>Completa 40 contratos destacados en estas ubicaciones:</li><li>París, Sapienza, Marrakech, Bangkok, Colorado, Hokkaido.</li><li>Bahía de Hawke, Miami, Santa Fortuna, Bombay, Whittleton Creek, Isla de Sgàil, Nueva York, Isla Haven.</li>"
+		}
+	}
+}

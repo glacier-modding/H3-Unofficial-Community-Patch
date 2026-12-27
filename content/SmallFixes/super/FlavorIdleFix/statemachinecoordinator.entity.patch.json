@@ -1,0 +1,2075 @@
+{
+	"factory": "[assembly:/_pro/characters/templates/hero/agent47/agent47_statemachinecoordinator.template?/statemachinecoordinator.entitytemplate].pc_entitytype",
+	"blueprint": "[assembly:/_pro/characters/templates/hero/agent47/agent47_statemachinecoordinator.template?/statemachinecoordinator.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"6ad56c220d337174",
+				{ "RemoveProperty": "m_eActorNearbyRequirements" }
+			]
+		},
+		{
+			"PatchEntity": [
+				"6ad56c220d337174",
+				{
+					"PatchPropertyValue": [
+						"m_ePriority",
+						{
+							"Set": {
+								"type": "ECharacterIdlePriority",
+								"value": "eCIP_High"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"d45304b0f7b652eb",
+				{
+					"PatchPropertyValue": [
+						"m_ePriority",
+						{
+							"Set": {
+								"type": "ECharacterIdlePriority",
+								"value": "eCIP_High"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"d45304b0f7b652eb",
+				{
+					"PatchPropertyValue": [
+						"m_fCooldownForThis",
+						{ "Set": { "type": "float32", "value": 15 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"b44a356315b341eb",
+				{ "RemoveProperty": "m_eActorNearbyRequirements" }
+			]
+		},
+		{
+			"PatchEntity": [
+				"b44a356315b341eb",
+				{
+					"PatchPropertyValue": [
+						"m_ePriority",
+						{
+							"Set": {
+								"type": "ECharacterIdlePriority",
+								"value": "eCIP_High"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"20ab0f0e926878ee",
+				{
+					"PatchPropertyValue": [
+						"m_ePriority",
+						{
+							"Set": {
+								"type": "ECharacterIdlePriority",
+								"value": "eCIP_High"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"20ab0f0e926878ee",
+				{
+					"PatchPropertyValue": [
+						"m_fCooldownForThis",
+						{ "Set": { "type": "float32", "value": 15 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"463fef8fdf2a48b4",
+				{
+					"PatchPropertyValue": [
+						"m_ePriority",
+						{
+							"Set": {
+								"type": "ECharacterIdlePriority",
+								"value": "eCIP_High"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"463fef8fdf2a48b4",
+				{
+					"PatchPropertyValue": [
+						"m_fCooldownForThis",
+						{ "Set": { "type": "float32", "value": 15 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"34c170b2eec33a51",
+				{
+					"PatchPropertyValue": [
+						"m_ePriority",
+						{
+							"Set": {
+								"type": "ECharacterIdlePriority",
+								"value": "eCIP_High"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"34c170b2eec33a51",
+				{
+					"PatchPropertyValue": [
+						"m_fCooldownForThis",
+						{ "Set": { "type": "float32", "value": 15 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"a1277ea9cb7c2ca4",
+				{
+					"PatchPropertyValue": [
+						"m_ePriority",
+						{
+							"Set": {
+								"type": "ECharacterIdlePriority",
+								"value": "eCIP_High"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"a1277ea9cb7c2ca4",
+				{
+					"PatchPropertyValue": [
+						"m_fCooldownForThis",
+						{ "Set": { "type": "float32", "value": 15 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"a88230b8b0cc8f50",
+				{ "RemoveProperty": "m_eActorNearbyRequirements" }
+			]
+		},
+		{
+			"PatchEntity": [
+				"a88230b8b0cc8f50",
+				{
+					"PatchPropertyValue": [
+						"m_ePriority",
+						{
+							"Set": {
+								"type": "ECharacterIdlePriority",
+								"value": "eCIP_High"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"ba732bb94e6b30c2",
+				{ "RemoveProperty": "m_eActorNearbyRequirements" }
+			]
+		},
+		{
+			"PatchEntity": [
+				"ba732bb94e6b30c2",
+				{
+					"PatchPropertyValue": [
+						"m_ePriority",
+						{
+							"Set": {
+								"type": "ECharacterIdlePriority",
+								"value": "eCIP_High"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"8e1cd11e2bfd1650",
+				{ "RemoveProperty": "m_eActorNearbyRequirements" }
+			]
+		},
+		{
+			"PatchEntity": [
+				"8e1cd11e2bfd1650",
+				{
+					"PatchPropertyValue": [
+						"m_ePriority",
+						{
+							"Set": {
+								"type": "ECharacterIdlePriority",
+								"value": "eCIP_High"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"e67f58a8b67a7b99",
+				{ "RemoveProperty": "m_eActorNearbyRequirements" }
+			]
+		},
+		{
+			"PatchEntity": [
+				"e67f58a8b67a7b99",
+				{
+					"PatchPropertyValue": [
+						"m_ePriority",
+						{
+							"Set": {
+								"type": "ECharacterIdlePriority",
+								"value": "eCIP_High"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"4af61e722635776d",
+				{
+					"PatchPropertyValue": [
+						"m_ePriority",
+						{
+							"Set": {
+								"type": "ECharacterIdlePriority",
+								"value": "eCIP_High"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"4af61e722635776d",
+				{
+					"PatchPropertyValue": [
+						"m_fCooldownForThis",
+						{ "Set": { "type": "float32", "value": 15 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"d1ad003297182194",
+				{
+					"PatchPropertyValue": [
+						"m_ePriority",
+						{
+							"Set": {
+								"type": "ECharacterIdlePriority",
+								"value": "eCIP_High"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"6a4222e10e475801",
+				{
+					"PatchPropertyValue": [
+						"m_aHandlers",
+						{
+							"ArrayPatch": [
+								{
+									"type": "add",
+									"before": [],
+									"after": [
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "52c8469f6b738fe7"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "23407d6acc1c5665"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "77f1d5085c07c67c"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "7097d377c10defc3"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "ef08ba20c8cba71d"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "a9bbdc2063317bc1"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "262ce758c91d71e6"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "81067e3dcc287d0a"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "b00700139cd3d575"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "d1ad003297182194"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "b44a356315b341eb"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "9cf0c1172d9770df"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "00d4d125dba5c783"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "b282d9a29fa3ad0c"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "cbad21f5806c9b7c"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "6ad56c220d337174"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "ba732bb94e6b30c2"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "a88230b8b0cc8f50"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "d0982f7a0b3788b4"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "f2bb65b872109fd6"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "e67f58a8b67a7b99"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "7b345697179904ba"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "8e1cd11e2bfd1650"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "7db89a9dcb340a54"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "e6d711fb416052eb"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "58be54a73593e8fd"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "e6538e2a33b14b55"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "312b33b6f4bc3e4f"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "374388754486dd9b"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "4a673a0246caa0e9"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "2932ec379009dc19"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "57350033ecf70e8c"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "a3adda5dffaa07fb"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "9552d79411c61c82"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "7e8c2034548e7ef7"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "0da72d021eed35fe"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "63c844e4f28b38ab"
+											},
+											0
+										]
+									],
+									"item": {
+										"type": "SEntityTemplateReference",
+										"value": "20ab0f0e926878ee"
+									}
+								},
+								{
+									"type": "add",
+									"before": [
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "20ab0f0e926878ee"
+											},
+											0
+										]
+									],
+									"after": [
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "52c8469f6b738fe7"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "23407d6acc1c5665"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "77f1d5085c07c67c"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "7097d377c10defc3"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "ef08ba20c8cba71d"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "a9bbdc2063317bc1"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "262ce758c91d71e6"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "81067e3dcc287d0a"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "b00700139cd3d575"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "d1ad003297182194"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "b44a356315b341eb"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "9cf0c1172d9770df"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "00d4d125dba5c783"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "b282d9a29fa3ad0c"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "cbad21f5806c9b7c"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "6ad56c220d337174"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "ba732bb94e6b30c2"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "a88230b8b0cc8f50"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "d0982f7a0b3788b4"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "f2bb65b872109fd6"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "e67f58a8b67a7b99"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "7b345697179904ba"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "8e1cd11e2bfd1650"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "7db89a9dcb340a54"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "e6d711fb416052eb"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "58be54a73593e8fd"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "e6538e2a33b14b55"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "312b33b6f4bc3e4f"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "374388754486dd9b"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "4a673a0246caa0e9"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "2932ec379009dc19"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "57350033ecf70e8c"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "a3adda5dffaa07fb"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "9552d79411c61c82"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "7e8c2034548e7ef7"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "0da72d021eed35fe"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "63c844e4f28b38ab"
+											},
+											0
+										]
+									],
+									"item": {
+										"type": "SEntityTemplateReference",
+										"value": "d45304b0f7b652eb"
+									}
+								},
+								{
+									"type": "add",
+									"before": [
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "d45304b0f7b652eb"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "20ab0f0e926878ee"
+											},
+											0
+										]
+									],
+									"after": [
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "52c8469f6b738fe7"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "23407d6acc1c5665"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "77f1d5085c07c67c"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "7097d377c10defc3"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "ef08ba20c8cba71d"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "a9bbdc2063317bc1"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "262ce758c91d71e6"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "81067e3dcc287d0a"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "b00700139cd3d575"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "d1ad003297182194"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "b44a356315b341eb"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "9cf0c1172d9770df"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "00d4d125dba5c783"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "b282d9a29fa3ad0c"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "cbad21f5806c9b7c"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "6ad56c220d337174"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "ba732bb94e6b30c2"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "a88230b8b0cc8f50"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "d0982f7a0b3788b4"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "f2bb65b872109fd6"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "e67f58a8b67a7b99"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "7b345697179904ba"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "8e1cd11e2bfd1650"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "7db89a9dcb340a54"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "e6d711fb416052eb"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "58be54a73593e8fd"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "e6538e2a33b14b55"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "312b33b6f4bc3e4f"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "374388754486dd9b"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "4a673a0246caa0e9"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "2932ec379009dc19"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "57350033ecf70e8c"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "a3adda5dffaa07fb"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "9552d79411c61c82"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "7e8c2034548e7ef7"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "0da72d021eed35fe"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "63c844e4f28b38ab"
+											},
+											0
+										]
+									],
+									"item": {
+										"type": "SEntityTemplateReference",
+										"value": "a1277ea9cb7c2ca4"
+									}
+								},
+								{
+									"type": "add",
+									"before": [
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "a1277ea9cb7c2ca4"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "d45304b0f7b652eb"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "20ab0f0e926878ee"
+											},
+											0
+										]
+									],
+									"after": [
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "52c8469f6b738fe7"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "23407d6acc1c5665"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "77f1d5085c07c67c"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "7097d377c10defc3"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "ef08ba20c8cba71d"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "a9bbdc2063317bc1"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "262ce758c91d71e6"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "81067e3dcc287d0a"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "b00700139cd3d575"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "d1ad003297182194"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "b44a356315b341eb"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "9cf0c1172d9770df"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "00d4d125dba5c783"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "b282d9a29fa3ad0c"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "cbad21f5806c9b7c"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "6ad56c220d337174"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "ba732bb94e6b30c2"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "a88230b8b0cc8f50"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "d0982f7a0b3788b4"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "f2bb65b872109fd6"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "e67f58a8b67a7b99"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "7b345697179904ba"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "8e1cd11e2bfd1650"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "7db89a9dcb340a54"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "e6d711fb416052eb"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "58be54a73593e8fd"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "e6538e2a33b14b55"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "312b33b6f4bc3e4f"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "374388754486dd9b"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "4a673a0246caa0e9"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "2932ec379009dc19"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "57350033ecf70e8c"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "a3adda5dffaa07fb"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "9552d79411c61c82"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "7e8c2034548e7ef7"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "0da72d021eed35fe"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "63c844e4f28b38ab"
+											},
+											0
+										]
+									],
+									"item": {
+										"type": "SEntityTemplateReference",
+										"value": "34c170b2eec33a51"
+									}
+								},
+								{
+									"type": "add",
+									"before": [
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "34c170b2eec33a51"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "a1277ea9cb7c2ca4"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "d45304b0f7b652eb"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "20ab0f0e926878ee"
+											},
+											0
+										]
+									],
+									"after": [
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "52c8469f6b738fe7"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "23407d6acc1c5665"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "77f1d5085c07c67c"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "7097d377c10defc3"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "ef08ba20c8cba71d"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "a9bbdc2063317bc1"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "262ce758c91d71e6"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "81067e3dcc287d0a"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "b00700139cd3d575"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "d1ad003297182194"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "b44a356315b341eb"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "9cf0c1172d9770df"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "00d4d125dba5c783"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "b282d9a29fa3ad0c"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "cbad21f5806c9b7c"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "6ad56c220d337174"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "ba732bb94e6b30c2"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "a88230b8b0cc8f50"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "d0982f7a0b3788b4"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "f2bb65b872109fd6"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "e67f58a8b67a7b99"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "7b345697179904ba"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "8e1cd11e2bfd1650"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "7db89a9dcb340a54"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "e6d711fb416052eb"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "58be54a73593e8fd"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "e6538e2a33b14b55"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "312b33b6f4bc3e4f"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "374388754486dd9b"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "4a673a0246caa0e9"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "2932ec379009dc19"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "57350033ecf70e8c"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "a3adda5dffaa07fb"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "9552d79411c61c82"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "7e8c2034548e7ef7"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "0da72d021eed35fe"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "63c844e4f28b38ab"
+											},
+											0
+										]
+									],
+									"item": {
+										"type": "SEntityTemplateReference",
+										"value": "4af61e722635776d"
+									}
+								},
+								{
+									"type": "add",
+									"before": [
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "4af61e722635776d"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "34c170b2eec33a51"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "a1277ea9cb7c2ca4"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "d45304b0f7b652eb"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "20ab0f0e926878ee"
+											},
+											0
+										]
+									],
+									"after": [
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "52c8469f6b738fe7"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "23407d6acc1c5665"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "77f1d5085c07c67c"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "7097d377c10defc3"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "ef08ba20c8cba71d"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "a9bbdc2063317bc1"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "262ce758c91d71e6"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "81067e3dcc287d0a"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "b00700139cd3d575"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "d1ad003297182194"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "b44a356315b341eb"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "9cf0c1172d9770df"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "00d4d125dba5c783"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "b282d9a29fa3ad0c"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "cbad21f5806c9b7c"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "6ad56c220d337174"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "ba732bb94e6b30c2"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "a88230b8b0cc8f50"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "d0982f7a0b3788b4"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "f2bb65b872109fd6"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "e67f58a8b67a7b99"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "7b345697179904ba"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "8e1cd11e2bfd1650"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "7db89a9dcb340a54"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "e6d711fb416052eb"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "58be54a73593e8fd"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "e6538e2a33b14b55"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "312b33b6f4bc3e4f"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "374388754486dd9b"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "4a673a0246caa0e9"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "2932ec379009dc19"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "57350033ecf70e8c"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "a3adda5dffaa07fb"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "9552d79411c61c82"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "7e8c2034548e7ef7"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "0da72d021eed35fe"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "63c844e4f28b38ab"
+											},
+											0
+										]
+									],
+									"item": {
+										"type": "SEntityTemplateReference",
+										"value": "463fef8fdf2a48b4"
+									}
+								}
+							]
+						},
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

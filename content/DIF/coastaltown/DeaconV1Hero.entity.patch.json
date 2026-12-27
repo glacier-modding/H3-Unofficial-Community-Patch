@@ -1,0 +1,32 @@
+{
+	"factory": "[assembly:/_pro/characters/templates/workers/service.template?/outfit_deacon_heroa_v1.entitytemplate].pc_entitytemplate",
+	"blueprint": "[assembly:/_pro/characters/templates/workers/service.template?/outfit_deacon_heroa_v1.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"fdb4845dd38f8bf6",
+				{
+					"PatchPropertyValue": [
+						"m_aBodyParts",
+						{
+							"ArrayPatch": [
+								{
+									"type": "remove",
+									"item": [
+										{
+											"type": "SEntityTemplateReference",
+											"value": "3a6c577f624b32be"
+										},
+										0
+									]
+								}
+							]
+						},
+						true
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

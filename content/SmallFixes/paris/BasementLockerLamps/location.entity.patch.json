@@ -1,0 +1,63 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/paris/location.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/paris/location.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"d2025433cdfee345",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": -4.055374,
+										"y": -2.025907,
+										"z": 4.086
+									},
+									"rotation": {
+										"x": -0,
+										"y": 0,
+										"z": 90
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"0ae66063d8c365a9",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": -4.746307,
+										"y": 6.547247,
+										"z": 4.086
+									},
+									"rotation": {
+										"x": -0,
+										"y": 0,
+										"z": 90
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

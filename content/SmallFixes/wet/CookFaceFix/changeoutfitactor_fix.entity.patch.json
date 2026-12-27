@@ -1,0 +1,19 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/wet/scenario_rat.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/wet/scenario_rat.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"3c27ba209e4ec52d",
+				{
+					"PatchPropertyValue": [
+						"m_nOutfitVariation",
+						{ "Set": { "type": "int32", "value": 2 } },
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

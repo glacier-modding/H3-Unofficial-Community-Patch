@@ -1,0 +1,155 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/bangkok/mission_bangkok_bloodymary.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/bangkok/mission_bangkok_bloodymary.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"65cc6279ddfa9a0c",
+				{
+					"PatchPropertyValue": [
+						"m_aDisguisesAllowed",
+						{
+							"ArrayPatch": [
+								{
+									"type": "remove",
+									"item": [
+										{
+											"type": "SEntityTemplateReference",
+											"value": {
+												"ref": "158be035048cd4e5",
+												"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+											}
+										},
+										0
+									]
+								}
+							]
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"65cc6279ddfa9a0c",
+				{
+					"PatchPropertyValue": [
+						"m_aDisguisesFriskExempt",
+						{
+							"ArrayPatch": [
+								{
+									"type": "remove",
+									"item": [
+										{
+											"type": "SEntityTemplateReference",
+											"value": {
+												"ref": "158be035048cd4e5",
+												"externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype"
+											}
+										},
+										0
+									]
+								}
+							]
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"eec34fbf8cd5de61",
+				{
+					"PatchPropertyValue": [
+						"m_vGlobalSize",
+						{
+							"Set": {
+								"type": "SVector3",
+								"value": { "x": 4, "y": 4, "z": 2 }
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"eec34fbf8cd5de61",
+				{
+					"PatchPropertyValue": [
+						"m_eRoomBehaviour",
+						{
+							"Set": {
+								"type": "ZSpatialEntity.ERoomBehaviour",
+								"value": "ROOM_DYNAMIC"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"eec34fbf8cd5de61",
+				{ "SetPropertyPostInit": ["m_eRoomBehaviour", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"2b8d131d5758a0d5",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": 116.695435,
+										"y": -65.687,
+										"z": 66.33525
+									},
+									"rotation": {
+										"x": -0,
+										"y": 0,
+										"z": -0.9310421
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"2b8d131d5758a0d5",
+				{
+					"PatchPropertyValue": [
+						"m_vGlobalSize",
+						{
+							"Set": {
+								"type": "SVector3",
+								"value": {
+									"x": 6,
+									"y": 7.6680498123168945,
+									"z": 2.3242599964141846
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"AddExternalScene": "[assembly:/_pro/scenes/bricks/sounddefs/soldier_sounddefs.brick].pc_entitytype"
+		}
+	],
+	"patchVersion": 7
+}

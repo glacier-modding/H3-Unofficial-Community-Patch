@@ -1,0 +1,25 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/coastaltown/mission_mamba.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/coastaltown/mission_mamba.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"b2308e9cacd92105",
+				{
+					"PatchPropertyValue": [
+						"m_fActTimeout",
+						{ "Set": { "type": "float32", "value": 10 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"b2308e9cacd92105",
+				{ "SetPropertyPostInit": ["m_fActTimeout", false] }
+			]
+		}
+	],
+	"patchVersion": 7
+}

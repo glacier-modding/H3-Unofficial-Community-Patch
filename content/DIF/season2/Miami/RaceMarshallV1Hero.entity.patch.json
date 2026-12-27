@@ -1,0 +1,63 @@
+{
+	"factory": "[assembly:/_pro/characters/templates/flamingo/char_flamingo_workers.template?/outfit_flamingo_worker_racemarshall_m_heroa_v1.entitytemplate].pc_entitytemplate",
+	"blueprint": "[assembly:/_pro/characters/templates/flamingo/char_flamingo_workers.template?/outfit_flamingo_worker_racemarshall_m_heroa_v1.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"e7b575a3ffd19612",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": 0.070351,
+										"y": 0.011516,
+										"z": 0.000181
+									},
+									"rotation": {
+										"x": 26.288223,
+										"y": 88.817375,
+										"z": 178.62297
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"d1e600e17b5f3835",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": 0.08225,
+										"y": 0.026491,
+										"z": -0.000378
+									},
+									"rotation": {
+										"x": 39.595345,
+										"y": -86.957985,
+										"z": 86.5716
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

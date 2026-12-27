@@ -1,0 +1,8 @@
+{
+	"id": "[assembly:/localization/hitman6/conversations/ui/pro/online/challenges/challenges_flu.sweetmenutext].pc_localized-textlist",
+	"lines": {
+		"UI_CONTRACT_RAT_OBJ_DATACORE_TITLE_OPTIONAL": {
+			"spanish": "<li>Inféctate con el virus.</li><li>Túmbate en una mesa de la morgue mientras estás infectado.</li><li>Completa la misión.</li>"
+		}
+	}
+}

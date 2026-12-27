@@ -1,0 +1,121 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/snug/mission_vanilla.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/snug/mission_vanilla.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"28a4269943849d66",
+				{
+					"PatchPropertyValue": [
+						"m_pMainEvent",
+						{
+							"Set": {
+								"type": "ZRuntimeResourceID",
+								"value": {
+									"id": "[assembly:/sound/wwise/exportedwwisedata/events/sfx_cutscenes/sfx_cutscenes_evergreen/play_cin_evergreen_safehouse_exit_motorcycle.wwiseevent].pc_wwisebank",
+									"type": "normal"
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"1eb8ada1534036cb",
+				{
+					"AddEventConnection": [
+						"OnSkip",
+						"SetTrue",
+						"3b58915b9d6bee0f"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"9cb4d1085c8689ff",
+				{ "SetName": "SeqDir_Exit_helicopter_gecko_a" }
+			]
+		},
+		{
+			"PatchEntity": [
+				"dca6ebd9f45d7aae",
+				{
+					"RemoveEventConnection": [
+						"OnPlay",
+						"StartRotorFullSpeed",
+						"fdde26e8b2d8e4b4"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"dca6ebd9f45d7aae",
+				{
+					"AddEventConnection": [
+						"OnPlay",
+						"StartRotorFullSpeed",
+						"b18036ef09e60bbf"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"34cd832f1078fa7f",
+				{ "SetName": "VB_SOUND_CutscenePlaying_Helicopter_Gecko" }
+			]
+		},
+		{
+			"PatchEntity": [
+				"c0a327bfefe70a35",
+				{
+					"PatchPropertyValue": [
+						"m_aValues",
+						{
+							"ArrayPatch": [
+								{
+									"type": "add",
+									"before": [],
+									"after": [
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "a0a186881611aeb5"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "2f536a870dc782e6"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "3b09a9d51e8350b6"
+											},
+											0
+										]
+									],
+									"item": {
+										"type": "SEntityTemplateReference",
+										"value": "34cd832f1078fa7f"
+									}
+								}
+							]
+						},
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

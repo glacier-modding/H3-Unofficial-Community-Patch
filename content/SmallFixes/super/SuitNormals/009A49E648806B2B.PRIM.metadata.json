@@ -1,0 +1,15 @@
+{
+	"id": "[assembly:/_pro/characters/assets/civilians/formal_01/geometry/male_reg_civ_formal_02.wl2?/jacket_01.weightedprim](bodypart).pc_weightedprim",
+	"type": "PRIM",
+	"references": [
+		"[assembly:/_pro/characters/assets/civilians/formal_01/geometry/male_reg_civ_formal_02.wl2?/jacket_01.weightedprim](bodypart).pc_bonerig",
+		{
+			"id": "[assembly:/_pro/characters/assets/individuals/formerdictator/materials/formerdictator_clothes.mi].pc_mi",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/characters/assets/hero/agent47/materials/blank_white.mi].pc_mi",
+			"type": "normal"
+		}
+	]
+}

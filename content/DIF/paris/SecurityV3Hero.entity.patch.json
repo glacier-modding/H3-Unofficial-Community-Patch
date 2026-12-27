@@ -1,0 +1,27 @@
+{
+	"factory": "[assembly:/_pro/characters/templates/guards/security.template?/outfit_securitypolo_heroa_v3.entitytemplate].pc_entitytemplate",
+	"blueprint": "[assembly:/_pro/characters/templates/guards/security.template?/outfit_securitypolo_heroa_v3.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"b57ab82c8f4d1f4f",
+				{
+					"PatchPropertyValue": [
+						"m_pMeshResource",
+						{
+							"Set": {
+								"type": "ZRuntimeResourceID",
+								"value": {
+									"id": "[assembly:/_pro/characters/assets/guards/globalsecurity_01/geometry/malereg_globalsecurity.wl2?/headset_01.weightedprim](bodypart).pc_weightedprim",
+									"type": "normal"
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

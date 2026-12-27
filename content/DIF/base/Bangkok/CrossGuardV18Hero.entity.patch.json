@@ -1,0 +1,32 @@
+{
+	"factory": "[assembly:/_pro/characters/templates/bangkok/char_bangkok_guards.template?/outfit_bandsecurity_m_heroa_v18.entitytemplate].pc_entitytemplate",
+	"blueprint": "[assembly:/_pro/characters/templates/bangkok/char_bangkok_guards.template?/outfit_bandsecurity_m_heroa_v18.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"e2979857614d440e",
+				{
+					"PatchPropertyValue": [
+						"m_aBodyParts",
+						{
+							"ArrayPatch": [
+								{
+									"type": "remove",
+									"item": [
+										{
+											"type": "SEntityTemplateReference",
+											"value": "89dfcb92c1bc161a"
+										},
+										0
+									]
+								}
+							]
+						},
+						true
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

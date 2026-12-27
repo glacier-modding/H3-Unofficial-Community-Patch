@@ -1,0 +1,62 @@
+{
+	"factory": "[assembly:/_pro/characters/templates/fox/char_grasssnake_civilians.template?/outfit_grasssnake_civilian_raver_m_actor_v4.entitytemplate].pc_entitytemplate",
+	"blueprint": "[assembly:/_pro/characters/templates/fox/char_grasssnake_civilians.template?/outfit_grasssnake_civilian_raver_m_actor_v4.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"b5e5ea0b2c67cee6",
+				{
+					"PatchPropertyValue": [
+						"m_pMeshResource",
+						{
+							"Set": {
+								"type": "ZRuntimeResourceID",
+								"value": {
+									"id": "[assembly:/_pro/characters/assets/civilians/fox/raver_m/geometry/male_reg_raver_04.wl2?/tshirt.weightedprim](bodypart).pc_weightedprim",
+									"type": "normal"
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"b5e5ea0b2c67cee6",
+				{ "SetPropertyPostInit": ["m_pMeshResource", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"ea1934ec28d14366",
+				{
+					"PatchPropertyValue": [
+						"m_aBodyParts",
+						{
+							"ArrayPatch": [
+								{
+									"type": "replace",
+									"item": [
+										{
+											"type": "SEntityTemplateReference",
+											"value": "c11f3f3e85515d0d"
+										},
+										0
+									],
+									"new": {
+										"type": "SEntityTemplateReference",
+										"value": "b5e5ea0b2c67cee6"
+									}
+								}
+							]
+						},
+						true
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

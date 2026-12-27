@@ -1,0 +1,41 @@
+{
+	"id": "[assembly:/localization/hitman6/conversations/ui/pro/outfits_hips_prompts_opulent.sweetmenutext].pc_localized-textlist",
+	"lines": {
+		"OUTFITS_HIPS_PROMPTS_OPULENT_DOCTOR": {
+			"english": "as a Doctor",
+			"italian": "come dottore",
+			"russian": "под видом врача",
+			"spanish": "de médico"
+		},
+		"OUTFITS_HIPS_PROMPTS_OPULENT_SNORKELINSTRUCTOR": {
+			"english": "as a Snorkel Instructor",
+			"italian": "come istruttore di snorkeling",
+			"russian": "под видом инструктора по дайвингу с трубкой",
+			"spanish": "de instructor de snorkel"
+		},
+		"OUTFITS_HIPS_PROMPTS_OPULENT_PERSONALTRAINER": {
+			"english": "as a Personal Trainer",
+			"italian": "come personal trainer",
+			"russian": "под видом персонального тренера",
+			"spanish": "de entrenador personal"
+		},
+		"OUTFITS_HIPS_PROMPTS_OPULENT_VILLASTAFF": {
+			"english": "as Villa Staff",
+			"italian": "come membro del personale della villa",
+			"russian": "под видом обслуги виллы",
+			"spanish": "de personal de la villa"
+		},
+		"OUTFITS_HIPS_PROMPTS_OPULENT_WAITER": {
+			"english": "as a Waiter",
+			"italian": "come cameriere",
+			"russian": "под видом официанта",
+			"spanish": "de camarero"
+		},
+		"OUTFITS_HIPS_PROMPTS_OPULENT_RESORTSTAFF": {
+			"english": "as Resort Staff",
+			"italian": "come membro del personale del resort",
+			"russian": "под видом сотрудника комплекса",
+			"spanish": "de personal del complejo"
+		}
+	}
+}

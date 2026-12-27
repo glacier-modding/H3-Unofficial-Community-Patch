@@ -1,0 +1,42 @@
+{
+	"factory": "[assembly:/_pro/characters/templates/hokkaido/char_hokkaido_guards.template?/outfit_hokkaido_bodyguard_heroa_v29.entitytemplate].pc_entitytemplate",
+	"blueprint": "[assembly:/_pro/characters/templates/hokkaido/char_hokkaido_guards.template?/outfit_hokkaido_bodyguard_heroa_v29.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"b420bfe1c099c72b",
+				{
+					"PatchPropertyValue": [
+						"m_aBodyParts",
+						{
+							"ArrayPatch": [
+								{
+									"type": "remove",
+									"item": [
+										{
+											"type": "SEntityTemplateReference",
+											"value": "f1deebccd9cdc5af"
+										},
+										0
+									]
+								},
+								{
+									"type": "remove",
+									"item": [
+										{
+											"type": "SEntityTemplateReference",
+											"value": "4bdb5cfcbabe8b87"
+										},
+										0
+									]
+								}
+							]
+						},
+						true
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

@@ -1,0 +1,53 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/snug/mission_vanilla.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/snug/mission_vanilla.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"ee54e3099a56263e",
+				{ "SetName": "3DAE_Redecorate_BedroomWallDecor_C" }
+			]
+		},
+		{
+			"PatchEntity": [
+				"108031891b0ccb8c",
+				{
+					"PatchPropertyValue": [
+						"ActiveCosmetic_ID",
+						{
+							"Set": {
+								"type": "ZString",
+								"value": "Redecorate_BedroomWallDecor_C"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"108031891b0ccb8c",
+				{
+					"PatchPropertyValue": [
+						"NumberOfAvailableVatiations_ID",
+						{
+							"Set": {
+								"type": "ZString",
+								"value": "Redecorate_BedroomWallDecor_C_Num"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"8850167e73ca63bb",
+				{ "SetName": "Setpiece_Evergreen_NIPS_BedroomWallDecor_C" }
+			]
+		}
+	],
+	"patchVersion": 7
+}

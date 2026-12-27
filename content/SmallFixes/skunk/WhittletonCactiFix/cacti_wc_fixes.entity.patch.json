@@ -1,0 +1,268 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"9b77df8b6cab961f",
+				{
+					"PatchPropertyValue": [
+						"m_PrimitiveScale",
+						{
+							"Set": {
+								"type": "SVector3",
+								"value": {
+									"x": 0.20000000298023224,
+									"y": 0.20000000298023224,
+									"z": 0.20000000298023224
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"9b77df8b6cab961f",
+				{ "SetPropertyPostInit": ["m_PrimitiveScale", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"366cbfc5f37af67d",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": 0.6466179,
+										"y": -0.0927092,
+										"z": 0.67487717
+									},
+									"rotation": {
+										"x": -0,
+										"y": 0,
+										"z": -170.00174
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"7b63018e4f15fa61",
+				{
+					"PatchPropertyValue": [
+						"m_PrimitiveScale",
+						{
+							"Set": {
+								"type": "SVector3",
+								"value": {
+									"x": 0.20000000298023224,
+									"y": 0.20000000298023224,
+									"z": 0.20000000298023224
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"7b63018e4f15fa61",
+				{ "SetPropertyPostInit": ["m_PrimitiveScale", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"7536ba43c2806b37",
+				{
+					"PatchPropertyValue": [
+						"m_PrimitiveScale",
+						{
+							"Set": {
+								"type": "SVector3",
+								"value": {
+									"x": 0.20000000298023224,
+									"y": 0.20000000298023224,
+									"z": 0.20000000298023224
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"7536ba43c2806b37",
+				{ "SetPropertyPostInit": ["m_PrimitiveScale", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"34509010deb5df16",
+				{
+					"PatchPropertyValue": [
+						"m_PrimitiveScale",
+						{
+							"Set": {
+								"type": "SVector3",
+								"value": { "x": 0.5, "y": 0.5, "z": 0.5 }
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"34509010deb5df16",
+				{ "SetPropertyPostInit": ["m_PrimitiveScale", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"8b1aeda8281d9133",
+				{
+					"PatchPropertyValue": [
+						"m_PrimitiveScale",
+						{
+							"Set": {
+								"type": "SVector3",
+								"value": {
+									"x": 0.20000000298023224,
+									"y": 0.20000000298023224,
+									"z": 0.20000000298023224
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"e6b9558112065e6d",
+				{
+					"PatchPropertyValue": [
+						"m_PrimitiveScale",
+						{
+							"Set": {
+								"type": "SVector3",
+								"value": {
+									"x": 0.20000000298023224,
+									"y": 0.20000000298023224,
+									"z": 0.20000000298023224
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"e6b9558112065e6d",
+				{ "SetPropertyPostInit": ["m_PrimitiveScale", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"08c7ab4a8e895068",
+				{
+					"PatchPropertyValue": [
+						"m_PrimitiveScale",
+						{
+							"Set": {
+								"type": "SVector3",
+								"value": {
+									"x": 0.20000000298023224,
+									"y": 0.20000000298023224,
+									"z": 0.20000000298023224
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"08c7ab4a8e895068",
+				{ "SetPropertyPostInit": ["m_PrimitiveScale", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"877f223cd422c94a",
+				{
+					"PatchPropertyValue": [
+						"m_PrimitiveScale",
+						{
+							"Set": {
+								"type": "SVector3",
+								"value": {
+									"x": 0.20000000298023224,
+									"y": 0.20000000298023224,
+									"z": 0.20000000298023224
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"877f223cd422c94a",
+				{ "SetPropertyPostInit": ["m_PrimitiveScale", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"ef1b109ef2027146",
+				{
+					"PatchPropertyValue": [
+						"m_PrimitiveScale",
+						{
+							"Set": {
+								"type": "SVector3",
+								"value": {
+									"x": 0.20000000298023224,
+									"y": 0.20000000298023224,
+									"z": 0.20000000298023224
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"ef1b109ef2027146",
+				{ "SetPropertyPostInit": ["m_PrimitiveScale", false] }
+			]
+		}
+	],
+	"patchVersion": 7
+}

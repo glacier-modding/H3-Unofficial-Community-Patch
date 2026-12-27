@@ -1,0 +1,175 @@
+{
+	"factory": "[assembly:/_pro/environment/templates/foliage/grapevine_plants_a.template?/grapeplants_row_b.entitytemplate].pc_entitytype",
+	"blueprint": "[assembly:/_pro/environment/templates/foliage/grapevine_plants_a.template?/grapeplants_row_b.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"bfd6ea4b5609df60",
+				{
+					"PatchPropertyValue": [
+						"m_fLODOffset",
+						{ "Set": { "type": "float32", "value": 0 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"ce9820c3a7d6994a",
+				{
+					"PatchPropertyValue": [
+						"m_fLODScale",
+						{ "Set": { "type": "float32", "value": 1 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"a3c990fcfb5f10f1",
+				{
+					"PatchPropertyValue": [
+						"m_fLODOffset",
+						{ "Set": { "type": "float32", "value": 0 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"baa490a5e913131f",
+				{
+					"PatchPropertyValue": [
+						"m_fLODScale",
+						{ "Set": { "type": "float32", "value": 1 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"26370ba10cd1ce9c",
+				{
+					"PatchPropertyValue": [
+						"m_fLODScale",
+						{ "Set": { "type": "float32", "value": 1 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"f7b216caa5f759df",
+				{
+					"PatchPropertyValue": [
+						"m_fLODOffset",
+						{ "Set": { "type": "float32", "value": 0 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"c1ef27d5e0e60c3b",
+				{
+					"PatchPropertyValue": [
+						"m_fLODOffset",
+						{ "Set": { "type": "float32", "value": 0 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"cc624270d739b186",
+				{
+					"PatchPropertyValue": [
+						"m_fLODOffset",
+						{ "Set": { "type": "float32", "value": 0 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"b31e0cdfbe0578c4",
+				{
+					"PatchPropertyValue": [
+						"m_fLODOffset",
+						{ "Set": { "type": "float32", "value": 0 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"2cd10959b342c249",
+				{
+					"PatchPropertyValue": [
+						"m_fLODOffset",
+						{ "Set": { "type": "float32", "value": 0 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"e13b3ddbe6276455",
+				{
+					"PatchPropertyValue": [
+						"m_fLODOffset",
+						{ "Set": { "type": "float32", "value": 0 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"408205a2508e5e32",
+				{
+					"PatchPropertyValue": [
+						"m_fLODScale",
+						{ "Set": { "type": "float32", "value": 1 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"e3722ab4f929e262",
+				{
+					"PatchPropertyValue": [
+						"m_bVisible",
+						{ "Set": { "type": "bool", "value": false } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"40547ad67c27db60",
+				{
+					"PatchPropertyValue": [
+						"m_bVisible",
+						{ "Set": { "type": "bool", "value": false } },
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

@@ -1,0 +1,16 @@
+{
+	"id": "[assembly:/localization/hitman6/conversations/ui/pro/live_s2/mission/contract_racoon.sweetmenutext].pc_localized-textlist",
+	"lines": {
+		"UI_CONTRACT_RACCOON_NPC_ASSISTANT_NAME": {
+			"chineseSimplified": "蒂姆·韦默",
+			"chineseTraditional": "提姆‧韋默",
+			"english": "Tim Weimer",
+			"french": "Tim Weimer",
+			"german": "Tim Weimer",
+			"italian": "Tim Weimer",
+			"japanese": "ティム・ワイマー",
+			"russian": "Тим Ваймер",
+			"spanish": "Tim Weimer"
+		}
+	}
+}

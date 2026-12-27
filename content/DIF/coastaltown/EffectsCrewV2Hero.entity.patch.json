@@ -1,0 +1,209 @@
+{
+	"factory": "[assembly:/_pro/characters/templates/sapiensa/char_copperhead_crew.template?/outfit_effects_male_heroa_v2.entitytemplate].pc_entitytemplate",
+	"blueprint": "[assembly:/_pro/characters/templates/sapiensa/char_copperhead_crew.template?/outfit_effects_male_heroa_v2.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{ "RemoveEntity": "fcd8c53752215bfc" },
+		{ "RemoveEntity": "ea567058cce51ec7" },
+		{
+			"PatchEntity": [
+				"2bf5827ea2e286f7",
+				{
+					"PatchPropertyValue": [
+						"m_aBodyParts",
+						{
+							"ArrayPatch": [
+								{
+									"type": "add",
+									"before": [],
+									"after": [
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "8543824257c33e6d"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "af22abde41cbbcdd"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "47374270a4755b47"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "7ed5618fc2eac4d2"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "35e1b0ef0d72819a"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "fb7bcca53a16bc71"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "0db8f16290c0002d"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "8a3431c815a6b630"
+											},
+											0
+										],
+										[
+											{
+												"type": "SEntityTemplateReference",
+												"value": "72f68b63572ce297"
+											},
+											0
+										]
+									],
+									"item": {
+										"type": "SEntityTemplateReference",
+										"value": "feedd04aa2e769fa"
+									}
+								}
+							]
+						},
+						true
+					]
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"feedd04aa2e769fa",
+				{
+					"parent": "2bf5827ea2e286f7",
+					"name": "Mesh_Legs",
+					"factory": "[modules:/zbodypartentity.class].pc_entitytype",
+					"blueprint": "[modules:/zbodypartentity.class].pc_entityblueprint",
+					"properties": {
+						"m_pMeshResource": {
+							"type": "ZRuntimeResourceID",
+							"value": {
+								"id": "[assembly:/_pro/characters/assets/civilians/italy/local_mens/geometry/male_reg_locals_04.wl2?/legs_shoes.weightedprim](bodypart).pc_weightedprim",
+								"type": "normal"
+							}
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"feed444a981e8804",
+				{
+					"parent": "2bf5827ea2e286f7",
+					"name": "male_reg_body",
+					"factory": "[assembly:/_pro/characters/assets/_sourcefiles/male_reg/materials/male_reg_body.mi].pc_entitytype",
+					"blueprint": "[assembly:/_pro/characters/assets/_sourcefiles/male_reg/materials/male_reg_body.mi].pc_entityblueprint",
+					"properties": {
+						"ConstantColorRGB_01_Value_op": {
+							"type": "IRenderMaterialEntity.EModifierOperation",
+							"value": "eReplace"
+						},
+						"Texture2DNormal_01_enab": {
+							"type": "bool",
+							"value": true
+						},
+						"Texture2D_01_enab": {
+							"type": "bool",
+							"value": true
+						},
+						"Active": { "type": "bool", "value": true },
+						"Texture2D_03_enab": {
+							"type": "bool",
+							"value": true
+						},
+						"ConstantVector1D_01_Value_op": {
+							"type": "IRenderMaterialEntity.EModifierOperation",
+							"value": "eReplace"
+						},
+						"ConstantVector1D_01_Value": {
+							"type": "float32",
+							"value": 0.550000011920929
+						},
+						"ConstantVector1D_04_Value_op": {
+							"type": "IRenderMaterialEntity.EModifierOperation",
+							"value": "eReplace"
+						},
+						"ConstantColorRGB_01_Value": {
+							"type": "SColorRGB",
+							"value": "#ffffff"
+						},
+						"ConstantVector1D_03_Value_op": {
+							"type": "IRenderMaterialEntity.EModifierOperation",
+							"value": "eReplace"
+						},
+						"ConstantVector1D_05_Value_op": {
+							"type": "IRenderMaterialEntity.EModifierOperation",
+							"value": "eReplace"
+						},
+						"ConstantVector1D_05_Value": {
+							"type": "float32",
+							"value": 0.5899999737739563
+						},
+						"ConstantVector1D_03_Value": {
+							"type": "float32",
+							"value": 1.1100000143051147
+						},
+						"ConstantVector1D_04_Value": {
+							"type": "float32",
+							"value": 0.17000000178813934
+						},
+						"Texture2DNormal_01": {
+							"type": "ZRuntimeResourceID",
+							"value": {
+								"id": "[assembly:/_pro/characters/assets/_sourcefiles/male_reg/textures/male_reg_body_47.texture?/normal_a.tex](asnormalmap).pc_tex",
+								"type": "normal"
+							}
+						},
+						"Texture2D_03": {
+							"type": "ZRuntimeResourceID",
+							"value": {
+								"id": "[assembly:/_pro/characters/assets/_sourcefiles/male_reg/textures/male_reg_body_47.texture?/specular_a.tex](ascolormap).pc_tex",
+								"type": "normal"
+							}
+						},
+						"Texture2D_01": {
+							"type": "ZRuntimeResourceID",
+							"value": {
+								"id": "[assembly:/_pro/characters/assets/_sourcefiles/male_reg/textures/male_reg_body_47.texture?/diffuse_a.tex](ascolormap).pc_tex",
+								"type": "normal"
+							}
+						},
+						"Clients": {
+							"type": "TArray<SEntityTemplateReference>",
+							"value": [],
+							"postInit": true
+						}
+					}
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

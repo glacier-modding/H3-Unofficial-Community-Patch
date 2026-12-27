@@ -1,0 +1,31 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/miami/location.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/miami/location.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"f1d29aaaa43d29ef",
+				{
+					"SetName": "SetPiece_Container_Body_PlasticDumpster_Paris_NoText"
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"f1d29aaaa43d29ef",
+				{
+					"SetFactory": "[assembly:/_pro/design/setpieces/setpieces_containers.template?/setpiece_container_body_plasticdumpster_paris_notext.entitytemplate].pc_entitytype"
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"f1d29aaaa43d29ef",
+				{
+					"SetBlueprint": "[assembly:/_pro/design/setpieces/setpieces_containers.template?/setpiece_container_body_plasticdumpster_paris_notext.entitytemplate].pc_entityblueprint"
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

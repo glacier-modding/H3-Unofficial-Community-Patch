@@ -1,0 +1,27 @@
+{
+	"id": "[assembly:/_pro/characters/assets/individuals/hokkaido/elusivetarget_moscowmule/geometry/female_reg_moscowmule.wl2?/head_01.weightedprim](bodypart).pc_weightedprim",
+	"type": "PRIM",
+	"references": [
+		"[assembly:/_pro/characters/assets/individuals/hokkaido/elusivetarget_moscowmule/geometry/female_reg_moscowmule.wl2?/head_01.weightedprim](bodypart).pc_bonerig",
+		{
+			"id": "[assembly:/_pro/characters/assets/_base/pro_fem_regular/materials/base_female_teeth.mi].pc_mi",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/characters/assets/_base/pro_fem_regular/materials/base_head.mi].pc_mi",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/characters/assets/_base/pro_fem_regular/materials/base_female_eyeball.mi].pc_mi",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/characters/assets/individuals/hokkaido/elusivetarget_moscowmule/materials/moscowmule_head_01.mi].pc_mi",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/characters/assets/_base/pro_fem_regular/materials/female_reg_eyelashes.mi].pc_mi",
+			"type": "normal"
+		}
+	]
+}

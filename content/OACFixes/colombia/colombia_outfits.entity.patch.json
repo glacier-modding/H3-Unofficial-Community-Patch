@@ -1,0 +1,58 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/colombia/colombia_outfits.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/colombia/colombia_outfits.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"22d301dcfa4be9b3",
+				{
+					"PatchPropertyValue": [
+						"m_eOutfitAICategory",
+						{
+							"Set": {
+								"type": "EOutfitAICategory",
+								"value": "OAC_Mansiongd"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"6d3a708a91a41efa",
+				{
+					"PatchPropertyValue": [
+						"m_eOutfitAICategory",
+						{
+							"Set": {
+								"type": "EOutfitAICategory",
+								"value": "OAC_Cavegd"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"d2a04dc27d0cf937",
+				{
+					"PatchPropertyValue": [
+						"m_eOutfitAICategory",
+						{
+							"Set": {
+								"type": "EOutfitAICategory",
+								"value": "OAC_Fieldgrd"
+							}
+						},
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

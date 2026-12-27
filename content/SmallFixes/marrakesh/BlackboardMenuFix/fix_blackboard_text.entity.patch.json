@@ -1,0 +1,94 @@
+{
+	"factory": "[assembly:/_pro/environment/templates/props/signs/signs_italy_a.template?/blackboard_menu_marrakesh_a.entitytemplate].pc_entitytype",
+	"blueprint": "[assembly:/_pro/environment/templates/props/signs/signs_italy_a.template?/blackboard_menu_marrakesh_a.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"34f1444e870c0a83",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": 0.154991,
+										"y": 0.016502,
+										"z": 0.492
+									},
+									"rotation": {
+										"x": 104.99999,
+										"y": -0.000057295674,
+										"z": -89.999825
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"00c64bab26e39bee",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": -0.160828,
+										"y": -0.016583,
+										"z": 0.495
+									},
+									"rotation": {
+										"x": 104.99994,
+										"y": 0.00011459147,
+										"z": 89.999886
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe3ee5b001d61d",
+				{
+					"parent": "825b26f3ecc66e9e",
+					"name": "blackboard_menu_italy_a",
+					"factory": "[assembly:/_pro/environment/materials/props/signs/blackboard_menu_italy_a.mi].pc_entitytype",
+					"blueprint": "[assembly:/_pro/environment/materials/props/signs/blackboard_menu_italy_a.mi].pc_entityblueprint",
+					"properties": {
+						"ConstantColorRGB_02_Value": {
+							"type": "SColorRGB",
+							"value": "#000000"
+						},
+						"ConstantColorRGB_02_Value_op": {
+							"type": "IRenderMaterialEntity.EModifierOperation",
+							"value": "eReplace"
+						},
+						"Active": { "type": "bool", "value": true },
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "825b26f3ecc66e9e"
+						},
+						"Clients": {
+							"type": "TArray<SEntityTemplateReference>",
+							"value": ["825b26f3ecc66e9e"],
+							"postInit": true
+						}
+					}
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

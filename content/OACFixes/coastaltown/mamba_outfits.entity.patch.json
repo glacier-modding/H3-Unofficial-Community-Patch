@@ -1,0 +1,24 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/coastaltown/mamba_outfits.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/coastaltown/mamba_outfits.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"79ab1dccea1cc546",
+				{
+					"PatchPropertyValue": [
+						"m_eOutfitAICategory",
+						{
+							"Set": {
+								"type": "EOutfitAICategory",
+								"value": "OAC_Security"
+							}
+						},
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

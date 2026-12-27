@@ -1,0 +1,19 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/ancestral/scenario_filur.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/ancestral/scenario_filur.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"23747430712978b0",
+				{
+					"PatchPropertyValue": [
+						"m_nOutfitVariation",
+						{ "Set": { "type": "int32", "value": 1 } },
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

@@ -1,0 +1,6 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/colorado_2/colorado_outfits.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/colorado_2/colorado_outfits.brick].pc_entityblueprint",
+	"patch": [{ "RemoveEntity": "cc03d17eef66eef1" }],
+	"patchVersion": 7
+}

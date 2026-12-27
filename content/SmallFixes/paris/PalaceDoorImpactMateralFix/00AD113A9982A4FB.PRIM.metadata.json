@@ -1,0 +1,10 @@
+{
+	"id": "[assembly:/_pro/environment/geometry/architecture/doors/door_palace_entrance_b.wl2?/palace_entrance_right_b_00.prim].pc_prim",
+	"type": "PRIM",
+	"references": [
+		{
+			"id": "[assembly:/_pro/environment/materials/architecture/doors/door_palace_entrance_a.mi].pc_mi",
+			"type": "normal"
+		}
+	]
+}

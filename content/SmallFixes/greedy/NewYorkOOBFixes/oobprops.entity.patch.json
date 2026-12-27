@@ -1,0 +1,11 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entityblueprint",
+	"patch": [
+		{ "RemoveEntity": "70cb3c5a1beddb79" },
+		{ "RemoveEntity": "c396aac3206ebb1d" },
+		{ "RemoveEntity": "20c6207972dde5fb" },
+		{ "RemoveEntity": "d06387b4b4d24a42" }
+	],
+	"patchVersion": 7
+}

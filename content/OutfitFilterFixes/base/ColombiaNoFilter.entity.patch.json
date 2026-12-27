@@ -1,0 +1,10 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/colombia/colombia_outfits.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/colombia/colombia_outfits.brick].pc_entityblueprint",
+	"patch": [
+		{ "RemoveEntity": "0d1a19ba134abf08" },
+		{ "RemoveEntity": "b5e3ddcb947c124a" },
+		{ "RemoveEntity": "d30db6ecf2e61f36" }
+	],
+	"patchVersion": 7
+}

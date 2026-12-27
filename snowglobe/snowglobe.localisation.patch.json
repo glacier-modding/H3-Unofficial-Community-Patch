@@ -1,0 +1,11 @@
+{
+	"id": "[assembly:/localization/hitman6/conversations/ui/pro/items_s2.sweetmenutext].pc_localized-textlist",
+	"lines": {
+		"UI_PROP_EXPLOSIVE_SNOW_GLOBE_DESC": {
+			"english": "An explosive snow globe."
+		},
+		"UI_PROP_EXPLOSIVE_SNOW_GLOBE_NAME": {
+			"english": "Explosive Snow Globe"
+		}
+	}
+}

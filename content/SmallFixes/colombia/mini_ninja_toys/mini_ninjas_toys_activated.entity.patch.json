@@ -1,0 +1,76 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/colombia/scenario_hippo.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/colombia/scenario_hippo.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"275fdbb21da194a8",
+				{
+					"PatchPropertyValue": [
+						"Secret_IsVisibleAtStart",
+						{ "Set": { "type": "bool", "value": true } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"275fdbb21da194a8",
+				{
+					"SetPropertyPostInit": [
+						"Secret_IsVisibleAtStart",
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"92e55d13c0b8e2f7",
+				{
+					"PatchPropertyValue": [
+						"Secret_IsVisibleAtStart",
+						{ "Set": { "type": "bool", "value": true } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"92e55d13c0b8e2f7",
+				{
+					"SetPropertyPostInit": [
+						"Secret_IsVisibleAtStart",
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"86aeb59909fff8f2",
+				{
+					"PatchPropertyValue": [
+						"Secret_IsVisibleAtStart",
+						{ "Set": { "type": "bool", "value": true } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"86aeb59909fff8f2",
+				{
+					"SetPropertyPostInit": [
+						"Secret_IsVisibleAtStart",
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

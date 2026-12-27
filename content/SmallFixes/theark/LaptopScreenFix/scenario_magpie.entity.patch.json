@@ -1,0 +1,67 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"88aa842e9894e0ed",
+				{
+					"PatchPropertyValue": [
+						"ScreenTextureA",
+						{
+							"Set": {
+								"type": "ZRuntimeResourceID",
+								"value": {
+									"id": "[assembly:/_pro/environment/textures/props/electronic/computer_screen_a.texture?/emissive_k2.tex](ascolormap).pc_tex",
+									"type": "normal"
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"88aa842e9894e0ed",
+				{
+					"PatchPropertyValue": [
+						"ScreenTextureB",
+						{
+							"Set": {
+								"type": "ZRuntimeResourceID",
+								"value": {
+									"id": "[assembly:/_pro/environment/textures/props/electronic/computer_screen_a.texture?/emissive_k2.tex](ascolormap).pc_tex",
+									"type": "normal"
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"fdcea5d75a84e098",
+				{
+					"PatchPropertyValue": [
+						"ScreenTextureB",
+						{
+							"Set": {
+								"type": "ZRuntimeResourceID",
+								"value": {
+									"id": "[assembly:/_pro/environment/textures/props/electronic/computer_screen_a.texture?/emissive_l.tex](ascolormap).pc_tex",
+									"type": "normal"
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

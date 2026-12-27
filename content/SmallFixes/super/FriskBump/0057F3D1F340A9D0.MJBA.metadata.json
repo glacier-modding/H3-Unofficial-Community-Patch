@@ -1,0 +1,8 @@
+{
+	"id": "[assembly:/animations/hitman01/movement/028_closecombat/mr_hm_frisk.xmd?/hm_frisked_end.xmdtake](assembly:/geometry/characters/_export_rigs/biped~~.xml).pc_animation",
+	"type": "MJBA",
+	"references": [
+		"[assembly:/animations/hitman01/movement/028_closecombat/mr_hm_frisk.amd?/hm_frisked_end.atmd].pc_atmd",
+		"[assembly:/geometry/characters/_export_rigs/biped~~.xml].pc_rtr"
+	]
+}

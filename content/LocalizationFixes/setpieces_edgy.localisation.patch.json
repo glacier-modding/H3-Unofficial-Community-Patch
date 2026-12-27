@@ -1,0 +1,19 @@
+{
+	"id": "[assembly:/localization/hitman6/conversations/ui/pro/setpieces_location/setpieces_edgy.sweetmenutext].pc_localized-textlist",
+	"lines": {
+		"SETPIECES_FOX_CONFRONTATION_NOTASCLUBOWNER_DESC": {
+			"english": "not as Club Owner",
+			"french": "pas en tant que gérant du club",
+			"italian": "non come proprietario del club",
+			"russian": "не под видом владельца клуба",
+			"spanish": "no como dueño del club"
+		},
+		"SETPIECES_FOX_CONFRONTATION_ASCLUBOWNER_DESC": {
+			"english": "as Club Owner",
+			"french": "en tant que gérant du club",
+			"italian": "come proprietario del club",
+			"russian": "под видом владельца клуба",
+			"spanish": "como dueño del club"
+		}
+	}
+}

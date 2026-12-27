@@ -1,0 +1,25 @@
+{
+	"factory": "[assembly:/_pro/environment/templates/backdrop/buildings/backdrop_buildings_paris_a.template?/backdrop_building_paris_h.entitytemplate].pc_entitytype",
+	"blueprint": "[assembly:/_pro/environment/templates/backdrop/buildings/backdrop_buildings_paris_a.template?/backdrop_building_paris_h.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"6352be5645f8b75c",
+				{
+					"PatchPropertyValue": [
+						"m_fLODScale",
+						{ "Set": { "type": "float32", "value": 4 } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"6352be5645f8b75c",
+				{ "SetPropertyPostInit": ["m_fLODScale", false] }
+			]
+		}
+	],
+	"patchVersion": 7
+}

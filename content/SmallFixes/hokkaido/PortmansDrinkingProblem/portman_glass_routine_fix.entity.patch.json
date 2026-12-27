@@ -1,0 +1,31 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/hokkaido/npc_mission_snowcrane.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/hokkaido/npc_mission_snowcrane.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"838a9c506f0446e8",
+				{
+					"RemoveEventConnection": [
+						"OnStart",
+						"Start",
+						"ba2bf9ec88c6a958"
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"838a9c506f0446e8",
+				{
+					"AddEventConnection": [
+						"OnStart",
+						"Start",
+						"838a9c506f0446e8"
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

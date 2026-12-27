@@ -1,0 +1,46 @@
+{
+	"factory": "[assembly:/_pro/characters/templates/stingray/char_opulent_guards.template?/outfit_opulent_guard_personalguard_m_actor_v0.entitytemplate].pc_entitytemplate",
+	"blueprint": "[assembly:/_pro/characters/templates/stingray/char_opulent_guards.template?/outfit_opulent_guard_personalguard_m_actor_v0.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"1c2a69ab0ab27d60",
+				{
+					"PatchPropertyValue": [
+						"Rifle_Holster_Attacher_Transform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": {
+										"x": 0.02,
+										"y": 0,
+										"z": 0
+									},
+									"rotation": {
+										"x": -0,
+										"y": 0,
+										"z": -0
+									}
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"1c2a69ab0ab27d60",
+				{
+					"SetPropertyPostInit": [
+						"Rifle_Holster_Attacher_Transform",
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

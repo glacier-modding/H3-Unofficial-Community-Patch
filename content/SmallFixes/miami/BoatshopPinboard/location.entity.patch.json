@@ -1,0 +1,97 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/miami/location.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/miami/location.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"3dfc52b9eb01c0f2",
+				{
+					"PatchPropertyValue": [
+						"m_bVisible",
+						{ "Set": { "type": "bool", "value": false } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"3dfc52b9eb01c0f2",
+				{ "SetPropertyPostInit": ["m_bVisible", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"287cef278e5b7e81",
+				{
+					"PatchPropertyValue": [
+						"m_bVisible",
+						{ "Set": { "type": "bool", "value": false } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"287cef278e5b7e81",
+				{ "SetPropertyPostInit": ["m_bVisible", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"06962c98bfe2bf35",
+				{
+					"PatchPropertyValue": [
+						"m_bVisible",
+						{ "Set": { "type": "bool", "value": false } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"06962c98bfe2bf35",
+				{ "SetPropertyPostInit": ["m_bVisible", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"c8deb4328aeddbbb",
+				{
+					"PatchPropertyValue": [
+						"m_bVisible",
+						{ "Set": { "type": "bool", "value": false } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"c8deb4328aeddbbb",
+				{ "SetPropertyPostInit": ["m_bVisible", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"1d590a073fca618a",
+				{
+					"PatchPropertyValue": [
+						"m_bVisible",
+						{ "Set": { "type": "bool", "value": false } },
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"1d590a073fca618a",
+				{ "SetPropertyPostInit": ["m_bVisible", false] }
+			]
+		}
+	],
+	"patchVersion": 7
+}

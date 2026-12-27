@@ -1,0 +1,98 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/theark/outfits_theisland.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/theark/outfits_theisland.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"15ad4877e2b8c4bc",
+				{
+					"PatchPropertyValue": [
+						"m_eOutfitAICategory",
+						{
+							"Set": {
+								"type": "EOutfitAICategory",
+								"value": "OAC_Officer"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"32f7e47c0a9d153c",
+				{
+					"PatchPropertyValue": [
+						"m_eOutfitAICategory",
+						{
+							"Set": {
+								"type": "EOutfitAICategory",
+								"value": "OAC_Worker"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"87cf5d9799d1d8cb",
+				{
+					"PatchPropertyValue": [
+						"m_eOutfitAICategory",
+						{
+							"Set": {
+								"type": "EOutfitAICategory",
+								"value": "OAC_Nitiate"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"87cf5d9799d1d8cb",
+				{ "SetPropertyPostInit": ["m_eOutfitAICategory", false] }
+			]
+		},
+		{
+			"PatchEntity": [
+				"bccc2a86d447c82c",
+				{
+					"PatchPropertyValue": [
+						"m_eOutfitAICategory",
+						{
+							"Set": {
+								"type": "EOutfitAICategory",
+								"value": "OAC_HouseStaff"
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"d75e176ba656a094",
+				{
+					"PatchPropertyValue": [
+						"m_eOutfitAICategory",
+						{
+							"Set": {
+								"type": "EOutfitAICategory",
+								"value": "OAC_Bodyguard"
+							}
+						},
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}
