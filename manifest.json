@@ -22,10 +22,12 @@
 		"Zachwesse",
 		"LukaMegurine6"
 	],
-	"version": "1.165.1",
-	"frameworkVersion": "3.0.6",
+	"version": "2.0.0",
+	"frameworkVersion": "3.0.8",
 	"url": "https://github.com/glacier-modding/H3-Unofficial-Community-Patch",
-	"conditions": { "supportedGames": ["h3"] },
+	"conditions": {
+		"supportedGames": ["h3"]
+	},
 	"data": {
 		"contentFolders": [
 			"content/LocalizationFixes",
@@ -55,7 +57,9 @@
 			"name": "Don't Insult Accident Victims",
 			"description": "In vanilla, NPCs will sometimes say things like \"somebody's doing stuff they shouldn't\" when reporting accidents. This changes that.",
 			"defaultValue": true,
-			"data": { "contentFolders": ["content/XplnAccdnt"] }
+			"data": {
+				"contentFolders": ["content/XplnAccdnt"]
+			}
 		},
 		{
 			"id": "et-voice-fix",
@@ -63,7 +67,9 @@
 			"name": "Elusive Target Voice Fixes",
 			"description": "Corrects improperly assigned voices for certain S2 and S3 elusive/special assignment targets, as well as the targets in the Patient Zero mission.",
 			"defaultValue": true,
-			"data": { "contentFolders": ["content/ElusiveVoices"] }
+			"data": {
+				"contentFolders": ["content/ElusiveVoices"]
+			}
 		},
 		{
 			"id": "futo-ninja-dialogue",
@@ -71,7 +77,9 @@
 			"name": "Futo Suit Receives Ninja Dialogue",
 			"description": "If this is enabled, NPCs will refer to 47 as a ninja when he is wearing the Futo Suit. This can be disabled if suit replacer mods are being used.",
 			"defaultValue": true,
-			"data": { "contentFolders": ["content/OACFixesFuto"] }
+			"data": {
+				"contentFolders": ["content/OACFixesFuto"]
+			}
 		},
 		{
 			"id": "dubai-illegal-snipers",
@@ -79,7 +87,9 @@
 			"name": "Illegal Snipers for Dubai",
 			"description": "In an earlier patch, IO made it illegal for Dubai Penthouse guards to use sniper rifles. Then, without mentioning it, they un-fixed this. Turning this option on will re-fix it.",
 			"defaultValue": true,
-			"data": { "contentFolders": ["content/NoDubaiSnipers"] }
+			"data": {
+				"contentFolders": ["content/NoDubaiSnipers"]
+			}
 		},
 		{
 			"id": "outfit-filter-removal",
@@ -97,7 +107,9 @@
 			"name": "Grapes Optimization (Mendoza)",
 			"description": "Makes Mendoza much smoother without a huge visual loss by removing useless leaves on the ground in the grape plant entity.",
 			"defaultValue": false,
-			"data": { "contentFolders": ["content/GRPConsoleFixes"] }
+			"data": {
+				"contentFolders": ["content/GRPConsoleFixes"]
+			}
 		},
 		{
 			"id": "snow-globe-spelling",
@@ -105,7 +117,9 @@
 			"name": "Snow Globe Spelling",
 			"description": "This replaces the \"Snowglobe\" spelling used in the game with the dictionary-approved \"Snow Globe\" spelling.",
 			"defaultValue": true,
-			"data": { "contentFolders": ["snowglobe"] }
+			"data": {
+				"contentFolders": ["snowglobe"]
+			}
 		},
 		{
 			"id": "superfan-localization",
@@ -113,7 +127,9 @@
 			"name": "Super Fan Uses Original Translations",
 			"description": "The unlockable Super Fan suit currently uses the name \"Super fan\" in French and \"Super-Fan\" in German. This restores the original \"Fan ultime\" and \"Superfan\" names used by the Super Fan disguise.",
 			"defaultValue": true,
-			"data": { "contentFolders": ["superfan"] }
+			"data": {
+				"contentFolders": ["superfan"]
+			}
 		},
 		{
 			"id": "repo-edits",
@@ -121,7 +137,9 @@
 			"name": "REPO Edits",
 			"description": "Edits the REPO, changing NPC names or certain weapon details.",
 			"defaultValue": true,
-			"data": { "contentFolders": ["content/REPO"] }
+			"data": {
+				"contentFolders": ["content/REPO"]
+			}
 		}
 	]
 }
