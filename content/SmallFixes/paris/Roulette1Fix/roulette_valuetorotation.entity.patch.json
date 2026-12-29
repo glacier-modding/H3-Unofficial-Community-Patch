@@ -1,0 +1,43 @@
+{
+	"factory": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_roulette_valuetorotation.entitytemplate].pc_entitytype",
+	"blueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_paris_unique.template?/setpiecehelper_frenchmartini_roulette_valuetorotation.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"7206bf28f2ebf328",
+				{
+					"RemoveOutputForwarding": [
+						"Out",
+						"Rotation",
+						{
+							"ref": "e06f453095e4a4ca",
+							"value": {
+								"type": "float32",
+								"value": 0.0
+							}
+						}
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"7206bf28f2ebf328",
+				{
+					"AddOutputForwarding": [
+						"Out",
+						"Rotation",
+						{
+							"ref": "e06f453095e4a4ca",
+							"value": {
+								"type": "float32",
+								"value": 223.7838134765625
+							}
+						}
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}
