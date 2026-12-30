@@ -22,8 +22,8 @@
 		"Zachwesse",
 		"LukaMegurine6"
 	],
-	"version": "2.0.0",
-	"frameworkVersion": "3.0.8",
+	"version": "2.1.0",
+	"frameworkVersion": "3.0.11",
 	"url": "https://github.com/glacier-modding/H3-Unofficial-Community-Patch",
 	"conditions": {
 		"supportedGames": ["h3"]
