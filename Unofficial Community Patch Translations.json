@@ -1,0 +1,163 @@
+[
+	{
+		"_comment": "You can apply this translation file to your mod by dragging and dropping it onto the apply-translations helper. See the smf-mod documentation for more information.",
+		"op": "replace",
+		"path": "/name",
+		"value": {
+			"english": "Unofficial Community Patch",
+			"chineseSimplified": "非官方社区补丁"
+		}
+	},
+	{
+		"op": "replace",
+		"path": "/description",
+		"value": {
+			"english": "It's like a patch, but unofficial! Fixes various bugs that IO Interactive haven't yet.",
+			"chineseSimplified": "修复补丁，但是一个非官方补丁！修复IO不管不顾的一些补丁"
+		}
+	},
+	{
+		"op": "replace",
+		"path": "/options/0/name",
+		"value": {
+			"english": "Don't Insult Accident Victims",
+			"chineseSimplified": "别侮辱意外事故受害者"
+		}
+	},
+	{
+		"op": "replace",
+		"path": "/options/0/description",
+		"value": {
+			"english": "In vanilla, NPCs will sometimes say things like \"somebody's doing stuff they shouldn't\" when reporting accidents. This changes that.",
+			"chineseSimplified": "在原版游戏里，NPC有时汇报意外时会说“真是不小心”这样的话，这个修复了它"
+		}
+	},
+	{
+		"op": "replace",
+		"path": "/options/1/name",
+		"value": {
+			"english": "Elusive Target Voice Fixes",
+			"chineseSimplified": "行踪不定的目标声线修复"
+		}
+	},
+	{
+		"op": "replace",
+		"path": "/options/1/description",
+		"value": {
+			"english": "Corrects improperly assigned voices for certain S2 and S3 elusive/special assignment targets, as well as the targets in the Patient Zero mission.",
+			"chineseSimplified": "纠正第二季和第三季行踪不定的目标/特殊目标的错误分配的声线，还有零号病人人物的目标"
+		}
+	},
+	{
+		"op": "replace",
+		"path": "/options/2/name",
+		"value": {
+			"english": "Futo Suit Receives Ninja Dialogue",
+			"chineseSimplified": "阿福服忍者对话"
+		}
+	},
+	{
+		"op": "replace",
+		"path": "/options/2/description",
+		"value": {
+			"english": "If this is enabled, NPCs will refer to 47 as a ninja when he is wearing the Futo Suit. This can be disabled if suit replacer mods are being used.",
+			"chineseSimplified": "如果启用，NPC会将穿阿福服的47称为忍者，若替换了其他服装可被关闭"
+		}
+	},
+	{
+		"op": "replace",
+		"path": "/options/3/name",
+		"value": {
+			"english": "Illegal Snipers for Dubai",
+			"chineseSimplified": "迪拜非法狙击枪"
+		}
+	},
+	{
+		"op": "replace",
+		"path": "/options/3/description",
+		"value": {
+			"english": "In an earlier patch, IO made it illegal for Dubai Penthouse guards to use sniper rifles. Then, without mentioning it, they un-fixed this. Turning this option on will re-fix it.",
+			"chineseSimplified": "在早期的补丁里，IO修复了迪拜阁楼守卫可以合法拿狙击枪的bug，然后在后期的补丁又一不小心“修复”回来了  打开这个选项来修复它"
+		}
+	},
+	{
+		"op": "replace",
+		"path": "/options/4/name",
+		"value": {
+			"english": "Optional Outfit Filter Removal",
+			"chineseSimplified": "可选服装变声去除"
+		}
+	},
+	{
+		"op": "replace",
+		"path": "/options/4/description",
+		"value": {
+			"english": "Certain outfits with mouth coverings apply a \"hazmat\" muffle filter to the speaker's voice. Enabling this will remove the filter from the plastic masks of Ezra Berg and the Bank Robber disguise.",
+			"chineseSimplified": "有些遮嘴的服装会给说话者一个防化服的闷音滤波器  打开这个选项会移除戴塑料面具的以斯拉·贝格和银行劫匪伪装的滤波器"
+		}
+	},
+	{
+		"op": "replace",
+		"path": "/options/5/name",
+		"value": {
+			"english": "Grapes Optimization (Mendoza)",
+			"chineseSimplified": "葡萄性能优化（门多萨）"
+		}
+	},
+	{
+		"op": "replace",
+		"path": "/options/5/description",
+		"value": {
+			"english": "Makes Mendoza much smoother without a huge visual loss by removing useless leaves on the ground in the grape plant entity.",
+			"chineseSimplified": "通过移除葡萄种植园实体中地面上无用的叶子，让门多萨地图运行流畅得多，同时不会造成太大的视觉损失"
+		}
+	},
+	{
+		"op": "replace",
+		"path": "/options/6/name",
+		"value": {
+			"english": "Snow Globe Spelling",
+			"chineseSimplified": "雪景球英文拼写修复"
+		}
+	},
+	{
+		"op": "replace",
+		"path": "/options/6/description",
+		"value": {
+			"english": "This replaces the \"Snowglobe\" spelling used in the game with the dictionary-approved \"Snow Globe\" spelling.",
+			"chineseSimplified": "把游戏中错误的\"Snowglobe\"拼写更正为字典认可的\"Snow Globe\" 拼写"
+		}
+	},
+	{
+		"op": "replace",
+		"path": "/options/7/name",
+		"value": {
+			"english": "Super Fan Uses Original Translations",
+			"chineseSimplified": "狂热粉丝用原版翻译"
+		}
+	},
+	{
+		"op": "replace",
+		"path": "/options/7/description",
+		"value": {
+			"english": "The unlockable Super Fan suit currently uses the name \"Super fan\" in French and \"Super-Fan\" in German. This restores the original \"Fan ultime\" and \"Superfan\" names used by the Super Fan disguise.",
+			"chineseSimplified": "可解锁的狂热粉丝西装现在使用的法语名是\"Super fan\"，德语名是\"Super-Fan\"，这个选项会恢复原版翻译\"Fan ultime\"和\"Superfan\"名字，遵循狂热粉丝伪装的翻译"
+		}
+	},
+	{
+		"op": "replace",
+		"path": "/options/8/name",
+		"value": {
+			"english": "REPO Edits",
+			"chineseSimplified": "REPO (Repository) 编辑"
+		}
+	},
+	{
+		"op": "replace",
+		"path": "/options/8/description",
+		"value": {
+			"english": "Edits the REPO, changing NPC names or certain weapon details.",
+			"chineseSimplified": "编辑REPO (Repository) ，改了NPC名字或特别武器细节"
+		}
+	}
+]
